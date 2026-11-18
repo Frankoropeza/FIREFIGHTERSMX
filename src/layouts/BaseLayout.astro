@@ -59,6 +59,29 @@ const {
 
     <!-- Slot for extra head content -->
     <slot name="head" />
+
+    <!-- Microsoft Clarity (proyecto zft4ahte8b). Carga diferida para no competir con el LCP. -->
+    <script is:inline>
+      (function () {
+        var h = location.hostname;
+        if (h !== 'firefighters.mx' && h !== 'www.firefighters.mx') return;
+        window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+        var cargado = false;
+        function cargar() {
+          if (cargado) return;
+          cargado = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.clarity.ms/tag/zft4ahte8b';
+          document.head.appendChild(s);
+        }
+        ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
+          window.addEventListener(ev, cargar, { once: true, passive: true });
+        });
+        if ('requestIdleCallback' in window) requestIdleCallback(cargar, { timeout: 3000 });
+        else setTimeout(cargar, 2000);
+      })();
+    </script>
     <script is:inline>document.documentElement.classList.remove('no-js');</script>
   </head>
   <body class="min-h-screen flex flex-col" style="background-color:#FFFFFF;color:#344054">
