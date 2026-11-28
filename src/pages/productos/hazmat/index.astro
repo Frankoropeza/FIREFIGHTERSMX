@@ -71,24 +71,16 @@ const niveles = [
 
 /* ── Trust Pillars ───────────────────────────────────────────────────────── */
 const razones = [
-  {
-    n: '01',
-    t: 'Tablas de permeación verificadas por agente',
+  { t: 'Tablas de permeación verificadas por agente',
     d: 'La selección de un traje HAZMAT por nivel (A, B, C) es insuficiente sin verificar la compatibilidad con el agente específico. Te entregamos las tablas de permeación de DuPont y Lakeland para las sustancias de tu operación — el documento que acredita la selección ante cualquier auditoría de seguridad industrial.',
   },
-  {
-    n: '02',
-    t: 'Certificación para atmósferas explosivas',
+  { t: 'Certificación para atmósferas explosivas',
     d: 'Antes de entrar a una atmósfera potencialmente explosiva, confirma en la ficha y en la placa del detector su certificación de área peligrosa (por ejemplo, ATEX o Clase I División 1) y que corresponde a la clasificación del área.',
   },
-  {
-    n: '03',
-    t: 'Asesoría de selección por operación y agente',
+  { t: 'Asesoría de selección por operación y agente',
     d: 'Analizamos los agentes específicos de tu operación (refinería, transporte, respuesta municipal), la concentración de exposición y la duración de las operaciones para recomendar el nivel de protección y el traje correcto. La selección correcta reduce el riesgo de fallo del EPP y el estrés térmico del técnico.',
   },
-  {
-    n: '04',
-    t: 'Documentación completa para plan de respuesta',
+  { t: 'Documentación completa para plan de respuesta',
     d: 'Entregamos las tablas de permeación, fichas de seguridad (SDS) de los agentes, procedimientos de vestido y desvestido, y guías de descontaminación. El paquete completo que exige un plan de respuesta HAZMAT certificado por Protección Civil y auditado bajo NOM-005-STPS.',
   },
 ];
@@ -154,10 +146,10 @@ const otrasCategorias = categories.filter((c) => c.slug !== 'hazmat').slice(0, 6
 
 /* ── Guía de selección ───────────────────────────────────────────────────── */
 const guia = [
-  { n: '01', t: 'Identifica el agente o familia de agentes antes de seleccionar el nivel. Nivel A (traje encapsulado) para agentes desconocidos o vapores IDLH; Nivel B (traje resistente + SCBA externo) cuando el riesgo de vapor fue descartado; Nivel C cuando el agente está caracterizado y la concentración permite APR. Sin identificación, no hay selección válida.' },
-  { n: '02', t: 'Solicita la tabla de permeación para el agente específico, no solo para el nivel. Un traje Nivel A NFPA 1990 puede permearse en minutos ante ciertos solventes clorados — la tabla documentará el breakthrough time y la tasa de permeación para tu operación. Es el documento técnico-legal que valida la selección ante una auditoría.' },
-  { n: '03', t: 'Verifica que los monitores de gas que entren a la zona de riesgo tengan certificación para atmósferas explosivas (por ejemplo, ATEX o Clase I División 1) acorde con la clasificación del área.' },
-  { n: '04', t: 'Arma el paquete documental del plan de respuesta: tabla de permeación, ficha técnica NFPA 1990 con laboratorio verificable, procedimiento de donning/doffing, guía de descontaminación y protocolo de calibración del monitor. Protección Civil y aseguradoras industriales exigen estos documentos para validar el plan.' },
+  { t: 'Identifica el agente o familia de agentes antes de seleccionar el nivel. Nivel A (traje encapsulado) para agentes desconocidos o vapores IDLH; Nivel B (traje resistente + SCBA externo) cuando el riesgo de vapor fue descartado; Nivel C cuando el agente está caracterizado y la concentración permite APR. Sin identificación, no hay selección válida.' },
+  { t: 'Solicita la tabla de permeación para el agente específico, no solo para el nivel. Un traje Nivel A NFPA 1990 puede permearse en minutos ante ciertos solventes clorados — la tabla documentará el breakthrough time y la tasa de permeación para tu operación. Es el documento técnico-legal que valida la selección ante una auditoría.' },
+  { t: 'Verifica que los monitores de gas que entren a la zona de riesgo tengan certificación para atmósferas explosivas (por ejemplo, ATEX o Clase I División 1) acorde con la clasificación del área.' },
+  { t: 'Arma el paquete documental del plan de respuesta: tabla de permeación, ficha técnica NFPA 1990 con laboratorio verificable, procedimiento de donning/doffing, guía de descontaminación y protocolo de calibración del monitor. Protección Civil y aseguradoras industriales exigen estos documentos para validar el plan.' },
 ];
 
 /* ── Artículos del blog ───────────────────────────────────────────────────── */
