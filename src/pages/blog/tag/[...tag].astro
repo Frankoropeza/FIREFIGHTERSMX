@@ -19,7 +19,7 @@ import { tagIndexable } from '@lib/blog-taxonomia';
 import { bloqueCategorias, bloqueServicios, bloqueIndustrias } from '@lib/l2';
 import {
   bloqueCategoriasBlog, bloqueTemasBlog, bloqueRecursosBlog, etiquetasPorFrecuencia,
-  hrefTag, tituloArchivo, descripcionArchivo,
+  hrefTag, descripcionArchivo,
 } from '@lib/blog-l2';
 import type { GetStaticPaths } from 'astro';
 
@@ -47,7 +47,7 @@ const canonicalURL = `${SITE.url}/blog/tag/${tagSlug}/`;
 const n = posts.length;
 
 const seoMeta = {
-  title: tituloArchivo(tag),
+  title: `Artículos sobre ${tag}`,
   description: descripcionArchivo(tag),
   canonicalURL,
   /* Una etiqueta que no reúne varios artículos no es un destino de búsqueda:
