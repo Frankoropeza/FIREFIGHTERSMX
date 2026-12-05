@@ -43,7 +43,7 @@ const entrada = vacio ? null : entradaGuia(`empresas/${giro}/${estado.slug}`);
 const canonicalURL = `${SITE.url}/empresas/${giro}/${estado.slug}/`;
 const tituloCorto = `${g.labelCorto} en ${estado.nombre}`;
 const seoMeta = {
-  title: giro === 'venta-equipo' ? `Proveedores de EPP y equipo de bomberos en ${estado.nombre}` : `Empresas de ${g.sustantivo} en ${estado.nombre}`,
+  title: giro === 'venta-equipo' ? `Equipo de bomberos y EPP en ${estado.nombre}` : `Empresas de ${g.sustantivo} en ${estado.nombre}`,
   description: vacio
     ? `Directorio de empresas de ${g.sustantivo} en ${estado.nombre}. Aún no hay empresas registradas en este giro y estado: registra la tuya gratis.`
     : (() => {

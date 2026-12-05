@@ -139,9 +139,10 @@ const plaza =
 const sufijoPlaza = plaza ? ` (${plaza})` : '';
 const sede = plaza ? `${plaza}, ${edo.abreviatura}` : edo.abreviatura;
 const sufijoLocal = ` — ${sede}`;
+const nombreTitulo = e.nombre.replace(/^Comercializadora de Equipo de Seguridad Industrial (?=Arca Safety)/i, 'Equipo de seguridad industrial ');
 const tituloSEO = `${tituloCorto}${sufijoPlaza}`.length <= TITULO_MAX
   ? `${tituloCorto}${sufijoPlaza}`
-  : `${acortarTitulo(e.nombre, TITULO_MAX - sufijoLocal.length)}${sufijoLocal}`;
+  : `${acortarTitulo(nombreTitulo, TITULO_MAX - sufijoLocal.length)}${sufijoLocal}`;
 const tituloFicha = nombreRepetido ? `${e.nombre} — ${plaza ?? e.ciudad}, ${edo.abreviatura}` : e.nombre;
 /* Meta description cortada en palabra completa; nunca termina en conjunción, preposición o artículo suelto */
 const recorta = (s: string, n = 155) => {
