@@ -102,14 +102,14 @@ const bloques = [
     actual={tag}
     eyebrow={`Etiqueta · ${n} artículo${n !== 1 ? 's' : ''}`}
     posts={posts}
-    h2={`Artículos sobre ${tag}`}
+    h2={`Publicaciones recientes sobre ${tag}`}
     lead={`${n === 1 ? 'Un artículo' : `${n} artículos`} del blog técnico que tratan este tema, con el equipo contra incendio relacionado en cada uno.`}
     ariaLabel={`Artículos sobre ${tag}`}
     bloques={bloques}
     actualHref={hrefTag(tag)}
     vacio="No hay artículos publicados con esta etiqueta todavía."
   >
-    <Fragment slot="titulo"><span style="color:var(--c-accent)">#</span>{tag}</Fragment>
+    <Fragment slot="titulo">Artículos sobre <span style="color:var(--c-accent)">{tag}</span></Fragment>
 
     <Fragment slot="texto">
       <p class="text-sm leading-relaxed" style="color:var(--c-text-2)">
