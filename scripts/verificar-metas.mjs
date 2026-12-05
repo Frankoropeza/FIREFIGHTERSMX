@@ -2,7 +2,7 @@
 /**
  * verificar-metas — gate de títulos meta y meta descriptions (regla de Frank, 2026-10-03):
  *   · ninguna meta lleva la marca (title, description, og:*, twitter:*, author, publisher, copyright);
- *   · title ≤ 70 caracteres; description entre 70 y 160, cerrada (sin «…»);
+ *   · title ≤ 60 caracteres; description entre 70 y 160, cerrada (sin «…»);
  *   · títulos y descripciones no se repiten entre páginas indexables.
  * Uso: node scripts/verificar-metas.mjs dist
  */
@@ -40,7 +40,7 @@ for (const p of paginas) {
     if (MARCA.test(ent(v)) && !/^(og:url|twitter:url|og:image|twitter:image)/.test(k)) errores.push(`${url} · marca en <meta ${k}>: ${ent(v).slice(0, 90)}`);
   }
   if (MARCA.test(title)) errores.push(`${url} · marca en <title>: ${title}`);
-  if ([...title].length > 70) errores.push(`${url} · title de ${[...title].length} caracteres`);
+  if ([...title].length > 60) errores.push(`${url} · title de ${[...title].length} caracteres`);
   if (!desc) errores.push(`${url} · sin meta description`);
   else {
     if (desc.length > 160) errores.push(`${url} · description de ${desc.length} caracteres`);

@@ -340,12 +340,15 @@ const servicios3 = estacion.servicios.slice(0, 3).map(capacidadLabel).join(', ')
 // otra es justo la cola del nombre. Ahora el nombre va completo y lo que se
 // cae, si no cabe, es la ciudad — que además ya viene en el nombre en la
 // mayoría de estos casos.
-const nombreLimpio = estacion.nombre.replace(/["“”]/g, '').trim();
+const nombreCompleto = estacion.nombre.replace(/["“”]/g, '').trim();
+const nombreLimpio = nombreCompleto.length > 52
+  ? nombreCompleto.replace(/H\. Cuerpo de Bomberos Voluntarios de /, 'Bomberos Voluntarios de ').replace(/Protección Civil y Bomberos de /, 'PC y Bomberos de ')
+  : nombreCompleto;
 const ubicacionTitulo = `${estacion.ciudad}, ${estado.abreviatura}`;
 const seoTitle =
-  `${nombreLimpio} — ${ubicacionTitulo}`.length <= 70
+  `${nombreLimpio} — ${ubicacionTitulo}`.length <= 60
     ? `${nombreLimpio} — ${ubicacionTitulo}`
-    : `${nombreLimpio}, ${estado.abreviatura}`.length <= 70
+    : `${nombreLimpio}, ${estado.abreviatura}`.length <= 60
       ? `${nombreLimpio}, ${estado.abreviatura}`
       : nombreLimpio;
 /** Recorta en límite de palabra, sin cortar a media sílaba (máx. 158). */

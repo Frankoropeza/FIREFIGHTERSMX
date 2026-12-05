@@ -107,7 +107,7 @@ const bloques = [
     actualHref={hrefCategoria(category)}
     vacio="No hay artículos publicados en esta categoría todavía."
   >
-    <Fragment slot="titulo">
+    <Fragment slot="titulo">Guías de{' '}
       {category.split(' ').map((word, i) => (
         i === 0 ? <span>{word} </span> : <span style="color:var(--c-accent)">{word} </span>
       ))}

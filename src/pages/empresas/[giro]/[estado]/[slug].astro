@@ -1,5 +1,6 @@
 ---
 // /empresas/[giro]/[estado]/[slug] — L4: ficha de empresa
+import { acortarTitulo, TITULO_MAX } from '@lib/titulo-seo';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import EmpresaCard from '@components/empresas/EmpresaCard.astro';
@@ -26,10 +27,12 @@ export const getStaticPaths = (async () => {
   const clave = (x: Empresa) => `${x.nombre}|${x.giroPrincipal}|${x.estado}`;
   const claveConMunicipio = (x: Empresa) => `${clave(x)}|${x.municipio ?? ''}`;
   const claveConColonia = (x: Empresa) => `${claveConMunicipio(x)}|${colonia(x.direccion) ?? ''}`;
+  const vecesNombre = new Map<string, number>();
   const veces = new Map<string, number>();
   const vecesConMunicipio = new Map<string, number>();
   const vecesConColonia = new Map<string, number>();
   for (const x of todas) {
+    vecesNombre.set(x.nombre, (vecesNombre.get(x.nombre) ?? 0) + 1);
     veces.set(clave(x), (veces.get(clave(x)) ?? 0) + 1);
     vecesConMunicipio.set(claveConMunicipio(x), (vecesConMunicipio.get(claveConMunicipio(x)) ?? 0) + 1);
     vecesConColonia.set(claveConColonia(x), (vecesConColonia.get(claveConColonia(x)) ?? 0) + 1);
@@ -38,6 +41,7 @@ export const getStaticPaths = (async () => {
     params: { giro: e.giroPrincipal, estado: e.estado, slug: e.slug },
     props: {
       e,
+      nombreRepetido: (vecesNombre.get(e.nombre) ?? 0) > 1,
       /*
         Escalera de desambiguación. Se sube un peldaño sólo cuando el anterior
         deja dos fichas iguales, para no ensuciar las 1,372 que son únicas:
@@ -61,7 +65,7 @@ export const getStaticPaths = (async () => {
   }));
 }) satisfies GetStaticPaths;
 
-const { e, desambigua } = Astro.props as { e: Empresa; desambigua: 'no' | 'municipio' | 'colonia' | 'cp' };
+const { e, desambigua, nombreRepetido } = Astro.props as { e: Empresa; nombreRepetido: boolean; desambigua: 'no' | 'municipio' | 'colonia' | 'cp' };
 const g = giroMap[e.giroPrincipal];
 const edo = estadoMeta(e.estado)!;
 const plan = planConfig[e.plan];
@@ -133,12 +137,12 @@ const plaza =
         ? `C.P. ${e.codigoPostal}`
         : undefined;
 const sufijoPlaza = plaza ? ` (${plaza})` : '';
-const tituloSEO =
-  `${tituloCorto}${sufijoPlaza}`.length <= 70
-    ? `${tituloCorto}${sufijoPlaza}`
-    : `${e.nombre}, ${edo.abreviatura}${sufijoPlaza}`.length <= 70
-      ? `${e.nombre}, ${edo.abreviatura}${sufijoPlaza}`
-      : `${e.nombre}${sufijoPlaza}`;
+const sede = plaza ? `${plaza}, ${edo.abreviatura}` : edo.abreviatura;
+const sufijoLocal = ` — ${sede}`;
+const tituloSEO = `${tituloCorto}${sufijoPlaza}`.length <= TITULO_MAX
+  ? `${tituloCorto}${sufijoPlaza}`
+  : `${acortarTitulo(e.nombre, TITULO_MAX - sufijoLocal.length)}${sufijoLocal}`;
+const tituloFicha = nombreRepetido ? `${e.nombre} — ${plaza ?? e.ciudad}, ${edo.abreviatura}` : e.nombre;
 /* Meta description cortada en palabra completa; nunca termina en conjunción, preposición o artículo suelto */
 const recorta = (s: string, n = 155) => {
   const t = s.replace(/\s+/g, ' ').trim(); if (t.length <= n) return t;
@@ -221,7 +225,7 @@ const iconPin = `<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circ
         {e.plan !== 'basico' && <span class="font-display text-2xs uppercase tracking-wider px-2 py-1" style={`color:${plan.color};background:${plan.bgColor};border:1px solid ${plan.color}55`}>{plan.label}</span>}
         <span class="font-display text-2xs uppercase tracking-wider px-2 py-1" title={conf.descripcion} style={`color:${conf.color};background:${conf.bgColor};border:1px solid ${conf.color}33`}>{conf.label}{verif && ` · ${verif}`}</span>
       </div>
-      <h1 id="ficha-heading" class="font-display font-bold mb-3" style="color:var(--c-ink);font-size:clamp(1.9rem,4.2vw,3.4rem);line-height:1">{e.nombre}</h1>
+      <h1 id="ficha-heading" class="font-display font-bold mb-3" style="color:var(--c-ink);font-size:clamp(1.9rem,4.2vw,3.4rem);line-height:1">{tituloFicha}</h1>
       {e.razonSocial && <p class="font-display text-sm uppercase tracking-wider mb-4" style="color:var(--forge-300)">{e.razonSocial}</p>}
       <p class="flex items-start gap-2 text-sm mb-0" style="color:var(--c-text-2)">
         <span>{e.direccion ? `${e.direccion} · ` : ''}{e.ciudad}{e.municipio !== e.ciudad ? `, ${e.municipio}` : ''}, {edo.nombre}</span>
