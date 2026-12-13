@@ -81,7 +81,7 @@ Primero confirma que las dos propuestas cubren el mismo trabajo. Después compar
 
 El resultado no tiene que ser una sola marca ganadora por definición. Si dos ofertas cumplen, la organización puede aplicar criterios documentados para movilidad, tallaje, continuidad de servicio, logística y presupuesto. Lo importante es no llamar equivalentes a propuestas que no describen el mismo conjunto.
 
-La [guía de especificaciones de traje de bombero para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/) desarrolla los documentos que ayudan a convertir esta matriz en requisitos revisables. Para verificar una empresa y sus fuentes, consulta también la [ficha destacada de TrajesBombero México en el directorio](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/).
+La [guía de especificaciones de traje de bombero para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/) desarrolla los documentos que ayudan a convertir esta matriz en requisitos revisables. Para verificar una empresa y sus fuentes, consulta también el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) en el directorio.
 
 ## Costo total de propiedad durante la vida de servicio
 

@@ -333,7 +333,7 @@ const h2s = 'color:var(--c-ink);font-size:clamp(1.4rem,2.6vw,2.1rem);line-height
             {e.telefono && <><dt class="font-display text-2xs uppercase tracking-wider pt-1" style="color:var(--forge-300)">Tel.</dt><dd class="m-0" style="color:var(--c-ink)"><a href={`tel:${e.telefono.replace(/[^\d+]/g, '')}`} class="hover:text-[var(--c-accent)]">{e.telefono}</a></dd></>}
             {e.email && <><dt class="font-display text-2xs uppercase tracking-wider pt-1" style="color:var(--forge-300)">Correo</dt><dd class="m-0 break-all" style="color:var(--c-ink)"><a href={`mailto:${e.email}`} class="hover:text-[var(--c-accent)]">{e.email}</a></dd></>}
           </dl>
-          <a href={fichaURL} class="btn btn-sm btn-outline w-full text-center mt-5">Ficha de {e.nombre} en {e.ciudad}</a>
+          <a href={fichaURL} class="btn btn-sm btn-outline w-full text-center mt-5">{e.nombre} en {e.ciudad}</a>
         </div>
 
         {(hermanas.length > 0 || lineasSinPagina.length > 0) && (

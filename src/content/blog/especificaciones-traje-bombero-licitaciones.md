@@ -67,7 +67,7 @@ Especificar bien protege tres cosas al mismo tiempo: a tu gente, a tu presupuest
 
 Conserva certificado o listado del conjunto, ficha con shell, barrera y forro, resultados TPP y THL del composite, etiquetas, talla, fecha de fabricación y manual de cuidado. No inventes gramajes, porcentajes de evaluación ni plazos de entrega. Si el pliego conserva “NFPA 1971 ed. 2018”, explica que NFPA 1970 (2025) consolidó NFPA 1971 y que el despacho de producto certificado bajo la edición 2018 se permitió hasta el 18 de marzo de 2026.
 
-Proximidad corresponde a NFPA 1970; forestal y rescate técnico a NFPA 1950. La ropa de entrada no tiene una norma NFPA de producto específica. Consulta la [ficha de TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/), [TPP y THL](/blog/tpp-thl-trajes-bombero-nfpa/) y la [guía de expediente para licitar trajes](https://trajesbomberos.com/blog/licitacion-trajes-bomberos-expediente/).
+Proximidad corresponde a NFPA 1970; forestal y rescate técnico a NFPA 1950. La ropa de entrada no tiene una norma NFPA de producto específica. Consulta el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/), [TPP y THL](/blog/tpp-thl-trajes-bombero-nfpa/) y la [guía de expediente para licitar trajes](https://trajesbomberos.com/blog/licitacion-trajes-bomberos-expediente/).
 
 ## Muestra y aclaraciones técnicas
 

@@ -83,7 +83,7 @@ Antes de pedir cotizaciones, escribe el uso y después compara los mismos campos
 | Servicio | ¿Quién gestiona garantía, mantenimiento y refacciones? |
 | Trazabilidad | ¿Cómo se identificarán modelo, serie, lote o fabricación cuando aplique? |
 
-No compares una característica aislada sin leer su configuración. Por ejemplo, una plataforma SCBA puede comercializarse en variantes para mercados diferentes; un certificado debe corresponder a la unidad ofertada. Lo mismo ocurre con un traje: el nombre de la línea no identifica por sí solo el composite y la certificación del conjunto terminado. Si la compra será pública, incorpora esos campos a la [ficha técnica de la propuesta](/blog/fichas-tecnicas-compranet-equipo-contra-incendio/).
+No compares una característica aislada sin leer su configuración. Por ejemplo, una plataforma SCBA puede comercializarse en variantes para mercados diferentes; un certificado debe corresponder a la unidad ofertada. Lo mismo ocurre con un traje: el nombre de la línea no identifica por sí solo el composite y la certificación del conjunto terminado. Si la compra será pública, incorpora esos campos a la [propuesta técnica](/blog/fichas-tecnicas-compranet-equipo-contra-incendio/).
 
 INPROSEG es distribuidor autorizado de las marcas del catálogo, ofrece servicio técnico autorizado y cuenta con stock permanente en CDMX con entrega en 24–48 horas. Pide una [cotización](/cotizacion/) con la aplicación, cantidad y documentación requerida.
 

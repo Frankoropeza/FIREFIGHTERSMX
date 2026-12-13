@@ -93,7 +93,7 @@ Pide que cada oferta use el mismo alcance. De otra forma, una cifra menor puede 
 5. Confirma tallas, DRD si aplica, cinta, cierres y refuerzos.
 6. Recibe etiquetas, manuales, certificado o listado y fecha de fabricación.
 
-La [ficha de TrajesBombero México](/blog/trajesbombero-mexico-proveedor-especializado-trajes-bomberos/) muestra por qué una partida debe identificar el conjunto. Puedes revisar modelos por uso en el [catálogo de trajes para bombero](/productos/trajes-bombero/) y comparar el costo con [la guía de precio de un traje](/blog/cuanto-cuesta-un-traje-de-bombero/), sin perder de vista qué incluye cada total.
+El perfil de [TrajesBombero México](/blog/trajesbombero-mexico-proveedor-especializado-trajes-bomberos/) muestra por qué una partida debe identificar el conjunto. Puedes revisar modelos por uso en el [catálogo de trajes para bombero](/productos/trajes-bombero/) y comparar el costo con [la guía de precio de un traje](/blog/cuanto-cuesta-un-traje-de-bombero/), sin perder de vista qué incluye cada total.
 
 ## ¿Cuándo inspeccionas y retiras el equipo?
 

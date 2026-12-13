@@ -116,7 +116,7 @@ NFPA 1850 (2026), antes NFPA 1851, sitúa el retiro de conjuntos estructurales y
 
 Usa una lista por persona, no una revisión general de cajas. Pide fabricante, modelo, familia, talla y composite de chaquetón y pantalonera; para casco, monja, guantes, botas, ERA y PASS, registra su modelo y talla cuando corresponda. Anota DRD, cinta, refuerzos, manuales y fecha de fabricación.
 
-La [ficha de TrajesBombero México en el directorio](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) ilustra el desglose por familia. Esa disciplina evita adjudicar una muestra y recibir una combinación distinta. También te permite rastrear un cambio de talla o componente durante la vida útil.
+El perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) en el directorio ilustra el desglose por familia. Esa disciplina evita adjudicar una muestra y recibir una combinación distinta. También te permite rastrear un cambio de talla o componente durante la vida útil.
 
 La lista funciona mejor si la recorres con la persona que recibirá el equipo. No entregues cajas cerradas para esperar a la primera emergencia: pídele que se coloque cada pieza en el orden de su procedimiento y observa cuello, muñecas, cintura, bastas, máscara y arnés. Después, anota cualquier interferencia con radio, herramientas o visibilidad.
 

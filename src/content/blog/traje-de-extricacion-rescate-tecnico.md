@@ -99,7 +99,7 @@ Una buena especificación permite comparar ofertas. Parte de las tareas y los ri
 5. Haz ejercicios controlados para revisar movilidad, visibilidad y puntos de enganche.
 6. Al recibir, compara etiquetas, tallas, diseño de cinta y manuales con la partida adjudicada.
 
-Para ordenar ese expediente, la [ficha de TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) muestra la información técnica útil al comparar prendas. Después de la recepción, el programa de la corporación sigue al conjunto: la [inspección, cuidado y vida útil del traje](/blog/inspeccion-cuidado-vida-util-traje-bombero/) explica por qué los manuales deben acompañarlo desde el primer día.
+Para ordenar ese expediente, el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) muestra la información técnica útil al comparar prendas. Después de la recepción, el programa de la corporación sigue al conjunto: la [inspección, cuidado y vida útil del traje](/blog/inspeccion-cuidado-vida-util-traje-bombero/) explica por qué los manuales deben acompañarlo desde el primer día.
 
 ## Checklist antes de recibir los trajes
 

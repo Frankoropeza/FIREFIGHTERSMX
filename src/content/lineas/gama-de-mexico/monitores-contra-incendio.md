@@ -159,7 +159,7 @@ relacionados:
   - titulo: "Boquillas contra incendio de Gama de México"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/boquillas-contra-incendio/"
     nota: "El otro extremo de la descarga: 15 a 325 GPM a mano o en gabinete"
-  - titulo: "Ficha de Gama de México en Querétaro"
+  - titulo: "Gama de México en Querétaro"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/"
     nota: "Servicios, condiciones comerciales y las otras cinco líneas del catálogo"
   - titulo: "Gama de México en la Ciudad de México (Santa Fe)"

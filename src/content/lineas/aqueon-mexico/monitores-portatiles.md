@@ -62,7 +62,7 @@ faq:
   - pregunta: "¿Dónde consulto la categoría publicada por AQUEON?"
     respuesta: "El enlace oficial lleva a monitores portátiles. Verifique ahí la oferta vigente y pida la ficha del modelo cotizado."
 relacionados:
-  - titulo: "Ficha de AQUEON México"
+  - titulo: "AQUEON México"
     url: "/empresas/equipos-contra-incendio/ciudad-de-mexico/aqueon-mexico/"
   - titulo: "Monitores fijos de AQUEON"
     url: "/empresas/equipos-contra-incendio/ciudad-de-mexico/aqueon-mexico/monitores-fijos/"

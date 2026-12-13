@@ -441,20 +441,20 @@ const catArticulos: Record<string, SbArt[]> = {
   'Cámaras Térmicas': [
     { label: 'NFPA 1930: qué certifica y qué no', desc: 'Guía técnica para evaluadores y licitadores', href: '/blog/nfpa-1801-camaras-termicas-bomberos' },
     { label: 'FLIR vs MSA vs Bullard', desc: 'Comparativa técnica por escenario de uso', href: '/blog/flir-vs-msa-vs-bullard-camaras-termicas' },
-    { label: 'Todos los artículos de cámaras térmicas', desc: 'Comparativas, normas y criterios de selección', href: '/blog/categoria/camaras-termicas' },
+    { label: 'Artículos sobre cámaras térmicas', desc: 'Comparativas, normas y criterios de selección', href: '/blog/categoria/camaras-termicas' },
     { label: 'Detectores de gas para bomberos', desc: 'MSA, Industrial Scientific y Dräger comparados', href: '/blog/detectores-gas-bomberos-msa-industrial-scientific-draeger' },
   ],
   'Equipos HAZMAT': [
     { label: 'Niveles EPA A, B, C y D explicados', desc: 'Cuándo usar cada nivel y qué protege', href: '/blog/niveles-proteccion-hazmat-epa-abc' },
     { label: 'Tablas de permeación DuPont vs Lakeland', desc: 'Cómo leerlas y usarlas en la selección', href: '/blog/tablas-permeacion-dupont-lakeland-hazmat' },
     { label: 'Detectores de gas: MSA vs Dräger', desc: 'Reconocimiento y monitoreo continuo en HAZMAT', href: '/blog/detectores-gas-bomberos-msa-industrial-scientific-draeger' },
-    { label: 'Todos los artículos de HAZMAT', desc: 'Niveles EPA, permeación y selección de traje', href: '/blog/categoria/equipos-hazmat' },
+    { label: 'Artículos sobre HAZMAT', desc: 'Niveles EPA, permeación y selección de traje', href: '/blog/categoria/equipos-hazmat' },
   ],
   'Herramientas Rescate': [
     { label: 'Holmatro vs Lukas — comparativa', desc: 'Acero de ultra-alta resistencia y excarcelación', href: '/blog/holmatro-vs-lukas-herramientas-rescate' },
     { label: 'Normas de herramientas de rescate', desc: 'NFPA 1936 (hoy NFPA 1960) y EN 13204', href: '/blog/nfpa-1936-herramientas-rescate-excarcelacion' },
     { label: 'Herramientas hidráulicas de rescate', desc: 'Holmatro, Hurst y Weber comparados', href: '/blog/herramientas-hidraulicas-rescate-holmatro-hurst-weber' },
-    { label: 'Todos los artículos de rescate', desc: 'Excarcelación, normas y comparativas de equipo', href: '/blog/categoria/herramientas-rescate' },
+    { label: 'Artículos sobre rescate', desc: 'Excarcelación, normas y comparativas de equipo', href: '/blog/categoria/herramientas-rescate' },
   ],
   'Extintores': [
     { label: 'NOM-002-STPS: dotación obligatoria de extintores', desc: 'Cómo calcular la dotación por área y riesgo', href: '/blog/nom-002-stps-dotacion-extintores' },
@@ -920,7 +920,7 @@ const seoDesc = metaCerrada(product.description, [
                 </ul>
                 <div class="px-5 py-4" style="border-top:1px solid var(--c-line)">
                   <a href={whatsappUrl(`Hola, necesito asesoría para saber si el ${product.title} es la opción correcta para mi operación.`)} target="_blank" rel="noopener" class="text-xs font-display font-semibold hover:text-[var(--c-accent)]" style="color:var(--forge-300)">
-                    Consulta técnica gratuita 
+                    Asesoría técnica por WhatsApp
                   </a>
                 </div>
               </div>
@@ -1161,7 +1161,7 @@ const seoDesc = metaCerrada(product.description, [
             </div>
             <div class="px-4 py-3">
               <a href="/productos" class="text-2xs font-display font-semibold hover:text-[var(--c-accent)]" style="color:var(--forge-300)">
-                Todos los productos para bomberos 
+                Productos para bomberos
               </a>
             </div>
           </div>
@@ -1183,7 +1183,7 @@ const seoDesc = metaCerrada(product.description, [
             </div>
             <div class="px-4 py-3" style="border-top:1px solid var(--c-line)">
               <a href="/blog" class="text-2xs font-display font-semibold hover:text-[var(--c-accent)]" style="color:var(--forge-300)">
-                Todos los artículos del blog técnico 
+                Artículos del blog técnico
               </a>
             </div>
           </div>
@@ -1279,7 +1279,7 @@ const seoDesc = metaCerrada(product.description, [
             </p>
           </div>
           <a href={brandPath} class="btn btn-ghost max-w-full min-w-0 whitespace-normal text-center">
-            Todos los modelos {product.brand} 
+            Modelos {product.brand}
           </a>
         </div>
       </div>

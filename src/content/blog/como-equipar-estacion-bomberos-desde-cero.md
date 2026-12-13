@@ -81,7 +81,7 @@ Y un consejo que pocos siguen y todos agradecen después: aparta desde el inicio
 
 Equipar una estación es un proyecto, con sus etapas y sus decisiones, no una compra suelta de fin de mes. En INPROSEG acompañamos el proceso completo: definimos el equipo según tu perfil de riesgo, armamos la cotización por etapas, entregamos con la documentación en regla y seguimos disponibles para el servicio en los 32 estados.
 
-Para estructurar una requisición, consulta el [catálogo de productos](/productos/) y la ficha de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/). INPROSEG puede preparar una [cotización](/cotizacion/) con el perfil de riesgo y la documentación disponible por partida.
+Para estructurar una requisición, consulta el [catálogo de productos](/productos/) y el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/). INPROSEG puede preparar una [cotización](/cotizacion/) con el perfil de riesgo y la documentación disponible por partida.
 
 ## Almacenamiento, inventario y mantenimiento desde el inicio
 
@@ -89,7 +89,7 @@ Reserva desde el proyecto un espacio para guardar EPP limpio y seco, cilindros y
 
 Crea un inventario con categoría, fabricante, modelo, número de serie o lote cuando exista, fecha de fabricación, persona o unidad asignada, condición y próxima acción de servicio. El inventario no reemplaza una inspección técnica; permite programarla y probar que una pieza se revisó conforme al programa definido. Cuando se dé de baja una prenda o componente, registra la razón y conserva el historial de sustitución.
 
-Para mangueras y accesorios de ataque, la [ficha de LGA Contra Incendios](/empresas/equipos-contra-incendio/queretaro/lga-contra-incendios/), con base en Querétaro, es de las más detalladas del directorio: desglosa su catálogo de mangueras por tipo de construcción, un buen ejemplo del nivel de detalle que conviene exigir al cotizar.
+Para mangueras y accesorios de ataque, el perfil de [LGA Contra Incendios](/empresas/equipos-contra-incendio/queretaro/lga-contra-incendios/), con base en Querétaro, es de los más detallados del directorio: desglosa su catálogo de mangueras por tipo de construcción, un buen ejemplo del nivel de detalle que conviene exigir al cotizar.
 
 ## Preguntas frecuentes
 

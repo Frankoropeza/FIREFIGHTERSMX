@@ -152,7 +152,7 @@ relacionados:
   - titulo: "Monitores contra incendio de Gama de México"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/monitores-contra-incendio/"
     nota: "La descarga exterior de alto caudal que el hidrante alimenta"
-  - titulo: "Ficha de Gama de México en Querétaro"
+  - titulo: "Gama de México en Querétaro"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/"
     nota: "Servicios, condiciones comerciales y el catálogo completo"
   - titulo: "Gama de México en la Ciudad de México (Santa Fe)"

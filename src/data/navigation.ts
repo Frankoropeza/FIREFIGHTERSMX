@@ -164,7 +164,7 @@ export const navigation: { main: NavItem[] } = { main: [
   {
     label: "Servicios",
     href: "/servicios",
-    hubLabel: "Todos los servicios",
+    hubLabel: "Servicios contra incendio",
     children: [
       { label: "Capacitación Certificada",   href: "/servicios/capacitacion",           description: "NFPA, NOM-002, brigadas" },
       { label: "Mantenimiento y Recarga",    href: "/servicios/mantenimiento",          description: "NFPA 1850, extintores" },

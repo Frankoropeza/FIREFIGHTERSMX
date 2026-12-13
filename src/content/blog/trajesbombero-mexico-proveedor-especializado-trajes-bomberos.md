@@ -20,7 +20,7 @@ image:
 > - La cotización identifica el composite y cada partida.
 > - El estructural corresponde a ataque interior; el brigadista, a otra tarea.
 > - La fecha de fabricación importa desde la recepción.
-> - Su [ficha destacada](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) reúne los datos publicados.
+> - El perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) reúne los datos publicados.
 
 ## ¿Qué trajes de bombero ofrece?
 

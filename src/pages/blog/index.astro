@@ -37,7 +37,7 @@ const recursos = [
   { label: 'Normas y certificaciones', desc: 'Qué NOM y NFPA aplican', href: '/certificaciones' },
   { label: 'Servicios contra incendio', desc: 'Capacitación · Mantenimiento', href: '/servicios' },
   { label: 'Industrias que atendemos', desc: 'Bomberos · Industria · PC', href: '/industrias' },
-  { label: 'Conoce la empresa', desc: 'Quiénes somos y cobertura', href: '/empresa' },
+  { label: 'Empresa', desc: 'Quiénes somos y cobertura', href: '/empresa' },
 ];
 
 /* ─── Plantilla L2 (2026-10) ─────────────────────────────────── */
@@ -189,7 +189,7 @@ const collectionSchema = {
 
             <!-- Filtros por categoría (JS para UX, href para SEO/accesibilidad) -->
             <div class="flex flex-wrap gap-2 mb-8" id="blog-filters" role="group" aria-label="Filtrar por categoría">
-              <a href="/blog/" class="blog-filter is-active" data-filter="all">Todos</a>
+              <a href="/blog/" class="blog-filter is-active" data-filter="all">Artículos del blog</a>
               {categories.map((cat) => (
                 <a href={`/blog/categoria/${slugify(cat)}/`} class="blog-filter" data-filter={cat}>{cat}</a>
               ))}

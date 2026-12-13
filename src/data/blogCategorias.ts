@@ -12,7 +12,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/certificaciones/",
-        label: "Consulta criterios de normatividad y certificaciones",
+        label: "Criterios de normatividad y certificaciones",
       },
     ],
   },
@@ -24,7 +24,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/servicios/",
-        label: "Conoce servicios para brigadas y protección contra incendio",
+        label: "Servicios para brigadas y protección contra incendio",
       },
     ],
   },
@@ -36,7 +36,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/camaras-termicas/",
-        label: "Explora cámaras térmicas para respuesta a emergencias",
+        label: "Cámaras térmicas para respuesta a emergencias",
       },
     ],
   },
@@ -60,7 +60,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/servicios/",
-        label: "Consulta servicios de capacitación y seguridad contra incendio",
+        label: "Servicios de capacitación y seguridad contra incendio",
       },
     ],
   },
@@ -72,7 +72,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/drones-emergencia/",
-        label: "Explora drones de emergencia con cámara térmica",
+        label: "Drones de emergencia con cámara térmica",
       },
     ],
   },
@@ -84,7 +84,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/trajes-bombero/",
-        label: "Conoce trajes y equipo de protección para bomberos",
+        label: "Trajes y equipo de protección para bomberos",
       },
     ],
   },
@@ -96,7 +96,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/hazmat/",
-        label: "Explora equipos HAZMAT para respuesta especializada",
+        label: "Equipos HAZMAT para respuesta especializada",
       },
     ],
   },
@@ -120,7 +120,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/extintores/",
-        label: "Consulta tipos de extintores y sus aplicaciones",
+        label: "Tipos de extintores y sus aplicaciones",
       },
     ],
   },
@@ -132,7 +132,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/",
-        label: "Explora las categorías de equipo contra incendio",
+        label: "Categorías de equipo contra incendio",
       },
     ],
   },
@@ -144,7 +144,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/herramientas-rescate/",
-        label: "Explora herramientas hidráulicas y de rescate",
+        label: "Herramientas hidráulicas y de rescate",
       },
     ],
   },
@@ -156,7 +156,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/sistemas-ci/",
-        label: "Consulta sistemas fijos de protección contra incendio",
+        label: "Sistemas fijos de protección contra incendio",
       },
     ],
   },
@@ -180,7 +180,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/certificaciones/",
-        label: "Consulta referencias de normatividad y certificaciones",
+        label: "Referencias de normatividad y certificaciones",
       },
     ],
   },
@@ -192,7 +192,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/sistemas-ci/",
-        label: "Explora sistemas contra incendio para inmuebles",
+        label: "Sistemas contra incendio para inmuebles",
       },
     ],
   },
@@ -205,7 +205,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
       {
         href: "/licitaciones/",
         label:
-          "Consulta información para licitaciones de equipo contra incendio",
+          "Información para licitaciones de equipo contra incendio",
       },
     ],
   },
@@ -217,7 +217,7 @@ export const blogCategorias: Record<string, BlogCategoryIntro> = {
     enlaces: [
       {
         href: "/productos/trajes-bombero/",
-        label: "Explora trajes para bomberos y sus configuraciones",
+        label: "Trajes para bomberos y sus configuraciones",
       },
     ],
   },

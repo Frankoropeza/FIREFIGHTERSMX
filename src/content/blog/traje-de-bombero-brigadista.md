@@ -81,7 +81,7 @@ La ropa es sólo una parte del sistema. Un casco incompatible, un guante que dej
 
 La revisión debe hacerse vestido y en movimiento. Pide una muestra o talla de evaluación cuando el procedimiento de compra lo permita: levantar los brazos, agacharse, manipular el extintor o una radio y usar los guantes son comprobaciones más útiles que comparar fotografías. La muestra no reemplaza el documento técnico, pero permite detectar interferencias entre piezas antes de recibir una partida completa.
 
-En el catálogo existe una [ficha de conjunto Sköld Defender para brigadista](/productos/trajes-bombero/skold-defender-brigadista/) que ilustra por qué vale la pena leer la declaración exacta del fabricante. La ficha indica equivalencia con NFPA 1971 (1991), no una certificación de tercera parte bajo NFPA 1970 (2025); esa diferencia debe quedar escrita en la comparación, no diluirse en una frase publicitaria.
+En el catálogo existe el [conjunto Sköld Defender para brigadista](/productos/trajes-bombero/skold-defender-brigadista/), que ilustra por qué vale la pena leer la declaración exacta del fabricante. La ficha indica equivalencia con NFPA 1971 (1991), no una certificación de tercera parte bajo NFPA 1970 (2025); esa diferencia debe quedar escrita en la comparación, no diluirse en una frase publicitaria.
 
 ## Cómo seleccionar el traje de bombero brigadista paso a paso
 
@@ -96,7 +96,7 @@ Haz la revisión con tu responsable de seguridad y con un integrante de tu briga
 5. **Valida interfaces y tallas.** Revisa el conjunto con los accesorios que realmente se usarán; una talla correcta y el cierre adecuado importan tanto como la tela.
 6. **Registra recepción y cuidado.** Conserva etiquetas, fichas, fecha de fabricación, manuales y el responsable de las inspecciones para que el equipo siga siendo identificable durante su uso.
 
-El proceso es compatible con adquisiciones públicas o privadas. En una licitación, la [ficha destacada de TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) puede servir para ubicar a un proveedor del giro, mientras que [las especificaciones de traje de bombero para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/) explican cómo separar requisitos verificables de frases ambiguas. Ninguno de esos enlaces sustituye la validación de la empresa usuaria sobre su propio riesgo.
+El proceso es compatible con adquisiciones públicas o privadas. En una licitación, el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) puede servir para ubicar a un proveedor del giro, mientras que [las especificaciones de traje de bombero para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/) explican cómo separar requisitos verificables de frases ambiguas. Ninguno de esos enlaces sustituye la validación de la empresa usuaria sobre su propio riesgo.
 
 ### Criterios para comparar cotizaciones de brigadista sin perder el contexto
 

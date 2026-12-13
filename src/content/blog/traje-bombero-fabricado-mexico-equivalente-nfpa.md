@@ -72,7 +72,7 @@ Tampoco descarte de entrada la fabricación nacional por el prejuicio de que tod
 
 ---
 
-La [guía de especificaciones para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/) ayuda a ordenar evidencia. También consulta el [catálogo de trajes](/productos/trajes-bombero/) y la [ficha de TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) para identificar las familias disponibles, sin sustituir la documentación del fabricante.
+La [guía de especificaciones para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/) ayuda a ordenar evidencia. También consulta el [catálogo de trajes](/productos/trajes-bombero/) y el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) para identificar las familias disponibles, sin sustituir la documentación del fabricante.
 
 ## Preguntas frecuentes
 

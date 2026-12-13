@@ -60,7 +60,7 @@ Cuando revises una cotización o redactes bases, no te quedes con la frase "cump
 4. La **hoja de datos** con los valores THL y TPP del modelo exacto que cotizan.
 5. Las **instrucciones de cuidado** conforme a NFPA 1850, porque de ellas depende la garantía y la vida útil.
 
-Como apoyo para redactar los requisitos, consulta [especificaciones de trajes para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/), la [ficha de TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) y el [catálogo de trajes](/productos/trajes-bombero/). Un modelo que ilustra cómo se identifica una familia de producto es [Globe G-XTREME 3.0](/productos/trajes-bombero/globe-gxtreme-3/).
+Como apoyo para redactar los requisitos, consulta [especificaciones de trajes para licitaciones](/blog/especificaciones-traje-bombero-licitaciones/), el perfil de [TrajesBombero México](/empresas/venta-equipo/ciudad-de-mexico/trajesbombero-mexico/) y el [catálogo de trajes](/productos/trajes-bombero/). Un modelo que ilustra cómo se identifica una familia de producto es [Globe G-XTREME 3.0](/productos/trajes-bombero/globe-gxtreme-3/).
 
 Al final, la NFPA 1970 no te pide aprender de nuevo tu oficio. Te pide actualizar una palabra en tus especificaciones y exigir una capucha que antes era opcional. Es poco esfuerzo a cambio de años de protección bien fundada para tu gente.
 

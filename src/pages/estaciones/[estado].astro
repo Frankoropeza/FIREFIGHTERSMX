@@ -288,7 +288,7 @@ const checkIcon = ``;
         </div>
         <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por tipo">
           <button type="button" class="est-filter font-display text-2xs px-3 py-1.5" data-tipo="todos"
-            style="color:#FFFFFF;background:var(--c-accent);border:1px solid var(--c-accent)">Todos</button>
+            style="color:#FFFFFF;background:var(--c-accent);border:1px solid var(--c-accent)">Estaciones del estado</button>
           {tiposUnicos.map((t) => (
             <button type="button" class="est-filter font-display text-2xs px-3 py-1.5" data-tipo={t}
               style={`color:${tipoConfig[t].color};background:transparent;border:1px solid ${tipoConfig[t].color}40`}>{tipoConfig[t].label}</button>
@@ -532,7 +532,7 @@ const checkIcon = ``;
                 aria-label={`${o.nombre} — ${o.estaciones.length} estaciones`}>
                 <div class="flex items-start justify-between gap-3">
                   <div>
-                    <span class="font-display font-bold text-2xs uppercase tracking-[0.2em] mb-1 block" style="color:var(--forge-300)">
+                    <span aria-hidden="true" class="font-display font-bold text-2xs uppercase tracking-[0.2em] mb-1 block" style="color:var(--forge-300)">
                       {o.abreviatura} · {o.region}
                     </span>
                     <h3 class="font-display font-bold text-base leading-tight group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">

@@ -151,7 +151,7 @@ relacionados:
   - titulo: "Monitores contra incendio de Gama de México"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/monitores-contra-incendio/"
     nota: "Cuando el caudal ya no se sostiene a mano: lanzadores de 700 a 2,500 GPM"
-  - titulo: "Ficha de Gama de México en Querétaro"
+  - titulo: "Gama de México en Querétaro"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/"
     nota: "Servicios, condiciones comerciales y las otras líneas del catálogo"
   - titulo: "Gama de México en la Ciudad de México (Santa Fe)"

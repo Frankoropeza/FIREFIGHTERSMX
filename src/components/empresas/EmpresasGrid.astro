@@ -42,7 +42,7 @@ const giroMeta = Object.fromEntries(giros.map((g) => [g.slug, { l: g.labelCorto,
   </div>
   {filtros.length > 0 && (
     <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar">
-      <button type="button" class="emp-filter font-display text-2xs px-3 py-1.5" data-key="todos" data-grid={id} style="color:#FFFFFF;background:var(--c-accent);border:1px solid var(--c-accent)">Todos</button>
+      <button type="button" class="emp-filter font-display text-2xs px-3 py-1.5" data-key="todos" data-grid={id} style="color:#FFFFFF;background:var(--c-accent);border:1px solid var(--c-accent)">Empresas del directorio</button>
       {filtros.map((f) => (
         <button type="button" class="emp-filter font-display text-2xs px-3 py-1.5" data-key={f.key} data-grid={id} data-color={f.color} style={`color:${f.color};background:transparent;border:1px solid ${f.color}40`}>{f.label}</button>))}
     </div>

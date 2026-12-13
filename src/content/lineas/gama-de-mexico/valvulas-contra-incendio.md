@@ -154,7 +154,7 @@ relacionados:
   - titulo: "Boquillas contra incendio de Gama de México"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/boquillas-contra-incendio/"
     nota: "El final de la línea que la válvula de prueba regula"
-  - titulo: "Ficha de Gama de México en Querétaro"
+  - titulo: "Gama de México en Querétaro"
     url: "/empresas/equipos-contra-incendio/queretaro/gama-de-mexico/"
     nota: "Servicios, condiciones comerciales y las otras líneas del catálogo"
   - titulo: "Gama de México en la Ciudad de México (Santa Fe)"
