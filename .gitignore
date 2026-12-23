@@ -89,3 +89,9 @@ _to_delete/
 # Contenido API (local, nunca al repo)
 .api/
 scripts/api/
+.playwright-mcp/
+.wrangler/
+Claude outputs/
+.tmp-*/
+*.bak
+.cowork/
