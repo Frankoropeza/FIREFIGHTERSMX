@@ -14,7 +14,7 @@ especialidades: ["venta-de-extintores", "recarga-y-mantenimiento", "deteccion-y-
 cobertura: ["ciudad-de-mexico", "estado-de-mexico"]
 marcas: ["Amerex", "Kidde", "Badger", "Buckeye", "Ansul", "System Sensor", "Honeywell", "Notifier", "Potter", "Victaulic", "Nibco", "Dixon", "Ames", "Brady", "Seton", "Tyco/Johnson Controls", "Viking", "3M", "MSA Safety", "Lakeland", "DuPont"]
 normas: ["NOM-002-STPS-2010", "NOM-154-SCFI-2005", "NOM-003-SEGOB-2011", "NOM-026-STPS-2008", "NOM-020-STPS", "NOM-115-STPS", "NFPA 72", "NFPA 13", "NFPA 14", "NFPA 20", "NFPA 1970"]
-telefono: "55 3934 0581"
+telefono: "55 8792 7267"
 sitioWeb: "https://equiposcontraincendio.com"
 descripcion: |
   Equipos Contra Incendio opera desde Lago Alberto 319, Piso 6, Col. Granada, en Miguel Hidalgo, Ciudad de México. Su cobertura indicada comprende Ciudad de México, Estado de México y la zona metropolitana. La oferta combina venta, instalación y mantenimiento de equipo contra incendio con servicios que normalmente se contratan en momentos distintos: recarga de extintores, prueba hidrostática, inspección, dictamen, diagnóstico de riesgo, capacitación y gestión documental ante autoridades. El horario señalado es de lunes a viernes de 9:00 a 18:00 y sábado de 9:00 a 14:00, con domingo cerrado. La ficha no registra año de fundación porque ese dato no aparece en la información verificada.
