@@ -356,7 +356,7 @@ img, video, svg { max-width: 100%; height: auto; display: block; }
 }
 .input::placeholder, .textarea::placeholder { color: var(--c-muted); }
 .input:focus, .select:focus, .textarea:focus {
-  outline: none;
+  outline: 2px solid transparent;
   border-color: var(--c-accent);
   box-shadow: 0 0 0 3px rgba(200,16,46,0.12);
 }
