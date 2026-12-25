@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
+import { estados } from '@data/estados';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import { SITE, CONTACTO_DIRECTO_ACTIVO, whatsappUrl, whatsappLink, CANAL_CONTACTO } from '@config/site';
 
@@ -137,7 +138,7 @@ const breadcrumbSchema = {
             </div>
             <div>
               <label for="telefono" class="label">Teléfono *</label>
-              <input type="tel" id="telefono" name="telefono" required class="input" placeholder="55 1234-5678"/>
+              <input type="tel" id="telefono" name="telefono" required class="input" placeholder="10 dígitos"/>
             </div>
           </div>
           <div>
@@ -167,8 +168,15 @@ const breadcrumbSchema = {
             </div>
           </div>
           <div>
-            <label for="estado" class="label">Estado / Ciudad</label>
-            <input type="text" id="estado" name="estado" class="input" placeholder="Ciudad de México, Monterrey, Guadalajara..."/>
+            <label for="estado" class="label">Estado</label>
+            <select id="estado" name="estado" class="select">
+              <option value="">Selecciona un estado</option>
+              {estados.map(e => <option value={e.slug}>{e.nombre}</option>)}
+            </select>
+          </div>
+          <div>
+            <label for="municipio" class="label">Municipio o alcaldía</label>
+            <input type="text" id="municipio" name="municipio" class="input"/>
           </div>
           <div>
             <label for="descripcion" class="label">Describe tu necesidad *</label>
@@ -202,6 +210,11 @@ const breadcrumbSchema = {
   <script>
     // Envío sin backend: arma un mensaje de WhatsApp con los campos (ver @lib/wa-form).
     import { bindWaForms } from '@lib/wa-form';
+    const selector = document.querySelector<HTMLSelectElement>('form select[name="estado"]');
+    const destino = new URLSearchParams(location.search).get('estado');
+    if (selector && destino && Array.from(selector.options).some(opcion => opcion.value === destino)) {
+      selector.value = destino;
+    }
     bindWaForms();
   </script>
 </BaseLayout>
