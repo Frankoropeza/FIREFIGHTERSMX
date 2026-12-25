@@ -24,7 +24,7 @@
  *    la entrega en 24–48 h ya los había confirmado el 2026-09-05.
  *
  *  · DIRECTORIO — registros de terceros, sección propia desde 2026-09-15:
- *    /directorio/, /empresas/, /estaciones/ y /cobertura/. Aquí el
+ *    /directorio/, /empresas/ y /estaciones/. Aquí el
  *    sitio no vende nada: describe empresas y estaciones ajenas. Cualquier
  *    afirmación comercial en primera persona en esta zona es una mezcla de las
  *    dos partes y se rechaza.
@@ -39,13 +39,15 @@ import { join } from 'node:path';
 const DIST = process.argv[2] ?? 'dist';
 
 /* ── Zonas ─────────────────────────────────────────────────────────────── */
+// 2026-12-25 · FFS-C1: Frank confirmó los cinco servicios nacionales de INPROSEG.
 const TIENDA = [
+  '/cobertura/',
   '/productos/', '/servicios/', '/empresa/', '/nosotros/', '/precios/',
   '/licitaciones/', '/cotizacion/', '/distribuidores/', '/certificaciones/',
   '/marcas/', '/industrias/', '/contacto/', '/blog/',
 ];
 // La portada «/» es la tienda (2026-09-15).
-const DIRECTORIO = ['/directorio/', '/empresas/', '/estaciones/', '/cobertura/'];
+const DIRECTORIO = ['/directorio/', '/empresas/', '/estaciones/'];
 
 const zonaDe = (ruta) => {
   if (ruta === '/') return 'tienda';

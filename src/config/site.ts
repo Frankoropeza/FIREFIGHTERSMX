@@ -65,9 +65,10 @@ export const CONTACTO_DIRECTO_ACTIVO = true; // WhatsApp 55 6932 5015 confirmado
 
 /**
  * Teléfono publicado (texto visible, enlaces `tel:` y `telephone` en JSON-LD).
- * Independiente del WhatsApp: el número se confirmó el 2026-09-15.
+ * El número se confirmó el 2026-09-15. La pausa general suspende ambos canales.
  */
-export const TELEFONO_ACTIVO = true;
+// FFS-C1 · D11: la pausa de contacto directo también apaga las llamadas.
+export const TELEFONO_ACTIVO = CONTACTO_DIRECTO_ACTIVO;
 
 /**
  * ️ INTERRUPTOR DE DOMICILIO
@@ -102,6 +103,7 @@ export const CTA_CONTACTO = CONTACTO_DIRECTO_ACTIVO
  */
 export const WHATSAPP_API_BASE = 'https://api.whatsapp.com/send/?phone=';
 export function whatsappLink(msg?: string, num: string = SITE.whatsapp): string {
+  if (!CONTACTO_DIRECTO_ACTIVO) return `mailto:${SITE.email}?body=${encodeURIComponent(msg ?? '')}`;
   const base = `${WHATSAPP_API_BASE}${num}`;
   return msg ? `${base}&text=${encodeURIComponent(msg)}` : base;
 }

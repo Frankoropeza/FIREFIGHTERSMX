@@ -1,0 +1,23 @@
+---
+import { estados } from '@data/estados';
+import { SITE, CONTACTO_DIRECTO_ACTIVO, CANAL_CONTACTO, whatsappLink } from '@config/site';
+interface Props { slug: string; capital: string; }
+const { slug, capital } = Astro.props;
+const servicios = ['Venta y envío de equipo', 'Instalación de sistemas fijos NFPA', 'Mantenimiento y recarga', 'Capacitación DC-3 / brigadas', 'Auditoría NOM-002 / licitación'];
+---
+<form data-wa-form data-wa-intro="Solicito una cotización de cobertura:" method="GET" action={CONTACTO_DIRECTO_ACTIVO ? whatsappLink() : `mailto:${SITE.email}`} target="_blank" class="grid sm:grid-cols-2 gap-4">
+  {CONTACTO_DIRECTO_ACTIVO && <input type="hidden" name="phone" value={SITE.whatsapp} />}
+  {[
+    ['nombre','Nombre','text','name'], ['empresa','Empresa o planta','text','organization'],
+    ['telefono','Teléfono','tel','tel'], ['correo','Correo','email','email'],
+  ].map(([id,label,tipo,autocompletar]) => <div><label for={id} class="label">{label} *</label><input class="input" {id} name={id} type={tipo} autocomplete={autocompletar} required placeholder={id === 'telefono' ? '10 dígitos' : undefined}/></div>)}
+  <div><label for="estado" class="label">Estado *</label><select class="select" id="estado" name="estado" required>{estados.map(e => <option value={e.slug} selected={e.slug === slug}>{e.nombre}</option>)}</select></div>
+  <div><label for="municipio" class="label">Municipio o alcaldía *</label><input class="input" id="municipio" name="municipio" required placeholder={`Ej. ${capital}`} /></div>
+  <div class="sm:col-span-2"><label for="servicio" class="label">Servicio requerido *</label><select class="select" id="servicio" name="servicio" required><option value="">Selecciona el servicio</option>{servicios.map(s => <option>{s}</option>)}</select></div>
+  <div class="sm:col-span-2"><label for="detalle" class="label">Detalle del proyecto *</label><textarea class="textarea" id="detalle" name="detalle" rows="4" required></textarea></div>
+  <button class="btn btn-primary sm:col-span-2" type="submit">Enviar cotización por {CANAL_CONTACTO}</button>
+</form>
+<script>
+import { bindWaForms } from '@lib/wa-form';
+bindWaForms();
+</script>

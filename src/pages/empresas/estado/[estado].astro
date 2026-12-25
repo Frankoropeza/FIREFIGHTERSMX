@@ -57,7 +57,7 @@ const collectionSchema = { '@context': 'https://schema.org', '@type': 'Collectio
           <p class="text-sm leading-[1.9] mb-4" style="color:var(--c-text-2)">
             Empresas de {porGiro.map((g) => g.nombre.toLowerCase()).join(', ')} en {estado.nombre}, con presencia en {ciudades.slice(0, 4).map((c) => c.ciudad).join(', ')}. Cada registro está georreferenciado y clasificado por giro y especialidad, con su fuente de origen.
           </p>
-          {cob && <p class="text-sm leading-[1.9] mb-8" style="color:var(--c-text-2)">{cob.longDesc[0]}</p>}
+          {cob && <p class="text-sm leading-[1.9] mb-8" style="color:var(--c-text-2)">{cob.panoramaDirectorio}</p>}
           <div class="flex flex-col sm:flex-row gap-3">
             <a href="#empresas" class="btn btn-primary btn-lg">Empresas en {estado.nombre}</a>
             <a href="/empresas/registro/" class="btn btn-ghost btn-lg">Registrar empresa en {estado.nombre} </a>
@@ -124,7 +124,7 @@ const collectionSchema = { '@context': 'https://schema.org', '@type': 'Collectio
         <p class="font-display font-bold text-xs uppercase tracking-widest mb-4" style="color:var(--forge-300)">También en {estado.nombre}</p>
         <ul class="flex flex-col list-none m-0 p-0" style="border-top:1px solid var(--c-line)">
           {dirEst && dirEst.estaciones.length > 0 && <li style="border-bottom:1px solid var(--c-line)"><a href={`/estaciones/${estado.slug}/`} class="group flex items-center justify-between gap-4 py-4"><span class="flex flex-col gap-0.5"><span class="font-display font-semibold text-sm group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">Estaciones de bomberos en {estado.nombre}</span><span class="text-xs" style="color:var(--c-muted)">Municipales, estatales, industriales y aeroportuarias</span></span><span style="color:var(--forge-300)"></span></a></li>}
-          {cob && <li style="border-bottom:1px solid var(--c-line)"><a href={`/cobertura/${estado.slug}/`} class="group flex items-center justify-between gap-4 py-4"><span class="flex flex-col gap-0.5"><span class="font-display font-semibold text-sm group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">Cobertura y logística en {estado.nombre}</span><span class="text-xs" style="color:var(--c-muted)">{cob.dias}</span></span><span style="color:var(--forge-300)"></span></a></li>}
+          {cob && <li style="border-bottom:1px solid var(--c-line)"><a href={`/cobertura/${estado.slug}/`} class="group flex items-center justify-between gap-4 py-4"><span class="flex flex-col gap-0.5"><span class="font-display font-semibold text-sm group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">Cobertura y logística en {estado.nombre}</span></span><span style="color:var(--forge-300)"></span></a></li>}
           <li style="border-bottom:1px solid var(--c-line)"><a href="/empresas/" class="group flex items-center justify-between gap-4 py-4"><span class="font-display font-semibold text-sm group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">Directorio nacional</span><span style="color:var(--forge-300)"></span></a></li>
         </ul>
       </div>

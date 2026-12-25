@@ -3,148 +3,103 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import { estados, regionesPresentes } from '@data/estados';
 import { SITE } from '@config/site';
-import { empresasPorEstado } from '@lib/empresas';
-import { estadoConEstaciones } from '@lib/estaciones';
+import { estados as perfiles } from '@data/cobertura';
+import Hero from '@components/cobertura/Hero.astro';
+import Preguntas from '@components/cobertura/Preguntas.astro';
+import { servicios, servicioSchema, faqSchema } from '@lib/servicios-cobertura';
+import { plazos, plazoEnvio } from '@lib/plazos-cobertura';
 import L2Sidebar from '@components/l2/L2Sidebar.astro';
 import L2Cotizar from '@components/l2/L2Cotizar.astro';
 import { bloqueDirectorio, bloqueCategorias, bloqueServicios, bloqueIndustrias } from '@lib/l2';
 import '@styles/l2.css';
 
-const canonicalURL = `${SITE.url}/cobertura/`;
-const seoMeta = {
-  title: 'Empresas de equipo contra incendio por estado en México',
-  description: 'Consulta empresas de equipo contra incendio y equipo para bomberos en los 32 estados de México. Explora el directorio por entidad y especialidad.',
-  canonicalURL,
-};
 
-const criterios = [
-  { title: 'Ubicación registrada', text: 'La página estatal organiza empresas por la entidad y el municipio presentes en su registro.' },
-  { title: 'Giro relacionado', text: 'Cada ficha se agrupa por actividades como equipo, extintores, sistemas o capacitación.' },
-  { title: 'Datos por confirmar', text: 'Cobertura comercial, envíos y servicio en sitio deben confirmarse directamente con cada empresa.' },
-  { title: 'Correcciones', text: 'Las empresas pueden solicitar revisión de datos o aportar información verificable para completar su ficha.' },
+const canonicalURL = SITE.url + '/cobertura/';
+const title = 'Cobertura en 32 estados: sistemas fijos y contra incendio';
+const description = 'Venta y envío de equipo contra incendio, instalación de sistemas fijos, capacitación y mantenimiento para industrias y brigadas en los 32 estados de México.';
+const zonas = [
+  ['Ciudad de México y zona metropolitana del Estado de México', plazos.metropolitano],
+  ['Resto del Estado de México, Querétaro, Guanajuato, Puebla, Hidalgo y Morelos', plazos.centro],
+  ['Demás estados del país', plazos.nacional],
 ];
-
-/* ─── Plantilla L2 (2026-10): estados agrupados por región con conteos reales ─── */
-const filas = await Promise.all(estados.map(async (e) => ({
-  ...e,
-  empresas: (await empresasPorEstado(e.slug)).length,
-  estaciones: (await estadoConEstaciones(e.slug))?.estaciones.length ?? 0,
-})));
-const regiones = regionesPresentes.map((r) => ({ region: r, slug: r.toLowerCase().replace(/[^a-z]+/g, '-'), estados: filas.filter((f) => f.region === r) }));
-const totalEmpresas = filas.reduce((a, f) => a + f.empresas, 0);
-const totalEstaciones = filas.reduce((a, f) => a + f.estaciones, 0);
-const secciones = [
-  { id: 'estados', label: 'Estados' },
-  { id: 'criterios', label: 'Criterios' },
-  { id: 'registro', label: 'Registro' },
+const pares = [
+  {q:'¿Qué servicios ofrece INPROSEG en los 32 estados?',a:'Venta y envío de equipo, instalación de sistemas fijos contra incendio, capacitación de brigadas y mantenimiento.'},
+  {q:'¿Qué plazo corresponde a mi pedido?',a:`Para producto en existencia: ${zonas.map(([zona,plazo]) => zona + ': ' + plazo).join('. ')}.`},
+  {q:'¿Cómo se programa el servicio en sitio?',a:'Comparte el municipio, el tipo de instalación y las actividades a realizar. La fecha y el alcance se acuerdan en la cotización.'},
+  {q:'¿Qué datos incluyo para solicitar equipo?',a:'Indica el estado, el municipio de destino y las cantidades. Para sistemas fijos, describe también la actividad y la superficie del inmueble.'},
 ];
-const tambien = [
-  { label: 'Directorio nacional', desc: 'Empresas del sector por giro', href: '/empresas/' },
-  { label: 'Estaciones de bomberos', desc: 'Cuerpos de bomberos por estado', href: '/estaciones/' },
-  { label: 'Equipo contra incendio', desc: 'Catálogo NFPA y NOM por categoría', href: '/productos/' },
-  { label: 'Guía de normas y certificaciones', desc: 'Qué NOM y NFPA aplican según tu giro', href: '/certificaciones/' },
+const secciones = [{id:'estados',label:'Estados'},{id:'logistica',label:'Plazos de envío'},{id:'servicios-sitio',label:'Servicios en sitio'},{id:'faq',label:'Preguntas frecuentes'},{id:'cotizar',label:'Cotización'}];
+const fichas = estados.map(e => ({...e,capital:perfiles.find(p => p.slug === e.slug)!.capital}));
+const schemas = [
+  { '@type':'BreadcrumbList',itemListElement:[{ '@type':'ListItem',position:1,name:'Inicio',item:SITE.url+'/'},{ '@type':'ListItem',position:2,name:'Cobertura nacional',item:canonicalURL}] },
+  servicioSchema(canonicalURL,title),
+  { '@type':'ItemList',numberOfItems:fichas.length,itemListElement:fichas.map((e,i) => ({'@type':'ListItem',position:i+1,name:e.nombre,url:canonicalURL+e.slug+'/'})) },
+  faqSchema(pares),
 ];
-
-const breadcrumbSchema = {
-  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE.url}/` },
-    { '@type': 'ListItem', position: 2, name: 'Empresas por estado', item: canonicalURL },
-  ],
-};
-const collectionSchema = {
-  '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${canonicalURL}#collection`,
-  name: seoMeta.title, description: seoMeta.description, url: canonicalURL, inLanguage: 'es-MX',
-  isPartOf: { '@id': `${SITE.url}/#website` },
-  mainEntity: {
-    '@type': 'ItemList',
-    numberOfItems: estados.length,
-    itemListElement: estados.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: `Empresas en ${e.nombre}`, url: `${SITE.url}/empresas/estado/${e.slug}/` })),
-  },
-};
 ---
-
-<BaseLayout {...seoMeta} schema={[breadcrumbSchema, collectionSchema]}>
-  <nav class="py-3" style="background:var(--c-bg-alt);border-bottom:1px solid var(--c-line)" aria-label="Breadcrumb"><div class="container-site"><ol class="flex items-center gap-2 text-xs list-none m-0 p-0" style="color:var(--forge-300)"><li><a href="/" class="hover:text-[var(--c-accent)]">Inicio</a></li><li aria-hidden="true">/</li><li aria-current="page" style="color:var(--c-text-2)">Empresas por estado</li></ol></div></nav>
-
-  <section class="relative overflow-hidden" style="background:var(--c-bg);padding-block:5rem">
-    <div class="container-site relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-      <div><span class="section-eyebrow mb-5 inline-flex">Directorio nacional · 32 estados</span><h1 class="font-display font-bold mb-6" style="color:var(--c-ink);font-size:clamp(2.25rem,4.5vw,3.5rem);line-height:1.08">Empresas por<br/><span style="color:var(--c-accent)">estado de México.</span></h1><div class="flex flex-col sm:flex-row gap-3"><a href="#estados" class="btn btn-primary btn-lg">Elegir estado</a><a href="/empresas/" class="btn btn-ghost btn-lg">Directorio nacional</a></div></div>
-      <div class="lg:pl-16" style="border-left:1px solid var(--c-line)"><p class="text-sm leading-[1.9] mb-5" style="color:var(--c-text-2)">Explora empresas de equipo contra incendio y equipo para bomberos según la ubicación registrada en cada ficha.</p><p class="text-sm leading-[1.9]" style="color:var(--c-muted)">La presencia de una empresa en un estado no demuestra cobertura de entrega o servicio fuera de su ubicación. Confirma directamente alcance, disponibilidad y condiciones comerciales.</p></div>
-    </div>
-  </section>
-
+<BaseLayout {title} {description} {canonicalURL} schema={{ '@context':'https://schema.org', '@graph':schemas }}>
+  <Hero><p class="section-eyebrow mb-4">Plazos de envío</p>
+    <h2 class="font-display text-xl font-bold mb-4">Producto en existencia</h2>
+    {zonas.map(([zona,plazo]) => <div class="py-2 border-t text-sm"><strong>{plazo}</strong><p>{zona}</p></div>)}
+  </Hero>
   <QuickLinksBar />
-
-  <!-- Plantilla L2: columna principal + barra lateral -->
   <div class="container-site l2-shell">
-    <L2Sidebar
-      resumen="Navegar el directorio"
-      secciones={secciones}
-      bloques={[bloqueDirectorio(), bloqueCategorias(), bloqueServicios(), bloqueIndustrias()]}
-      accion={{ titulo: 'Datos del directorio', texto: '¿Tu empresa no aparece o necesita una corrección?', botones: [{ label: 'Registrar o corregir ficha', href: '/empresas/registro/', primario: true }] }}
-    />
-
+    <L2Sidebar resumen="Cobertura y servicios" {secciones} bloques={[bloqueServicios(),bloqueCategorias(),bloqueIndustrias(),bloqueDirectorio()]}/>
     <div class="l2-main">
-
-      <!-- Estados por región -->
-      <section id="estados" class="l2-sec" aria-labelledby="estados-title">
-        <header class="l2-sec-head">
-          <span class="section-eyebrow mb-4 inline-flex">Cobertura del directorio</span>
-          <h2 id="estados-title" class="l2-h2">Empresas de equipo contra incendio en cada estado de México</h2>
-          <p class="l2-lead">Las 32 entidades se organizan en {regionesPresentes.length} regiones editoriales. Entra a un estado para consultar giros, municipios y fichas disponibles.</p>
-          <p class="cb-totales">{totalEmpresas} fichas de empresa · {totalEstaciones} estaciones de bomberos</p>
-        </header>
-        {regiones.map((g) => (
-          <div class="l2-fam" id={`region-${g.slug}`} aria-labelledby={`reg-${g.slug}`}>
-            <p class="l2-fam-eyebrow">Región</p>
-            <h3 id={`reg-${g.slug}`} class="l2-fam-title cb-region">{g.region}</h3>
-            <ul class="cb-grid" role="list">
-              {g.estados.map((e) => (
-                <li class="cb-card">
-                  <a href={`/empresas/estado/${e.slug}/`} class="cb-name">Empresas en {e.nombre}</a>
-                  <p class="cb-meta">{e.empresas} {e.empresas === 1 ? 'ficha' : 'fichas'} · {e.estaciones} {e.estaciones === 1 ? 'estación' : 'estaciones'}</p>
-                  <ul class="cb-links" role="list">
-                    {e.estaciones > 0 && <li><a href={`/estaciones/${e.slug}/`}>Estaciones de bomberos en {e.nombre}</a></li>}
-                    <li><a href={`/cobertura/${e.slug}/`}>Cobertura en {e.nombre}</a></li>
-                  </ul>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
+      <section id="estados" class="l2-sec"><p class="section-eyebrow mb-4">Atención por región</p>
+        <h2 class="l2-h2">Equipo y sistemas por estado</h2>
+        <p class="l2-lead">Cada ficha reúne los servicios disponibles, el plazo para producto en existencia y el formulario de atención directa.</p>
+        <div class="my-6" hidden id="filtro-estados"><label class="label" for="busqueda">Estado o capital</label><input type="search" class="input" id="busqueda" placeholder="Ej. Jalisco o Guadalajara"/><p role="status" id="resultado" class="mt-2 text-sm"></p></div>
+        {regionesPresentes.map(region => <div class="l2-fam" data-region>
+          <h3 class="l2-fam-title cb-region">{region}</h3><ul class="cb-grid" role="list">
+          {fichas.filter(e => e.region === region).map(e => <li class="cb-card" data-busqueda={e.nombre+' '+e.capital}>
+            <a class="cb-name" href={`/cobertura/${e.slug}/`}>Equipo y sistemas en {e.nombre}</a>
+            <p class="cb-meta">Capital · {e.capital}</p><p class="text-sm">Envío en existencia · <span data-plazo>{plazoEnvio(e.slug)}</span></p>
+            <p class="cb-meta">Venta, instalación, capacitación y mantenimiento</p>
+            <ul class="cb-links"><li><a href={`/empresas/estado/${e.slug}/`}>Empresas en {e.nombre}</a></li><li><a href={`/estaciones/${e.slug}/`}>Estaciones de bomberos en {e.nombre}</a></li></ul>
+          </li>)}</ul></div>)}
       </section>
-
-      <!-- Criterios del directorio -->
-      <section id="criterios" class="l2-sec" aria-labelledby="criterios-title">
-        <header class="l2-sec-head">
-          <span class="section-eyebrow mb-4 inline-flex">Criterios</span>
-          <h2 id="criterios-title" class="l2-h2">Cómo interpretar la cobertura del directorio</h2>
-        </header>
-        <div class="l2-trust l2-trust--2">
-          {criterios.map((c) => (
-            <div><h3>{c.title}</h3><p>{c.text}</p></div>
-          ))}
-        </div>
+      <section class="l2-sec" id="logistica"><h2 class="l2-h2 mb-5">Plazos para producto en existencia</h2>
+        <table class="l2-tabla"><thead><tr><th>Destino</th><th>Envío</th></tr></thead><tbody>{zonas.map(([zona,plazo])=><tr><td>{zona}</td><td>{plazo}</td></tr>)}</tbody></table>
       </section>
-
-      <!-- Registro -->
-      <L2Cotizar
-        id="registro"
-        eyebrow="Datos del directorio"
-        titulo="¿Tu empresa no aparece o"
-        destacado="necesita una corrección?"
-        texto="Las empresas pueden solicitar revisión de datos o aportar información verificable para completar su ficha."
-        cta={{ label: 'Registrar o corregir ficha', href: '/empresas/registro/' }}
-        tambien={tambien}
-      />
-
+      <section class="l2-sec" id="servicios-sitio"><h2 class="l2-h2">Servicios contra incendio</h2>
+        <p class="l2-lead">Para instalación, capacitación y mantenimiento, la fecha y el alcance se acuerdan en la cotización.</p>
+        <div class="l2-factores">{servicios.map(s=><article><h3><a href={s.href}>{s.name}</a></h3><p>{s.description}</p></article>)}</div>
+      </section>
+      <Preguntas {pares}/>
+      <L2Cotizar id="cotizar" eyebrow="Atención nacional" titulo="Cotización para" destacado="tu estado" pasos={['Identifica el municipio de entrega o de servicio.','Indica el equipo, las cantidades o el sistema instalado.','Describe el trabajo que necesitas en sitio.']} cta={{label:'Formulario de cotización',href:'/cotizacion/'}} tambien={[
+        {label:'Red de distribuidores y alianzas',href:'/distribuidores/',desc:'Atención a socios comerciales'},
+        {label:'Sistemas contra incendio',href:'/productos/sistemas-ci/',desc:'Equipo de protección fija'},
+        {label:'Servicios contra incendio',href:'/servicios/',desc:'Instalación, capacitación y mantenimiento'},
+        {label:'Licitaciones',href:'/licitaciones/',desc:'Anexos técnicos y equipo'},
+        {label:'Directorio de empresas',href:'/empresas/',desc:'Registros de terceros'},
+      ]}/>
     </div>
   </div>
-
 </BaseLayout>
-
+<script>
+  const filtro = document.querySelector<HTMLElement>('#filtro-estados')!;
+  const input = filtro.querySelector('input')!;
+  const normalizar = (valor: string) => valor.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+  filtro.hidden = false;
+  input.addEventListener('input', () => {
+    const consulta = normalizar(input.value);
+    let total = 0;
+    for (const region of document.querySelectorAll<HTMLElement>('[data-region]')) {
+      let visibles = 0;
+      for (const ficha of region.querySelectorAll<HTMLElement>('[data-busqueda]')) {
+        ficha.hidden = !normalizar(ficha.dataset.busqueda!).includes(consulta);
+        if (!ficha.hidden) visibles++;
+      }
+      region.hidden = !visibles;
+      total += visibles;
+    }
+    filtro.querySelector('[role=status]')!.textContent = total ? `Estados encontrados: ${total}` : 'Sin resultados. Prueba con otro estado o capital.';
+  });
+</script>
 <style>
+  [hidden] { display: none; }
+  #busqueda:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
   .cb-totales { margin: .75rem 0 0; font-size: .875rem; font-weight: 600; color: var(--c-ink-2); }
   .cb-region { margin-bottom: 1.25rem; }
   #estados .l2-fam + .l2-fam { margin-top: 2.5rem; padding-top: 2.5rem; }

@@ -1,0 +1,40 @@
+---
+import { SITE, CANAL_CONTACTO, TELEFONO_ACTIVO, DOMICILIO_VERIFICADO, telUrl, whatsappUrl } from '@config/site';
+interface Props { destino?: string; region?: string; }
+const { destino, region } = Astro.props;
+const lugar = destino === 'Estado de México' ? 'el Estado de México' : destino;
+---
+<nav aria-label="Ruta de navegación" class="container-site flex flex-wrap gap-2 py-3 text-xs">
+  <a href="/">Inicio</a> /
+  {destino ? <><a href="/cobertura/">Cobertura nacional</a> / <span aria-current="page">{destino}</span></> : <span aria-current="page">Cobertura nacional</span>}
+</nav>
+<section class="hero">
+  <div class="container-site grid lg:grid-cols-2 items-center gap-8 lg:gap-16">
+    <div>
+      <p class="section-eyebrow mb-4">INPROSEG · {region ?? 'Atención nacional'}</p>
+      <h1 class="font-display font-bold">{destino ? 'Sistemas y equipo contra incendio en ' : 'Cobertura nacional en los '}<span>{lugar ?? '32 estados de México'}</span></h1>
+      <p class="mt-4">Venta y envío de equipo, instalación de sistemas fijos, capacitación y mantenimiento para plantas, almacenes y brigadas.</p>
+      <div class="flex flex-wrap gap-2 my-4">
+        <a class="btn btn-primary" href={whatsappUrl(`Solicito una cotización de equipo o servicio en ${destino ?? 'México'}.`)}>Cotización por {CANAL_CONTACTO}</a>
+        <a class="btn btn-ghost" href={destino ? '#cotizar-estado' : '/cotizacion/'}>Formulario de cotización</a>
+      </div>
+      <address class="contacto">
+        {TELEFONO_ACTIVO && <a href={telUrl()}>{SITE.phone}</a>}
+        <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+        <span>{SITE.hours}</span>
+        {DOMICILIO_VERIFICADO && <span>Oficinas en CDMX · {SITE.address.street}, {SITE.address.colonia}</span>}
+      </address>
+    </div>
+    <aside class="operacion"><slot /></aside>
+  </div>
+</section>
+<style>
+.hero {padding:clamp(2rem,5vw,4.5rem) 0;background:var(--c-bg-alt)}
+h1 {font-size:clamp(2rem,4vw,3.5rem);line-height:1.05;color:var(--c-ink);text-wrap:balance}
+h1 span {color:var(--c-accent)}
+.contacto {display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.875rem;font-style:normal}
+.contacto span {flex-basis:100%}
+.contacto a {font-weight:600;text-decoration:underline}
+.operacion {background:var(--c-surface);padding:1.5rem;border:1px solid var(--c-line);border-top:3px solid var(--c-accent)}
+.btn {min-height:48px}
+</style>
