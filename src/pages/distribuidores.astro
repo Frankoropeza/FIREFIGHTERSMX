@@ -1,14 +1,14 @@
 ---
 import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
-import { SITE, whatsappUrl, CONTACTO_DIRECTO_ACTIVO } from '@config/site';
+import { SITE, contactoUrl, CONTACTO_DIRECTO_ACTIVO, CANAL_CONTACTO } from '@config/site';
 
 const canonicalURL = `${SITE.url}/distribuidores/`;
 
 const seoMeta = {
-  title: 'Envíos de equipo para bomberos a los 32 estados',
+  title: 'Red de distribuidores y alianzas de equipo contra incendio',
   description:
-    'Envíos de equipo para bomberos y equipo contra incendio a los 32 estados de México, con coordinación de entrega y servicio técnico en sitio.',
+    'Red de distribuidores de equipo contra incendio en México. Alianzas comerciales para suministro con garantía de fábrica, refacciones y servicio en sitio.',
   canonicalURL,
 };
 
@@ -23,19 +23,13 @@ const breadcrumbSchema = {
 };
 
 const ventajas = [
-  { label: 'Garantía de fábrica', desc: 'Equipo original de las marcas líderes, con su garantía vigente', icon: `` },
-  { label: 'Refacciones locales', desc: 'Disponibilidad de partes y servicio en tu región', icon: `` },
-  { label: 'Precios institucionales', desc: 'Esquemas para gobierno, industria y volumen', icon: `` },
-  { label: 'Cobertura completa', desc: 'Presencia y logística en los 32 estados', icon: `` },
+  { label: 'Garantía de fábrica', desc: 'Equipo original de las marcas líderes, con su garantía vigente' },
+  { label: 'Refacciones locales', desc: 'Disponibilidad de partes y servicio en tu región' },
+  { label: 'Precios institucionales', desc: 'Esquemas para gobierno, industria y volumen' },
+  { label: 'Cobertura completa', desc: 'Presencia y logística en los 32 estados' },
 ];
 
-const estados = [
-  'Ciudad de México', 'Estado de México', 'Jalisco', 'Nuevo León',
-  'Puebla', 'Querétaro', 'Guanajuato', 'Baja California',
-  'Coahuila', 'Veracruz', 'Chihuahua', 'Sonora',
-  'Tamaulipas', 'Sinaloa', 'San Luis Potosí', 'Michoacán',
-  'Oaxaca', 'Chiapas', 'Yucatán', 'Quintana Roo',
-];
+const alianza = contactoUrl('Alianzas comerciales', 'Me interesa distribuir equipo de INPROSEG. Quisiera conversar sobre una alianza comercial.');
 ---
 
 <BaseLayout {...seoMeta} schema={[breadcrumbSchema]}>
@@ -59,14 +53,14 @@ const estados = [
     <div class="container-site relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
         <div>
-          <span class="section-eyebrow mb-5 inline-flex">Cobertura · 32 estados</span>
+          <span class="section-eyebrow mb-5 inline-flex">INPROSEG · Canal comercial</span>
           <h1 class="font-display font-bold mb-6" style="color:var(--c-ink);font-size:clamp(2.25rem,4.5vw,3.5rem);line-height:1.08">
-            Cobertura<br/>
-            <span style="color:var(--c-accent)">nacional</span>
+            Red de distribuidores<br/>
+            <span style="color:var(--c-accent)">y alianzas comerciales</span>
           </h1>
           <div class="flex flex-col sm:flex-row gap-3">
-            <a href={whatsappUrl('Hola, quiero saber cómo envían a mi ciudad.')} target="_blank" rel="noopener" class="btn btn-primary btn-lg">Consultar envío a mi estado</a>
-            <a href="/cotizacion" class="btn btn-ghost btn-lg">Solicitar cotización de equipo contra incendio</a>
+            <a href={alianza} target="_blank" rel="noopener" class="btn btn-primary btn-lg">Alianzas por {CANAL_CONTACTO}</a>
+            <a href="/cobertura/" class="btn btn-ghost btn-lg">Cobertura en los 32 estados</a>
           </div>
         </div>
         <div class="lg:pl-16" style="border-left:1px solid var(--c-line)">
@@ -76,8 +70,7 @@ const estados = [
             fábrica, refacciones originales y coordinación de servicio en sitio.
           </p>
           <p class="text-sm leading-[1.9] mb-6" style="color:var(--c-muted)">
-            ¿Te interesa ser distribuidor o no encuentras tu estado? Enviamos a toda la República
-            y evaluamos nuevas alianzas comerciales para acercar el equipo certificado a tu región.
+            Evaluamos alianzas con distribuidores e integradores que buscan acercar estos equipos a sus clientes. Indica tu región y las líneas que te interesa distribuir.
           </p>
           <div class="flex flex-wrap gap-2">
             {['Garantía de fábrica','Refacciones','Servicio local','Precios institucionales'].map(n => (
@@ -98,45 +91,11 @@ const estados = [
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4" style="border:1px solid var(--c-line)">
         {ventajas.map((v, i) => (
           <div class="flex flex-col gap-3 p-6" style={`background:var(--c-surface);${i < 3 ? 'border-right:1px solid var(--c-line);' : ''}`}>
-            <span class="block" style="width:24px;height:24px;color:var(--c-accent)" set:html={v.icon}/>
             <h2 class="font-display font-bold text-sm" style="color:var(--c-ink)">{v.label}</h2>
             <p class="text-xs leading-relaxed" style="color:var(--c-muted)">{v.desc}</p>
           </div>
         ))}
       </div>
-    </div>
-  </section>
-
-  <!-- Estados con presencia -->
-  <section class="section" style="background:var(--c-bg)" aria-labelledby="dist-estados-title">
-    <div class="container-site">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-end mb-12">
-        <div>
-          <span class="section-eyebrow mb-4 inline-flex">Dónde estamos</span>
-          <h2 id="dist-estados-title" class="font-display font-bold" style="color:var(--c-ink);font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.05">
-            Presencia<br/>
-            <span style="color:var(--c-accent)">en todo México.</span>
-          </h2>
-        </div>
-        <div style="padding-left:1.75rem">
-          <p class="text-sm leading-relaxed" style="color:var(--c-text-2)">
-            Estados a los que enviamos con mayor frecuencia. ¿No ves el tuyo?
-            Enviamos a toda la República y coordinamos servicio en sitio donde lo necesites.
-          </p>
-        </div>
-      </div>
-
-      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 list-none m-0 p-0" style="border-top:1px solid var(--c-line);border-left:1px solid var(--c-line)">
-        {estados.map((e) => (
-          <li class="grid-cell flex items-center gap-3 p-4" style="border-bottom:1px solid var(--c-line);border-right:1px solid var(--c-line)">
-            
-            <span class="flex flex-col gap-0.5 min-w-0">
-              <span class="font-display font-semibold text-sm" style="color:var(--c-ink)">{e}</span>
-              <span class="text-xs" style="color:var(--c-muted)">Envíos y servicio</span>
-            </span>
-          </li>
-        ))}
-      </ul>
     </div>
   </section>
 
@@ -152,9 +111,9 @@ const estados = [
           </h2>
           <p class="text-sm leading-relaxed mb-8" style="color:var(--c-text-2)">
             Buscamos aliados comerciales que quieran llevar equipo certificado a su estado.
-            Si te interesa distribuir o necesitas ubicar el punto más cercano, escríbenos.
+            Comparte el tipo de proyecto y el equipo que necesitan tus clientes.
           </p>
-          <a href={whatsappUrl('Hola, me interesa ser distribuidor de INPROSEG.')} target="_blank" rel="noopener" class="btn btn-primary">Quiero ser distribuidor</a>
+          <a href={alianza} target="_blank" rel="noopener" class="btn btn-primary">Contacto para distribuidores</a>
         </div>
         <div class="lg:pl-16" style="border-left:1px solid var(--c-line)">
           <h2 class="font-display font-bold text-sm mb-5" style="color:var(--forge-300)">
@@ -166,7 +125,7 @@ const estados = [
               { label: 'Marcas que distribuimos', desc: 'Globe, MSA, Dräger, Holmatro y más', href: '/marcas' },
               { label: 'Equipo para bomberos', desc: 'Equipo certificado por categoría', href: '/productos' },
               { label: 'Contacto', desc: CONTACTO_DIRECTO_ACTIVO ? 'Teléfono, WhatsApp y correo' : 'Teléfono, correo y formulario de cotización', href: '/contacto' },
-              { label: 'Volver a la empresa', desc: 'Visión general de INPROSEG', href: '/empresa' },
+              { label: 'Empresa INPROSEG', desc: 'Visión general de INPROSEG', href: '/empresa' },
             ].map((l) => (
               <li style="border-bottom:1px solid var(--c-line)">
                 <a href={l.href} class="group flex items-center justify-between gap-4 py-4">

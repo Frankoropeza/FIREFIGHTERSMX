@@ -32,7 +32,7 @@ const isSection = (href: string) => {
   const base = norm(href);
   return base === '/' ? pathname === '/' : pathname === base || pathname.startsWith(`${base}/`);
 };
-const ZONA_DIRECTORIO = ['/directorio', '/empresas', '/estaciones', '/cobertura'];
+const ZONA_DIRECTORIO = ['/directorio', '/empresas', '/estaciones'];
 const seccionActiva = (item: NavItem) =>
   item.zona === 'directorio' ? ZONA_DIRECTORIO.some(isSection) : isSection(item.href);
 
