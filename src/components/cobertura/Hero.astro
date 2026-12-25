@@ -1,8 +1,7 @@
 ---
 import { SITE, CANAL_CONTACTO, TELEFONO_ACTIVO, DOMICILIO_VERIFICADO, telUrl, whatsappUrl } from '@config/site';
-interface Props { destino?: string; region?: string; }
-const { destino, region } = Astro.props;
-const lugar = destino === 'Estado de México' ? 'el Estado de México' : destino;
+interface Props { destino?: string; lugar?: string; region?: string; }
+const { destino, lugar, region } = Astro.props;
 ---
 <nav aria-label="Ruta de navegación" class="container-site flex flex-wrap gap-2 py-3 text-xs">
   <a href="/">Inicio</a> /
@@ -15,7 +14,7 @@ const lugar = destino === 'Estado de México' ? 'el Estado de México' : destino
       <h1 class="font-display font-bold">{destino ? 'Sistemas y equipo contra incendio en ' : 'Cobertura nacional en los '}<span>{lugar ?? '32 estados de México'}</span></h1>
       <p class="mt-4">Venta y envío de equipo, instalación de sistemas fijos, capacitación y mantenimiento para plantas, almacenes y brigadas.</p>
       <div class="flex flex-wrap gap-2 my-4">
-        <a class="btn btn-primary" href={whatsappUrl(`Solicito una cotización de equipo o servicio en ${destino ?? 'México'}.`)}>Cotización por {CANAL_CONTACTO}</a>
+        <a class="btn btn-primary" href={whatsappUrl(`Solicito una cotización de equipo o servicio en ${lugar ?? 'México'}.`)}>Cotización por {CANAL_CONTACTO}</a>
         <a class="btn btn-ghost" href={destino ? '#cotizar-estado' : '/cotizacion/'}>Formulario de cotización</a>
       </div>
       <address class="contacto">

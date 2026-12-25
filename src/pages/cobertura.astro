@@ -29,7 +29,7 @@ const pares = [
   {q:'¿Qué datos incluyo para solicitar equipo?',a:'Indica el estado, el municipio de destino y las cantidades. Para sistemas fijos, describe también la actividad y la superficie del inmueble.'},
 ];
 const secciones = [{id:'estados',label:'Estados'},{id:'logistica',label:'Plazos de envío'},{id:'servicios-sitio',label:'Servicios en sitio'},{id:'faq',label:'Preguntas frecuentes'},{id:'cotizar',label:'Cotización'}];
-const fichas = estados.map(e => ({...e,capital:perfiles.find(p => p.slug === e.slug)!.capital}));
+const fichas = estados.map(e => ({...e,lugar:e.slug === 'estado-de-mexico' ? 'el Estado de México' : e.nombre,capital:perfiles.find(p => p.slug === e.slug)!.capital}));
 const schemas = [
   { '@type':'BreadcrumbList',itemListElement:[{ '@type':'ListItem',position:1,name:'Inicio',item:SITE.url+'/'},{ '@type':'ListItem',position:2,name:'Cobertura nacional',item:canonicalURL}] },
   servicioSchema(canonicalURL,title),
@@ -53,10 +53,10 @@ const schemas = [
         {regionesPresentes.map(region => <div class="l2-fam" data-region>
           <h3 class="l2-fam-title cb-region">{region}</h3><ul class="cb-grid" role="list">
           {fichas.filter(e => e.region === region).map(e => <li class="cb-card" data-busqueda={e.nombre+' '+e.capital}>
-            <a class="cb-name" href={`/cobertura/${e.slug}/`}>Equipo y sistemas en {e.nombre}</a>
+            <a class="cb-name" href={`/cobertura/${e.slug}/`}>Equipo y sistemas en {e.lugar}</a>
             <p class="cb-meta">Capital · {e.capital}</p><p class="text-sm">Envío en existencia · <span data-plazo>{plazoEnvio(e.slug)}</span></p>
             <p class="cb-meta">Venta, instalación, capacitación y mantenimiento</p>
-            <ul class="cb-links"><li><a href={`/empresas/estado/${e.slug}/`}>Empresas en {e.nombre}</a></li><li><a href={`/estaciones/${e.slug}/`}>Estaciones de bomberos en {e.nombre}</a></li></ul>
+            <ul class="cb-links"><li><a href={`/empresas/estado/${e.slug}/`}>Empresas en {e.lugar}</a></li><li><a href={`/estaciones/${e.slug}/`}>Estaciones de bomberos en {e.lugar}</a></li></ul>
           </li>)}</ul></div>)}
       </section>
       <section class="l2-sec" id="logistica"><h2 class="l2-h2 mb-5">Plazos para producto en existencia</h2>

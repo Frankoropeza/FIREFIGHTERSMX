@@ -21,6 +21,13 @@ export const getStaticPaths = (() => {
 }) satisfies GetStaticPaths;
 
 const { estado } = Astro.props;
+const nombreEnFrase = (nombre: string) => nombre === 'Estado de México' ? 'el Estado de México' : nombre;
+const lugar = nombreEnFrase(estado.name);
+const municipios: Record<string, string> = {
+  'ciudad-de-mexico': 'Azcapotzalco', queretaro: 'Querétaro', puebla: 'Puebla',
+  tlaxcala: 'Tlaxcala', oaxaca: 'Oaxaca', campeche: 'Campeche', durango: 'Durango',
+};
+const municipio = municipios[estado.slug] ?? estado.capital;
 const canonicalURL = `${SITE.url}/cobertura/${estado.slug}/`;
 const metaEstado = estadosMeta.find((e) => e.slug === estado.slug);
 const indiceCobertura = estados.findIndex((e) => e.slug === estado.slug);
@@ -41,9 +48,9 @@ const girosEdo = giros.filter((g) => empresasEdo.some((e) => e.giros.includes(g.
 const CATS_COBERTURA = ['extintores', 'sistemas-ci', 'trajes-bombero', 'equipos-scba', 'cascos-nfpa', 'senalizacion-emergencia'];
 const enlacesEstado = [
   ...CATS_COBERTURA.map((c) => ({ href: `/productos/${c}/`, label: lineaPorSlug(c)?.titulo ?? (c === 'sistemas-ci' ? 'Sistemas contra incendio' : c) })),
-  ...(tieneEmpresas ? [{ href: `/empresas/estado/${estado.slug}/`, label: `Directorio de empresas en ${estado.name}` }] : []),
-  ...girosEdo.map((g) => ({ href: `/empresas/${g.slug}/${estado.slug}/`, label: `${ANCLA_GIRO[g.slug]} en ${estado.name}` })),
-  ...(tieneEstaciones ? [{ href: `/estaciones/${estado.slug}/`, label: `Estaciones de bomberos en ${estado.name}` }] : []),
+  ...(tieneEmpresas ? [{ href: `/empresas/estado/${estado.slug}/`, label: `Directorio de empresas en ${lugar}` }] : []),
+  ...girosEdo.map((g) => ({ href: `/empresas/${g.slug}/${estado.slug}/`, label: `${ANCLA_GIRO[g.slug]} en ${lugar}` })),
+  ...(tieneEstaciones ? [{ href: `/estaciones/${estado.slug}/`, label: `Estaciones de bomberos en ${lugar}` }] : []),
   { href: '/servicios/mantenimiento/', label: 'Mantenimiento y recarga de extintores' },
   { href: '/servicios/capacitacion/', label: 'Capacitación contra incendio DC-3' },
   { href: '/servicios/instalacion-sistemas-ci/', label: 'Instalación de sistemas contra incendio' },
@@ -64,7 +71,7 @@ import { plazoEnvio } from '@lib/plazos-cobertura';
 import { servicioSchema, servicios, faqSchema } from '@lib/servicios-cobertura';
 import '@styles/l2.css';
 
-const lugar = estado.slug === 'estado-de-mexico' ? 'el Estado de México' : estado.name;
+
 const titulo = `Sistemas y equipo contra incendio en ${lugar}`;
 const descripcion = `Venta y envío de equipo contra incendio en ${lugar}. Cotiza instalación de sistemas fijos, capacitación de brigadas y mantenimiento.`;
 const plazo = plazoEnvio(estado.slug);
@@ -85,7 +92,7 @@ const breadcrumbSchema = {
 
 ---
 <BaseLayout title={titulo} description={descripcion} {canonicalURL} schema={{ '@context':'https://schema.org','@graph':[breadcrumbSchema, servicioSchema(canonicalURL,titulo,estado.name), faqSchema(pares)] }}>
-  <Hero destino={estado.name} region={metaEstado?.region}>
+  <Hero destino={estado.name} {lugar} region={metaEstado?.region}>
     <p class="section-eyebrow mb-3">Atención en el estado</p>
     <dl class="grid gap-3 text-sm">
       <div><dt class="font-bold">Capital</dt><dd>{estado.capital}</dd></div>
@@ -112,7 +119,7 @@ const breadcrumbSchema = {
         <p class="l2-lead">Indica el municipio, las cantidades o la superficie del proyecto y el servicio que necesitas.</p>
         <a class="underline" href={`/cotizacion/?estado=${estado.slug}`}>Cotización de varias categorías de equipo</a>
       </div>
-      <Formulario slug={estado.slug} capital={estado.capital} />
+      <Formulario slug={estado.slug} {municipio} />
     </section>
     <Preguntas {pares}/>
     <section class="l2-sec"><h2 class="l2-h2 mb-4">Directorio de referencia en {lugar}</h2>
@@ -123,7 +130,7 @@ const breadcrumbSchema = {
       </div>
     </section>
   </div>
-  <RelatedLinks ruta={`/cobertura/${estado.slug}/`} titulo={`Equipo contra incendio con entrega en ${estado.name}`} incluirDirectorio={false} incluirCobertura={false} enlacesExtra={enlacesEstado} />
+  <RelatedLinks ruta={`/cobertura/${estado.slug}/`} titulo={`Equipo contra incendio con entrega en ${lugar}`} incluirDirectorio={false} incluirCobertura={false} enlacesExtra={enlacesEstado} />
 
   {otrosEstados.length > 0 && (
     <section class="section-tight" style="background:var(--c-bg-alt);border-top:1px solid var(--c-line)" aria-labelledby="otros-estados-heading">
@@ -131,7 +138,7 @@ const breadcrumbSchema = {
         <span class="section-eyebrow mb-4 inline-flex">Cobertura nacional</span>
         <h2 id="otros-estados-heading" class="font-display font-bold mb-6" style="color:var(--c-ink);font-size:clamp(1.5rem,3vw,2.25rem)">Otros estados con cobertura</h2>
         <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 list-none m-0 p-0" style="border-top:1px solid var(--c-line);border-left:1px solid var(--c-line)">
-          {otrosEstados.map((otro) => <li style="border-bottom:1px solid var(--c-line);border-right:1px solid var(--c-line)"><a href={`/cobertura/${otro.slug}/`} class="group flex items-center justify-between gap-4 p-4"><span class="font-display font-semibold text-sm group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">Cobertura en {otro.name}</span></a></li>)}
+          {otrosEstados.map((otro) => <li style="border-bottom:1px solid var(--c-line);border-right:1px solid var(--c-line)"><a href={`/cobertura/${otro.slug}/`} class="group flex items-center justify-between gap-4 p-4"><span class="font-display font-semibold text-sm group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">Cobertura en {nombreEnFrase(otro.name)}</span></a></li>)}
         </ul>
       </div>
     </section>
