@@ -85,7 +85,7 @@ export function bloqueDirectorio(): L2Bloque {
     grupos: [
       { label: 'Empresas por giro', links: giros.map((g) => ({ label: ANCLA_GIRO[g.slug], href: `/empresas/${g.slug}/` })) },
       { label: 'Por ubicación', links: [
-        { label: 'Empresas por estado', href: '/cobertura/' },
+        { label: 'Directorio de empresas por estado', href: '/empresas/' },
         { label: 'Estaciones de bomberos por estado', href: '/estaciones/' },
       ] },
     ],

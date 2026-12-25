@@ -47,7 +47,7 @@ const estadosConEmpresas = (await conteoPorEstado()).filter((e) => e.total > 0).
           <span class="text-xs leading-relaxed" style="color:var(--c-muted)">{g.claim}</span>
         </a>
       ))}
-      <a href="/cobertura/" class="grid-cell ledger-cell flex flex-col gap-1 p-5 h-full" style="background:var(--c-bg)">
+      <a href="/empresas/#estados" class="grid-cell ledger-cell flex flex-col gap-1 p-5 h-full" style="background:var(--c-bg)">
         <CardMedia src="/images/giros/estados.avif" alt="Mapa de México para consultar empresas por estado" class="mb-3" />
         <span class="font-display font-semibold text-base leading-tight" style="color:var(--c-ink)">Empresas por estado</span>
         <span class="text-xs leading-relaxed" style="color:var(--c-muted)">Consulta el directorio por entidad.</span>

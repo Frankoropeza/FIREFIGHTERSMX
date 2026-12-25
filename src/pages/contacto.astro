@@ -163,7 +163,7 @@ const canales = canalesTodos.filter(
         <div class="p-7" style="background:var(--c-bg-alt);border:1px solid var(--c-line)">
           <h2 class="font-display font-bold text-xl mb-6" style="color:var(--c-ink)">Envíanos un mensaje</h2>
           <form data-wa-form data-wa-intro="Hola INPROSEG, te escribo desde el sitio web:" method="GET" action={whatsappLink()} target="_blank" class="flex flex-col gap-5">
-            <input type="hidden" name="phone" value={SITE.whatsapp} />
+            {CONTACTO_DIRECTO_ACTIVO && <input type="hidden" name="phone" value={SITE.whatsapp} />}
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
                 <label for="nombre" class="label">Nombre *</label>
@@ -180,7 +180,7 @@ const canales = canalesTodos.filter(
             </div>
             <div>
               <label for="telefono" class="label">Teléfono</label>
-              <input type="tel" id="telefono" name="telefono" class="input" placeholder="55 1234-5678"/>
+              <input type="tel" id="telefono" name="telefono" class="input" placeholder="10 dígitos"/>
             </div>
             <div>
               <label for="asunto" class="label">Asunto *</label>

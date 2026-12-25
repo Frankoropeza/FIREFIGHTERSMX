@@ -197,7 +197,8 @@ export const navigation: { main: NavItem[] } = { main: [
       { label: "La empresa",                 href: "/empresa" },
       { label: "Nosotros",                   href: "/nosotros" },
       { label: "Certificaciones",            href: "/certificaciones" },
-      { label: "Cobertura y envíos",         href: "/distribuidores" },
+      { label: "Cobertura en los 32 estados", href: "/cobertura" },
+      { label: "Red de distribuidores",       href: "/distribuidores" },
       { label: "Cotizar equipo",             href: "/cotizacion" },
       { label: "Contacto",                   href: "/contacto" },
     ],
@@ -242,7 +243,6 @@ export const navigation: { main: NavItem[] } = { main: [
           { label: "Estaciones de bomberos en los 32 estados ", href: "/estaciones" },
         ],
       },
-      { label: "Empresas por estado", href: "/cobertura", description: "Consulta el directorio por entidad" },
     ],
   },
 ] };

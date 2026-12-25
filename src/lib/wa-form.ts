@@ -11,7 +11,7 @@
  * valida, se arma el mensaje «Etiqueta: valor» y se abre con whatsappLink().
  * Casillas/grupos sin <label for> toman su etiqueta de `data-wa-label`.
  */
-import { whatsappLink } from '@config/site';
+import { whatsappUrl } from '@config/site';
 
 type Campo = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 
@@ -47,7 +47,7 @@ export function bindWaForms(): void {
     f.addEventListener('submit', (e) => {
       e.preventDefault();
       if (!f.reportValidity()) return;
-      window.open(whatsappLink(mensajeWhatsApp(f)), '_blank', 'noopener');
+      window.open(whatsappUrl(mensajeWhatsApp(f)), '_blank', 'noopener');
     });
   });
 }

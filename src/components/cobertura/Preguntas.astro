@@ -1,0 +1,8 @@
+---
+interface Props { pares: { q: string; a: string }[]; }
+const { pares } = Astro.props;
+---
+<section id="faq" class="l2-sec">
+  <h2 class="l2-h2 mb-6">Preguntas frecuentes</h2>
+  <div class="l2-faq">{pares.map(({q,a}) => <details><summary>{q}<span aria-hidden="true" class="l2-faq-mas">+</span></summary><p>{a}</p></details>)}</div>
+</section>
