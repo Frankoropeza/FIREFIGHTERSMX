@@ -7,7 +7,12 @@ import { SITE, CONTACTO_DIRECTO_ACTIVO, TELEFONO_ACTIVO, DOMICILIO_VERIFICADO } 
 import { estados } from '../src/data/estados.ts';
 
 const raiz = join(process.argv[2] ?? 'dist', 'cobertura');
-const leer = ruta => parse(readFileSync(join(raiz, ruta, 'index.html'), 'utf8'));
+function leer(ruta) {
+  const doc = parse(readFileSync(join(raiz, ruta, 'index.html'), 'utf8'));
+  // Incluye tanto el texto visible como los bloques JSON-LD de la cabecera.
+  assert.doesNotMatch(texto(doc), /\b(?:a|de)\s+el\s+Estado\b/iu, `Contracción incorrecta en /cobertura/${ruta}`);
+  return doc;
+}
 const nodos = n => [n, ...(n.childNodes ?? []).flatMap(nodos)];
 const attr = (n, k) => n.attrs?.find(a => a.name === k)?.value;
 const texto = n => n.nodeName === '#text' ? n.value : (n.childNodes ?? []).map(texto).join(' ').replace(/\s+/g,' ').trim();

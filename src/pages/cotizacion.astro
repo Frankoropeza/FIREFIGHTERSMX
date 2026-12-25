@@ -120,7 +120,7 @@ const breadcrumbSchema = {
 
       <div class="max-w-3xl" style="background:var(--c-surface);border:1px solid var(--c-line);padding:2rem">
         <form data-wa-form data-wa-intro="Hola INPROSEG, solicito una cotización:" method="GET" action={whatsappLink()} target="_blank" class="flex flex-col gap-6">
-          <input type="hidden" name="phone" value={SITE.whatsapp} />
+          {CONTACTO_DIRECTO_ACTIVO && <input type="hidden" name="phone" value={SITE.whatsapp} />}
           <div class="grid sm:grid-cols-2 gap-5">
             <div>
               <label for="nombre" class="label">Nombre completo *</label>

@@ -75,9 +75,10 @@ import '@styles/l2.css';
 const titulo = `Sistemas y equipo contra incendio en ${lugar}`;
 const descripcion = `Venta y envío de equipo contra incendio en ${lugar}. Cotiza instalación de sistemas fijos, capacitación de brigadas y mantenimiento.`;
 const plazo = plazoEnvio(estado.slug);
+const destinoEnvio = estado.slug === 'estado-de-mexico' ? 'al Estado de México' : `a ${lugar}`;
 const pares = [
   { q: estado.pregunta, a: estado.respuesta },
-  { q: `¿Cuánto tarda el envío de equipo en existencia a ${lugar}?`, a: `Envío de producto en existencia: ${plazo.replace(/\.$/, '')}. Indica el destino al cotizar. Zona de atención: ${estado.ciudades}.` },
+  { q: `¿Cuánto tarda el envío de equipo en existencia ${destinoEnvio}?`, a: `Envío de producto en existencia: ${plazo.replace(/\.$/, '')}. Indica el destino al cotizar. Zona de atención: ${estado.ciudades}.` },
   { q: `¿Cómo solicito servicio en sitio para ${estado.capital}?`, a: `Describe el proceso y señala qué equipos requieren atención. Para este perfil se evalúan estas opciones según el estudio de riesgo: ${estado.sistemas}. La fecha y el alcance de instalación, capacitación y mantenimiento se acuerdan en la cotización.` },
 ];
 const breadcrumbSchema = {
