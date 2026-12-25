@@ -6,7 +6,7 @@ import { estados as estadosMeta } from '@data/estados';
 import { empresasPorEstado } from '@lib/empresas';
 import { estadoConEstaciones } from '@lib/estaciones';
 import { vecinosEnAnillo } from '@lib/enlazado';
-import { SITE } from '@config/site';
+import { SITE, CONTACTO_DIRECTO_ACTIVO, TELEFONO_ACTIVO, telUrl, whatsappUrl } from '@config/site';
 import RelatedLinks from '@components/common/RelatedLinks.astro';
 import { giros } from '@data/giros';
 import { ANCLA_GIRO } from '@lib/enlaces-directorio';
@@ -102,27 +102,38 @@ const breadcrumbSchema = {
     </dl>
   </Hero>
   <QuickLinksBar />
-  <div class="container-site">
+  <div class="container-site ficha-secciones">
     <section class="l2-sec">
       <p class="section-eyebrow mb-4">Industria y sistemas fijos</p>
-      <h2 class="l2-h2 mb-6">Protección contra incendio en {lugar}</h2>
+      <h2 class="l2-h2">Protección contra incendio en {lugar}</h2>
       <div class="grid md:grid-cols-2 gap-6 leading-relaxed"><p>{estado.perfil}</p><p>{estado.propuesta}</p></div>
       <p class="mt-5 text-sm"><strong>Actividad económica</strong> · {estado.actividad}</p>
     </section>
-    <section class="l2-sec"><h2 class="l2-h2 mb-6">Servicios disponibles en {lugar}</h2>
+    <section class="l2-sec"><h2 class="l2-h2">Servicios disponibles en {lugar}</h2>
       <div class="l2-factores">{[...servicios,{name:'Licitaciones y proyectos',description:'Anexos técnicos para compras de equipo.',href:'/licitaciones/'}].map(s =>
         <article><h3><a href={s.href}>{s.name}</a></h3><p>{s.description}</p></article>)}</div>
     </section>
-    <section id="cotizar-estado" class="l2-sec grid lg:grid-cols-2 gap-8">
+    <section id="cotizar-estado" data-contacto-cobertura class="l2-sec grid lg:grid-cols-2 gap-8">
       <div><p class="section-eyebrow mb-4">Atención directa de INPROSEG</p>
         <h2 class="l2-h2">Cotización en {lugar}</h2>
-        <p class="l2-lead">Indica el municipio, las cantidades o la superficie del proyecto y el servicio que necesitas.</p>
+        <p>Para delimitar el proyecto, incluye estos datos en tu solicitud.</p>
+        <ul class="list-disc pl-5 my-4 space-y-1">
+          <li>Municipio o alcaldía de entrega o servicio.</li>
+          <li>Cantidad de equipos o superficie del inmueble.</li>
+          <li>Sistema instalado y trabajo que requiere la brigada.</li>
+        </ul>
         <a class="underline" href={`/cotizacion/?estado=${estado.slug}`}>Cotización de varias categorías de equipo</a>
+        <address class="mt-6 grid gap-2 border-t pt-5 not-italic text-sm">
+          {CONTACTO_DIRECTO_ACTIVO && <a class="underline" href={whatsappUrl(`Solicito una cotización en ${lugar}.`)}>WhatsApp para cotizaciones</a>}
+          {TELEFONO_ACTIVO && <a class="underline" href={telUrl()}>Teléfono · {SITE.phone}</a>}
+          <a class="underline" href={`mailto:${SITE.email}`}>{SITE.email}</a>
+          <span>{SITE.hours}</span>
+        </address>
       </div>
       <Formulario slug={estado.slug} {municipio} />
     </section>
     <Preguntas {pares}/>
-    <section class="l2-sec"><h2 class="l2-h2 mb-4">Directorio de referencia en {lugar}</h2>
+    <section class="l2-sec"><h2 class="l2-h2">Directorio de referencia en {lugar}</h2>
       <p>El directorio reúne registros de terceros para consulta por entidad.</p>
       <div class="flex flex-wrap gap-4 mt-3">
         {tieneEmpresas && <a class="underline" href={`/empresas/estado/${estado.slug}/`}>Empresas del sector en {lugar}</a>}
@@ -145,3 +156,8 @@ const breadcrumbSchema = {
   )}
 
 </BaseLayout>
+
+<style>
+  .ficha-secciones { padding-block: 4rem; }
+  .ficha-secciones :global(.l2-h2) { margin-bottom: 1.5rem; }
+</style>

@@ -13,7 +13,7 @@ const { destino, lugar, region } = Astro.props;
       <p class="section-eyebrow mb-4">INPROSEG · {region ?? 'Atención nacional'}</p>
       <h1 class="font-display font-bold">{destino ? 'Sistemas y equipo contra incendio en ' : 'Cobertura nacional en los '}<span>{lugar ?? '32 estados de México'}</span></h1>
       <p class="mt-4">Venta y envío de equipo, instalación de sistemas fijos, capacitación y mantenimiento para plantas, almacenes y brigadas.</p>
-      <div class="flex flex-wrap gap-2 my-4">
+      <div data-contacto-cobertura class="flex flex-wrap gap-2 my-4">
         <a class="btn btn-primary" href={whatsappUrl(`Solicito una cotización de equipo o servicio en ${lugar ?? 'México'}.`)}>Cotización por {CANAL_CONTACTO}</a>
         <a class="btn btn-ghost" href={destino ? '#cotizar-estado' : '/cotizacion/'}>Formulario de cotización</a>
       </div>
@@ -37,3 +37,19 @@ h1 span {color:var(--c-accent)}
 .operacion {background:var(--c-surface);padding:1.5rem;border:1px solid var(--c-line);border-top:3px solid var(--c-accent)}
 .btn {min-height:48px}
 </style>
+
+<script>
+  // El contacto flotante vuelve al salir de las opciones de contacto de cobertura.
+  const flotante = document.querySelector<HTMLElement>('#whatsapp-btn');
+  if (flotante && 'IntersectionObserver' in window) {
+    const visibles = new Set<Element>();
+    const observador = new IntersectionObserver(entradas => {
+      for (const entrada of entradas) {
+        if (entrada.isIntersecting) visibles.add(entrada.target);
+        else visibles.delete(entrada.target);
+      }
+      flotante.style.display = visibles.size ? 'none' : '';
+    });
+    document.querySelectorAll('[data-contacto-cobertura]').forEach(el => observador.observe(el));
+  }
+</script>
