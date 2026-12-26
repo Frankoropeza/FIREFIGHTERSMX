@@ -393,7 +393,7 @@ const nombreCategoria: Record<string, string> = {
 };
 const galleryImages: GalleryImg[] = [
   ...(imagenPrincipal
-    ? [{ src: imagenPrincipal, alt: imagenEsReferencia ? `Imagen de referencia de ${nombreCategoria[product.category] ?? product.category.toLowerCase()}` : product.title }]
+    ? [{ src: imagenPrincipal, alt: imagenEsReferencia ? (nombreCategoria[product.category] ?? product.category) : product.title }]
     : []),
   ...(product.galeria ?? []).map((src, i) => ({ src, alt: `${product.title} — vista ${i + 2}` })),
 ];
@@ -764,7 +764,7 @@ const seoDesc = metaCerrada(product.description, [
               </div>
               <figcaption class="text-2xs mt-2 flex flex-wrap justify-between gap-2" style="color:var(--forge-300)">
                 <span>{imagenEsReferencia
-                  ? `Imagen de referencia ${product.image?.startsWith('/images/productos/tipos/') ? 'del tipo de equipo' : 'de la categoría'}. La fotografía del modelo se entrega con su ficha técnica.`
+                  ? `La fotografía del modelo se entrega con su ficha técnica.`
                   : product.title}</span>
                 <span>{[product.category, fabricante ?? product.brand].filter(Boolean).join(' · ')}{esDistribuidor && ' · Distribuidor autorizado México'}</span>
               </figcaption>
