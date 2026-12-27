@@ -12,6 +12,7 @@
 import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import ProductCard from '@components/products/ProductCard.astro';
+import DocumentosEntrega from '@components/products/DocumentosEntrega.astro';
 import RelatedLinks from '@components/common/RelatedLinks.astro';
 import { marcaDeBrand } from '@data/interlinking';
 import { featuredProducts } from '@data/products';
@@ -341,8 +342,7 @@ const faqSchema = {
       </div>
       <div style="padding-left:1.75rem">
         <p class="text-sm leading-relaxed" style="color:var(--c-text-2)">
-          Cada modelo está certificado por laboratorio acreditado con número de serie verificable con fábrica,
-          y se entrega con ficha técnica y manifiesto de cumplimiento NFPA por partida para licitación.
+          Cada ficha indica la norma del modelo y su respaldo. Se entrega con número de serie verificable, ficha técnica y, cuando el modelo lo tiene, certificado de un organismo externo.
         </p>
       </div>
     </div>
@@ -556,6 +556,8 @@ const faqSchema = {
 </section>
 
 {/* ══ CTA BAND ════════════════════════════════════════════════════════ */}
+<DocumentosEntrega />
+
 <section style="background:var(--c-accent);padding-block:4rem" aria-label={`Cotizar ${brand.brandLabel}`}>
   <div class="container-site">
     <div class="flex flex-col lg:flex-row items-center justify-between gap-8">

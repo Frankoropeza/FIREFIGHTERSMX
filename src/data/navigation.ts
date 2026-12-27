@@ -130,6 +130,11 @@ export const navigation: { main: NavItem[] } = { main: [
         description: 'Petzl · CMC · Ferno · cuerda, descenso y camillas',
       },
       {
+        label: 'Mangueras, boquillas y conexiones',
+        href: '/productos/mangueras-boquillas-conexiones',
+        description: 'Akron · Dixon · válvulas, siamesas y adaptadores',
+      },
+      {
         label: 'Equipo para incendio forestal',
         href: '/productos/equipo-forestal',
         description: 'Council Tool · Truper · Indian · EPP forestal',
@@ -170,6 +175,10 @@ export const navigation: { main: NavItem[] } = { main: [
       { label: "Mantenimiento y Recarga",    href: "/servicios/mantenimiento",          description: "NFPA 1850, extintores" },
       { label: "Recarga de Extintores",      href: "/servicios/recarga-de-extintores",  description: "NOM-154, prueba hidrostática" },
       { label: "Mantenimiento de SCBA",      href: "/servicios/mantenimiento-scba",     description: "Prueba de flujo y cilindros" },
+      { label: "Mantenimiento de Sistemas",  href: "/servicios/mantenimiento-sistemas-contra-incendio", description: "Rociadores, bombas y alarma" },
+      { label: "Lavado de Trajes",           href: "/servicios/lavado-inspeccion-trajes-bombero", description: "Lavado e inspección NFPA 1850" },
+      { label: "Calibración de Detectores",  href: "/servicios/calibracion-detectores-de-gas", description: "Gas patrón, prueba y registro" },
+      { label: "Ingeniería Contra Incendio", href: "/servicios/ingenieria-contra-incendio", description: "Memoria de cálculo y planos" },
       { label: "Instalación Sistemas CI",    href: "/servicios/instalacion-sistemas-ci",description: "Diseño e instalación" },
       { label: "Auditoría NOM-002",          href: "/servicios/auditoria-seguridad",    description: "Diagnóstico y cumplimiento" },
       { label: "Brigadas Empresariales",     href: "/servicios/brigadas-empresariales", description: "Formación y equipamiento" },

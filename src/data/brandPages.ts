@@ -306,7 +306,7 @@ export const categoriaMarca: Record<string, CategoriaMeta> = {
     conjunto: [
       { label: 'Cascos NFPA', desc: 'MSA Gallet F1 XF EN 443, Bullard y Cairns', href: '/productos/cascos-nfpa' },
       { label: 'Equipos SCBA', desc: 'MSA G1, Dräger y 3M Scott — aire autónomo', href: '/productos/equipos-scba' },
-      { label: 'Mantenimiento y vida útil', desc: 'Lavado, reparación e inspección NFPA 1850', href: '/servicios/mantenimiento' },
+      { label: 'Lavado e inspección de trajes', desc: 'Lavado, reparación y retiro NFPA 1850', href: '/servicios/lavado-inspeccion-trajes-bombero' },
       { label: 'Normas y certificaciones', desc: 'NFPA 1970, 1950 y 1850 explicadas', href: '/certificaciones' },
       { label: 'Soporte para licitaciones', desc: 'Fichas técnicas y manifiestos por partida', href: '/licitaciones' },
     ],

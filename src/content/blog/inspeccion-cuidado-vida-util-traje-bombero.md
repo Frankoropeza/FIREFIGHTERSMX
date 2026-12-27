@@ -20,6 +20,8 @@ La **NFPA 1850** (edición 2026) consolidó en un solo documento la anterior **N
 
 La norma asigna responsabilidades para inspección, limpieza, reparación y registro. En la estación, esto se traduce en un procedimiento escrito: quién recibe el conjunto, dónde registra hallazgos, quién autoriza una reparación y cómo se evita devolver al servicio una prenda con daño pendiente.
 
+Si prefieres delegarlo, el servicio de [lavado e inspección de trajes](/servicios/lavado-inspeccion-trajes-bombero/) entrega el resultado por conjunto.
+
 ## Las tres inspecciones, de la más simple a la más profunda
 
 La norma encadena revisiones de profundidad creciente. Saltarse una es, en mi experiencia, la causa número uno de retiros prematuros y de esas fallas que aparecen en el peor momento.

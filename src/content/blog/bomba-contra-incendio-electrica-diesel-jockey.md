@@ -90,7 +90,7 @@ En la prueba anual se comparan los resultados con la curva original. Si la bomba
 4. Medidas del cuarto y ventilación, si será diésel.
 5. Si la aseguradora pide equipo listado UL o aprobado FM.
 
-Con esos datos se comparan la [bomba principal eléctrica](/productos/sistemas-ci/bomba-principal-electrica-20hp/), la [bomba diésel](/productos/sistemas-ci/bomba-diesel-emergencia-ci/) y la [bomba jockey](/productos/sistemas-ci/bomba-jockey-ci-5hp/) sobre la misma base. Si todavía no tienes cálculo, el servicio de [instalación de sistemas contra incendio](/servicios/instalacion-sistemas-ci/) parte del plano y del uso del inmueble.
+Con esos datos se comparan la [bomba principal eléctrica](/productos/sistemas-ci/bomba-principal-electrica-20hp/), la [bomba diésel](/productos/sistemas-ci/bomba-diesel-emergencia-ci/) y la [bomba jockey](/productos/sistemas-ci/bomba-jockey-ci-5hp/) sobre la misma base. Si vas a comparar fabricantes, revisa la guía de [marcas de bombas contra incendio](/blog/marcas-bombas-contra-incendio-ul-fm/). Si todavía no tienes cálculo, el servicio de [instalación de sistemas contra incendio](/servicios/instalacion-sistemas-ci/) parte del plano y del uso del inmueble.
 
 ## Preguntas frecuentes
 
