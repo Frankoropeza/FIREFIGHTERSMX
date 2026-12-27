@@ -2026,7 +2026,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de rescate Bullard USRX azul, con goggles y cubrenuca",
     galeria: [
       { src: "/images/productos/casco-rescate-bullard-usrx-taller.avif", alt: "Casco Bullard USRX azul con goggles sobre una mesa metálica" },
-      { src: "/images/productos/casco-puesto-equipado.avif", alt: "Bombero con casco y equipo de protección", referencia: true },
+      { src: "/images/productos/casco-puesto-equipado.avif", alt: "Casco de bombero azul con escudo de Bomberos CDMX", referencia: true },
     ],
     title: "Casco Bullard USRX",
     description: "Casco estructural moderno Bullard con carcasa termoplástica y certificación NFPA 1971.",
