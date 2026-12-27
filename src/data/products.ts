@@ -3586,11 +3586,16 @@ export const featuredProducts: Product[] = [
   /* ─── Lakeland Industries — ChemMax NFPA 1990 ─────────────────────── */
   {
     slug: 'lakeland-chemmax-4',
+    image: "/images/productos/traje-quimico-lakeland-chemmax-4.avif",
+    imageAlt: "Traje de protección química Lakeland ChemMax 4 beige con capucha y botas integradas",
+    galeria: [
+      { src: "/images/productos/traje-quimico-lakeland-chemmax-4-taller.avif", alt: "Traje Lakeland ChemMax 4 colgado en un muro claro" },
+      { src: "/images/productos/tipos/traje-nivel-b.avif", alt: "Traje de protección química con capucha y visor", referencia: true },
+    ],
     title: 'Lakeland ChemMax 4 Plus — Nivel B',
     description: 'Overol Lakeland ChemMax 4 Plus para Nivel B; también hay encapsulados C4T450Y y C4T400Y.',
     category: 'Equipos HAZMAT',
     brand: 'Lakeland Industries',
-    image: '/images/categorias/hazmat.avif',
     href: "/productos/hazmat/lakeland-chemmax-4",
     tier: 'Internacional',
     highlight: true,
@@ -3608,11 +3613,16 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: 'lakeland-chemmax-3',
+    image: "/images/productos/traje-quimico-lakeland-chemmax-3.avif",
+    imageAlt: "Traje de protección química Lakeland ChemMax 3 gris con capucha",
+    galeria: [
+      { src: "/images/productos/traje-quimico-lakeland-chemmax-3-taller.avif", alt: "Traje Lakeland ChemMax 3 colgado en un muro claro" },
+      { src: "/images/productos/tipos/traje-nivel-b.avif", alt: "Traje de protección química con capucha y visor", referencia: true },
+    ],
     title: 'Lakeland ChemMax 3 — Nivel B',
     description: 'Overol Lakeland ChemMax 3 y encapsulado de entrada trasera para Nivel B.',
     category: 'Equipos HAZMAT',
     brand: 'Lakeland Industries',
-    image: '/images/categorias/hazmat.avif',
     href: "/productos/hazmat/lakeland-chemmax-3",
     tier: 'Internacional',
     specs: {
@@ -3629,11 +3639,16 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: 'lakeland-pyrolon-crfr',
+    image: "/images/productos/traje-quimico-lakeland-pyrolon-crfr.avif",
+    imageAlt: "Traje de protección química Lakeland Pyrolon CRFR azul grisáceo con capucha",
+    galeria: [
+      { src: "/images/productos/traje-quimico-lakeland-pyrolon-crfr-taller.avif", alt: "Traje Lakeland Pyrolon CRFR colgado en un muro claro" },
+      { src: "/images/productos/tipos/traje-nivel-b.avif", alt: "Traje de protección química con capucha y visor", referencia: true },
+    ],
     title: 'Lakeland Pyrolon CRFR',
     description: 'Prenda desechable con resistencia secundaria a la flama para usarse sobre ropa FR primaria.',
     category: 'Equipos HAZMAT',
     brand: 'Lakeland Industries',
-    image: '/images/categorias/hazmat.avif',
     href: "/productos/hazmat/lakeland-pyrolon-crfr",
     tier: 'Internacional',
     specs: {
@@ -3652,12 +3667,16 @@ export const featuredProducts: Product[] = [
 
   {
     slug: "lakeland-interceptor-nivel-a",
+    image: "/images/productos/traje-encapsulado-lakeland-interceptor.avif",
+    imageAlt: "Traje encapsulado nivel A Lakeland Interceptor azul, con visor panorámico, guantes y botas integradas",
+    galeria: [
+      { src: "/images/productos/tipos/traje-nivel-a.avif", alt: "Traje encapsulado para materiales peligrosos", referencia: true },
+    ],
     title: "Lakeland Interceptor Plus — Traje Encapsulado Nivel A",
     description: "Lakeland Interceptor Plus es un traje encapsulado Nivel A con EN 943 tipo 1a. NFPA no verificada.",
     category: "Equipos HAZMAT",
     brand: "Lakeland Industries",
     norm: "EN 943 tipo 1a",
-    image: "/images/categorias/hazmat.avif",
     href: "/productos/hazmat/lakeland-interceptor-nivel-a",
     tier: "Nivel A · EN 943 tipo 1a",
     specs: {
