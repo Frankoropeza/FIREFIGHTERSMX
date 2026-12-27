@@ -3,7 +3,7 @@ title: "NOM-002-STPS: incumplimientos que conviene revisar en una planta"
 seoTitle: "NOM-002-STPS: revisión de incumplimientos"
 description: "Revisión de incumplimientos físicos y documentales de la NOM-002-STPS-2010: rutas, extintores, plan, brigadas, simulacros y registros."
 pubDate: 2026-03-19
-updatedDate: 2026-09-28
+updatedDate: 2026-12-26
 author: "Ing. Marco García"
 category: "Auditoría NOM-002"
 tags: ["auditoría NOM-002", "STPS inspección", "no conformidades", "protección civil", "NOM-002-STPS"]
@@ -22,9 +22,9 @@ El error operativo es dejarlo a criterio del almacenista o del supervisor de tur
 
 ## 2. Dotación incorrecta por área
 
-El cálculo de extintores no es "uno por piso". La NOM-002 establece criterios por tipo de riesgo, área de cobertura (hasta 15 m de desplazamiento) y agente extintor según la clase de fuego probable.
+El cálculo de extintores no es "uno por piso". La NOM-002 pide al menos uno por cada 300 m² o fracción en riesgo ordinario y uno por cada 200 m² o fracción en riesgo alto, del agente que corresponde a la clase de fuego y dentro del recorrido máximo: 23 m para clases A, C y D, y menos para B y K.
 
-Lo que encuentro: plantas que tienen 2 extintores PQS de 6 kg para un área de 800 m² con materias primas inflamables. La cobertura es insuficiente y el agente puede ser inadecuado si hay fuego clase B o C.
+Un ejemplo: una planta con 2 extintores para un área de 800 m² con materias primas inflamables. Si el área es de riesgo alto, la superficie sola pide 4, y el recorrido de 10 m para fuego clase B puede pedir más.
 
 Si quieres entender cómo se calcula la dotación correctamente, el artículo [Dotación de extintores NOM-002-STPS](/blog/nom-002-stps-dotacion-extintores/) te da el método paso a paso.
 

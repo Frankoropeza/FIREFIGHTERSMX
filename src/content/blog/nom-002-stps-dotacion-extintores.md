@@ -3,7 +3,7 @@ title: "NOM-002-STPS: dotación, recorrido y revisión de extintores"
 seoTitle: "NOM-002-STPS: dotación y recorrido de extintores"
 description: "Cómo revisar la dotación de extintores conforme a NOM-002-STPS-2010: riesgo ordinario o alto, recorrido, altura, revisión mensual y mantenimiento."
 pubDate: 2026-03-15
-updatedDate: 2026-09-28
+updatedDate: 2026-12-26
 author: "Ing. Marco García"
 category: "Extintores"
 tags: ["NOM-002-STPS", "dotación de extintores", "recorrido", "mantenimiento", "seguridad contra incendios"]
@@ -53,7 +53,7 @@ Antes de poner más extintores, verifica que los que tienes están en la posici�
 
 La norma es muy específica en tres puntos que con frecuencia se ignoran:
 
-**Altura de montaje.** Verifica el criterio de instalación aplicable al tipo y capacidad del extintor. La unidad debe poder tomarse con rapidez y sin maniobras que retrasen la respuesta.
+**Altura de montaje.** La parte más alta del extintor queda a 1.50 metros del piso como máximo. La unidad debe poder tomarse con rapidez y sin maniobras que retrasen la respuesta.
 
 **Espacio despejado.** El acceso debe permanecer libre de muebles, cajas, maquinaria u otros obstáculos. Un extintor detrás de una estantería, aunque esté señalizado, no cumple su función operativa.
 
@@ -81,7 +81,7 @@ La norma exige:
 
 - **Inspección mensual visual** realizada por el responsable del área: manómetro en zona verde, seguro y precinto intactos, boquilla libre, señal legible, acceso despejado. Se registra con firma y fecha.
 - **Mantenimiento anual** por técnico certificado: inspección del recipiente, válvula, manguera y agente; pesaje o verificación de carga; reemplazo de precinto y tarjeta.
-- **Prueba hidrostática:** verificarla conforme al tipo de recipiente, su marcado y el programa de mantenimiento aplicable.
+- **Prueba hidrostática:** al menos cada cinco años en los cilindros a presión de agua, CO₂ y polvo químico seco (NOM-154-SCFI-2005, numeral 5.6), o antes si el tanque está golpeado o perdió su marcado.
 
 El número de serie de cada extintor debe estar en la bitácora. La tarjeta de mantenimiento colgada del extintor no sustituye la bitácora del patrón; es complementaria.
 
@@ -91,61 +91,49 @@ Un extintor con tarjeta de mantenimiento vencida es hallazgo crítico. Genera ac
 
 Las sanciones se expresan en UMAs y dependen de la autoridad, el tipo de incumplimiento y las circunstancias de la visita. El régimen sancionador debe revisarse directamente en el **Reglamento Federal de Seguridad y Salud en el Trabajo** y la **Ley Federal del Trabajo** vigentes.
 
-| Tipo de infracción | Rango de sanción | Monto aproximado 2026 |
-|---|---|---|
-| No contar con extintores en el área | Consultar régimen vigente | — |
-| Dotación insuficiente (menos unidades de las requeridas) | Consultar régimen vigente | — |
-| Extintores con mantenimiento vencido | Consultar régimen vigente | — |
-| Acceso bloqueado al extintor | Consultar régimen vigente | — |
-| Señalización ausente o ilegible | Consultar régimen vigente | — |
-| Falta de bitácora o registros | Consultar régimen vigente | — |
-| Reincidencia | Consultar régimen vigente | — |
-
 La autoridad determina la consecuencia aplicable con base en el caso concreto. Por eso la revisión documental y física debe hacerse antes de una visita, no como respuesta a un requerimiento.
 
-El costo del cumplimiento — comprar los extintores correctos, darles mantenimiento anual, llevar una bitácora — es una fracción de la sanción mínima por dotación insuficiente. Esa aritmética debería ser el argumento que convence a cualquier patrón.
+Cumplir es concreto: comprar los extintores correctos, darles mantenimiento anual y llevar una bitácora. Hacerlo antes de la visita cuesta menos que corregir con un plazo encima.
 
 ## Dos ejemplos que puedes replicar en tu empresa
 
 ### Ejemplo 1: oficina administrativa de 500 m²
 
-Actividad: oficinas (computadoras, mobiliario, papel). Nivel de riesgo: **bajo**.
+Actividad: oficinas con computadoras, mobiliario y papel. Riesgo de incendio: **ordinario**, si ningún dato de la clasificación lo lleva a riesgo alto.
 
 ```
-N = 500 m² ÷ 279 m² = 1.79  2 extintores
+500 ÷ 300 = 1.67, sube a 2
 ```
 
-Verificación de distancia: en un espacio de 25 × 20 metros, con dos extintores en extremos opuestos del pasillo central, el punto más alejado queda a menos de 15 metros. Cumple el criterio de 23 metros.
+Verificación de recorrido: en un piso de 25 × 20 metros, con los dos extintores en extremos opuestos del pasillo central, mide la ruta real desde cada escritorio. El límite para fuego clase A y C es de 23 metros.
 
-**Dotación mínima: 2 extintores PQS ABC de 4 kg (clasificación 2-A:10-B:C)**
-
-Recomendación práctica: si hay un área de servidores o UPS, sustituye uno de los extintores de PQS por uno de [CO₂](/productos/extintores/co2/) de 5 kg. El PQS deja residuo abrasivo que daña el hardware; el CO₂ no deja nada.
+**Dotación mínima por superficie: 2 extintores.** El polvo químico ABC cubre papel, mobiliario y equipo eléctrico. Si hay servidores o UPS, conviene un extintor de [CO₂](/productos/extintores/co2/) en ese punto, porque el polvo deja residuo que daña la electrónica.
 
 ### Ejemplo 2: bodega de solventes de 1,000 m²
 
-Actividad: almacenamiento de thinner, acetona, alcohol isopropílico en tambos de 200 L. Nivel de riesgo: **alto**.
+Actividad: almacén con 10 tambos de 200 L de thinner y acetona, es decir, 2,000 L de líquidos inflamables. Riesgo de incendio: **alto**, porque rebasa los 1,400 L de la tabla de clasificación.
 
 ```
-N = 1,000 m² ÷ 93 m² = 10.75  11 extintores
+1,000 ÷ 200 = 5 extintores
 ```
 
-Verificación de distancia (límite 15 m): en un rectángulo de 40 × 25 metros, distribuyendo los extintores en cuadrícula de 3 × 4, la separación entre unidades es aproximadamente 13 × 8 metros. El punto más lejano de cualquier extintor queda a unos 9 metros. Cumple con margen.
+Verificación de recorrido: para fuego clase B en riesgo alto el límite es de 10 metros. En una planta libre de 40 × 25 metros, seis extintores repartidos en 3 × 2 zonas dejan el punto más lejano a unos 9.1 metros en línea recta. Con cinco es difícil cumplir, y con racks o muros la ruta crece y pueden hacer falta más.
 
-**Dotación mínima: 11 extintores PQS ABC de 9 kg (clasificación 4-A:80-B:C)**
-
-Recomendación adicional: en bodegas con más de 400 litros de líquidos Clase B, complementa con al menos un [extintor especializado](/productos/extintores/especializados/) sobre ruedas de 50 kg para ataque inicial de derrames grandes. Para concentraciones mayores, evalúa un sistema fijo de espuma AFFF.
+**Dotación: el cálculo por superficie da 5, pero el recorrido la sube a 6 o más.** Ese es el error más común: detenerse en los metros cuadrados. La norma permite hasta 15 metros si el extintor es móvil, así que un [extintor sobre ruedas](/productos/extintores/sobre-ruedas/) puede ayudar a cubrir el área.
 
 ## Tabla resumen por nivel de riesgo
 
-| Parámetro | Riesgo bajo | Riesgo ordinario | Riesgo alto |
-|---|---|---|---|
-| Ejemplos de áreas | Oficinas, auditorios | Manufactura ligera, comercios | Bodegas de químicos, petroquímica |
-| Área máxima por extintor | 279 m² | 139 m² | 93 m² |
-| Distancia máxima de recorrido | 23 m | 23 m | 15 m |
-| Capacidad mínima recomendada | 4 kg / 2-A:10-B:C | 6 kg / 2-A:20-B:C | 9 kg / 4-A:80-B:C |
-| Altura máxima de montaje (cabeza) | 1.50 m | 1.50 m | 1.50 m |
-| Mantenimiento anual obligatorio | Sí | Sí | Sí |
-| Prueba hidrostática | Cada 5 años | Cada 5 años | Cada 5 años |
+| Parámetro | Riesgo ordinario | Riesgo alto |
+|---|---|---|
+| Un extintor por cada | 300 m² o fracción | 200 m² o fracción |
+| Recorrido máximo, clases A, C y D | 23 m | 23 m |
+| Recorrido máximo, clase B | 15 m | 10 m; 15 m si es móvil |
+| Recorrido máximo, clase K | 10 m | 10 m |
+| Altura máxima de la parte superior | 1.50 m | 1.50 m |
+| Revisión | Cada mes | Cada mes |
+| Mantenimiento | Al menos una vez al año | Al menos una vez al año |
+
+La NOM-002 no fija una capacidad mínima general en kilos. Sí menciona 6 kg o 9 L en un caso: cuando el área tiene un sistema automático de supresión, permite instalar hasta la mitad de los extintores, siempre que tengan al menos esa capacidad.
 
 ## El camino más corto para poner tu empresa en orden
 
@@ -153,7 +141,7 @@ Si partes de cero, o de una dotación que sabes que no está bien calculada, el 
 
 1. **Recupera el plano** del centro de trabajo con dimensiones reales.
 2. **Recorre el inmueble** y clasifica cada zona por nivel de riesgo según los materiales presentes.
-3. **Aplica la fórmula** N = A ÷ Am para cada zona. Verifica también el criterio de distancia.
+3. **Divide la superficie** de cada zona entre 300 m² (riesgo ordinario) o 200 m² (riesgo alto) y redondea hacia arriba. Verifica también el recorrido.
 4. **Selecciona el agente correcto** para cada área: PQS ABC para uso general, CO₂ para electrónica, Tipo K para cocinas.
 5. **Compra [extintores](/productos/extintores/) con la norma de producto aplicable**: NOM-100-STPS para PQS, NOM-102-STPS para CO₂ y la referencia correspondiente según el agente.
 6. **Instala en soportes fijos**, a la altura correcta, con espacio despejado de 1 metro alrededor.

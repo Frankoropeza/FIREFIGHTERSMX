@@ -89,6 +89,7 @@ export const catalogo: FamiliaCatalogo[] = [
           { label: 'Rociadores Tyco y Viking', href: '/productos/sistemas-ci/tyco-viking/' },
           { label: 'Rociador colgante Tyco TY-B', href: '/productos/sistemas-ci/tyco-tyb-pendant/' },
           { label: 'Rociador vertical Tyco TY3131', href: '/productos/sistemas-ci/tyco-ty3131-respuesta-rapida/' },
+          { label: 'Rociador colgante Tyco TY3231', href: '/productos/sistemas-ci/tyco-ty3231-colgante-respuesta-rapida/' },
           { label: 'Rociador Viking VK100', href: '/productos/sistemas-ci/viking-vk100-estandar/' },
         ],
         prompt: `Close-up of a brass pendent fire sprinkler head with red glass bulb mounted on red steel pipe under a ceiling, macro detail. ${FOTO}`,

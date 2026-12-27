@@ -41,7 +41,7 @@ Si los equipos se trasladarán fuera del inmueble, prepara una entrega con fecha
 
 El plan debe contemplar cómo se cubrirán las áreas mientras los extintores estén fuera. Pregunta si el proveedor ofrece unidades temporales, bajo qué condiciones y cómo se registrarán. Si no las ofrece, la empresa debe definir con su responsable técnico qué medida procede antes de retirar los equipos. No supongas que una sustitución temporal forma parte del servicio si no aparece expresamente en la propuesta.
 
-Para conocer el papel de la identificación física asociada al mantenimiento, revisa la guía sobre el [collar de garantía de extintores](/blog/collar-garantia-extintores-nom-154/). Ese elemento no reemplaza el inventario interno: ambos deben relacionarse para que una etiqueta, un documento y una ubicación se refieran al mismo equipo.
+El servicio de [recarga de extintores](/servicios/recarga-de-extintores/) entrega orden de servicio y relación por equipo. Para conocer el papel de la identificación física asociada al mantenimiento, revisa la guía sobre el [collar de garantía de extintores](/blog/collar-garantia-extintores-nom-154/). Ese elemento no reemplaza el inventario interno: ambos deben relacionarse para que una etiqueta, un documento y una ubicación se refieran al mismo equipo.
 
 ## Revisa la devolución equipo por equipo
 
