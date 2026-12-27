@@ -286,7 +286,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Chaquetón de bombero Globe G-XTREME 3.0 color caqui, con cintas reflejantes y puños tejidos",
     galeria: [
       { src: "/images/productos/chaqueton-bombero-globe-g-xtreme-3-percha.avif", alt: "Chaquetón Globe G-XTREME 3.0 colgado en un vestidor de estación" },
-      { src: "/images/productos/traje-globe-gx7-estructural-1.avif", alt: "Bombero con traje color caqui y casco rojo en la mano, frente a camiones de bomberos", referencia: true },
+      { src: "/images/productos/tipos/traje-estructural.avif", alt: "Traje estructural de bombero color caqui, chaquetón y pantalón", referencia: true },
     ],
     href: "/productos/trajes-bombero/globe-gxtreme-3",
     tier: "Internacional",
@@ -313,7 +313,7 @@ export const featuredProducts: Product[] = [
     galeria: [
       { src: "/images/productos/pantalon-bombero-globe-athletix.avif", alt: "Pantalón de bombero Globe ATHLETIX negro, con cinturón, bolsas laterales y rodilleras" },
       { src: "/images/productos/chaqueton-bombero-globe-athletix-percha.avif", alt: "Chaquetón Globe ATHLETIX colgado en un vestidor de estación" },
-      { src: "/images/productos/traje-bombero-franjas-reflectivas-nfpa.avif", alt: "Detalle de una cinta reflejante cosida sobre tela oscura", referencia: true },
+      { src: "/images/productos/tipos/traje-estructural.avif", alt: "Traje estructural de bombero color caqui, chaquetón y pantalón", referencia: true },
     ],
     href: "/productos/trajes-bombero/globe-athletix",
     tier: "Internacional",
@@ -338,7 +338,7 @@ export const featuredProducts: Product[] = [
     galeria: [
       { src: "/images/productos/pantalon-bombero-globe-classix.avif", alt: "Pantalón de bombero Globe CLASSIX café, con rodilleras negras y cintas reflejantes" },
       { src: "/images/productos/chaqueton-bombero-globe-classix-percha.avif", alt: "Chaquetón Globe CLASSIX colgado en un vestidor de estación" },
-      { src: "/images/productos/traje-bombero-en-servicio.avif", alt: "Bombero con traje negro y equipo de respiración frente a un incendio", referencia: true },
+      { src: "/images/productos/tipos/traje-estructural.avif", alt: "Traje estructural de bombero color caqui, chaquetón y pantalón", referencia: true },
     ],
     href: "/productos/trajes-bombero/globe-classix",
     tier: "Internacional",
@@ -362,7 +362,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Chaquetón de bombero Globe G-XCEL café oscuro, con forro dorado y cintas reflejantes",
     galeria: [
       { src: "/images/productos/chaqueton-bombero-globe-g-xcel-percha.avif", alt: "Chaquetón Globe G-XCEL colgado en un vestidor de estación" },
-      { src: "/images/productos/traje-bombero-completo-equipo.avif", alt: "Bombero de frente con casco negro y visor levantado", referencia: true },
+      { src: "/images/productos/tipos/traje-estructural.avif", alt: "Traje estructural de bombero color caqui, chaquetón y pantalón", referencia: true },
     ],
     href: "/productos/trajes-bombero/globe-gxcel",
     tier: "Internacional",
@@ -1020,7 +1020,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Cámara térmica FLIR K75 para bomberos, con pantalla, tres botones y mango",
     galeria: [
       { src: "/images/productos/camara-termica-flir-k75-taller.avif", alt: "Lente y gatillo de la cámara térmica FLIR K75 sobre una mesa de trabajo" },
-      { src: "/images/categorias/camaras-termicas.avif", alt: "Cámara térmica con imagen de calor en pantalla y bombero al fondo", referencia: true },
+      { src: "/images/productos/tipos/camara-termica.avif", alt: "Cámara térmica de mano para bomberos", referencia: true },
     ],
     href: "/productos/camaras-termicas/flir-k75",
     tier: "Internacional",
@@ -1048,7 +1048,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Cámara térmica FLIR K85-N para bomberos, con pantalla, tres botones y base de mango ancha",
     galeria: [
       { src: "/images/productos/camara-termica-flir-k85-n-taller.avif", alt: "Lente y gatillo de la cámara térmica FLIR K85-N sobre una mesa de trabajo" },
-      { src: "/images/categorias/camaras-termicas.avif", alt: "Cámara térmica con imagen de calor en pantalla y bombero al fondo", referencia: true },
+      { src: "/images/productos/tipos/camara-termica.avif", alt: "Cámara térmica de mano para bomberos", referencia: true },
     ],
     href: "/productos/camaras-termicas/flir-k85-n",
     tier: "Internacional",
@@ -1077,7 +1077,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Cámara térmica FLIR T560 de inspección, con pantalla, lente giratorio y correa de mano",
     galeria: [
       { src: "/images/productos/camara-termica-flir-t560-taller.avif", alt: "Lente de la cámara térmica FLIR T560 sobre una mesa de trabajo" },
-      { src: "/images/categorias/camaras-termicas.avif", alt: "Cámara térmica con imagen de calor en pantalla y bombero al fondo", referencia: true },
+      { src: "/images/productos/tipos/camara-termica-inspeccion.avif", alt: "Cámara térmica de mano para inspección industrial", referencia: true },
     ],
     href: "/productos/camaras-termicas/flir-t560-inspeccion",
     tier: "Internacional",
@@ -1814,7 +1814,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero MSA Gallet F1 XF amarillo limón, con pantalla facial transparente y frente negro",
     galeria: [
       { src: "/images/productos/casco-bombero-msa-gallet-f1-xf-taller.avif", alt: "Casco MSA Gallet F1 XF sobre un banco de trabajo de acero" },
-      { src: "/images/productos/casco-msa-studio-lateral.avif", alt: "Casco de bombero negro con careta oscura, sobre fondo oscuro", referencia: true },
+      { src: "/images/productos/tipos/casco-europeo.avif", alt: "Casco integral de bombero con visor", referencia: true },
     ],
     href: "/productos/cascos-nfpa/msa-gallet-f1xf",
     specs: {
@@ -1843,7 +1843,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de rescate MSA Gallet F2XR rojo, con lámpara frontal, visor corto y reflejantes",
     galeria: [
       { src: "/images/productos/casco-rescate-msa-gallet-f2xr-taller.avif", alt: "Casco de rescate MSA Gallet F2XR sobre un banco de taller" },
-      { src: "/images/productos/casco-bombero-visor-facial-nfpa-1970.avif", alt: "Bombero con casco rojo, visor ámbar y lámpara lateral", referencia: true },
+      { src: "/images/productos/tipos/casco-forestal-rescate.avif", alt: "Casco ventilado para rescate y trabajo forestal", referencia: true },
     ],
     href: "/productos/cascos-nfpa/msa-gallet-f2xr",
     specs: {
@@ -1948,7 +1948,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero Cairns 1836 negro, con escudo frontal de cuero, águila dorada y cubrenuca",
     galeria: [
       { src: "/images/productos/casco-bombero-cairns-1836-taller.avif", alt: "Casco Cairns 1836 sobre un banco de trabajo de acero" },
-      { src: "/images/productos/casco-mexico-escena-incendio.avif", alt: "Bombero de frente con casco negro, careta transparente y lámpara lateral", referencia: true },
+      { src: "/images/productos/tipos/casco-tradicional.avif", alt: "Casco de bombero de perfil tradicional", referencia: true },
     ],
     href: "/productos/cascos-nfpa/cairns-1836",
     specs: {
@@ -1977,7 +1977,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco MSA Gallet F2 X-TREM amarillo, con goggles, lámpara lateral y franja reflejante",
     galeria: [
       { src: "/images/productos/casco-rescate-msa-gallet-f2-x-trem-taller.avif", alt: "Casco MSA Gallet F2 X-TREM con goggles sobre un banco de trabajo" },
-      { src: "/images/productos/casco-bombero-visor-facial-nfpa-1970.avif", alt: "Bombero con casco rojo, visor ámbar y lámpara lateral", referencia: true },
+      { src: "/images/productos/tipos/casco-forestal-rescate.avif", alt: "Casco ventilado para rescate y trabajo forestal", referencia: true },
     ],
     href: "/productos/cascos-nfpa/msa-gallet-f2-xtrem",
     specs: {
@@ -2005,7 +2005,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero Cairns XF1 rojo tipo jet, con visor ocular, pantalla facial levantada y micrófono",
     galeria: [
       { src: "/images/productos/casco-bombero-cairns-xf1-taller.avif", alt: "Casco Cairns XF1 sobre un banco de trabajo de acero" },
-      { src: "/images/productos/casco-bombero-mexico-certificado.avif", alt: "Bombero de frente con casco rojo, careta y lámpara lateral", referencia: true },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
     ],
     href: "/productos/cascos-nfpa/cairns-xf1",
     specs: {
@@ -2202,7 +2202,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero Cairns 880 negro, con escudo blanco, protección ocular Bourke y cubrenuca amarillo",
     galeria: [
       { src: "/images/productos/casco-bombero-cairns-880-taller.avif", alt: "Casco Cairns 880 sobre un banco de trabajo de acero" },
-      { src: "/images/productos/casco-bombero-foto-profesional.avif", alt: "Bombero de perfil con casco tradicional y careta transparente", referencia: true },
+      { src: "/images/productos/tipos/casco-tradicional.avif", alt: "Casco de bombero de perfil tradicional", referencia: true },
     ],
     href: "/productos/cascos-nfpa/cairns-880",
     specs: {
@@ -2233,7 +2233,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero Cairns Invader 664 rojo, con escudo frontal y franjas reflejantes amarillas",
     galeria: [
       { src: "/images/productos/casco-bombero-cairns-invader-664-taller.avif", alt: "Casco Cairns Invader 664 sobre un banco de taller" },
-      { src: "/images/productos/casco-commercial-nfpa.avif", alt: "Bombero con casco negro, careta levantada y micrófono de diadema", referencia: true },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
     ],
     href: "/productos/cascos-nfpa/cairns-invader-664",
     specs: {
@@ -2266,7 +2266,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero Cairns 360S negro, con careta transparente levantada y reflejantes",
     galeria: [
       { src: "/images/productos/casco-bombero-cairns-360s-taller.avif", alt: "Casco Cairns 360S sobre un banco de trabajo de acero" },
-      { src: "/images/productos/casco-msa-studio-lateral.avif", alt: "Casco de bombero negro con careta oscura, sobre fondo oscuro", referencia: true },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
     ],
     href: "/productos/cascos-nfpa/cairns-360s",
     specs: {
@@ -2299,7 +2299,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Casco de bombero Cairns 660C Metro amarillo de perfil, con careta transparente y cubrenuca naranja",
     galeria: [
       { src: "/images/productos/casco-bombero-cairns-660c-metro-taller.avif", alt: "Casco Cairns 660C Metro sobre un banco de taller" },
-      { src: "/images/productos/casco-bombero-mexico-certificado.avif", alt: "Bombero de frente con casco rojo, careta y lámpara lateral", referencia: true },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
     ],
     href: "/productos/cascos-nfpa/cairns-660c",
     specs: {
@@ -2420,7 +2420,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Cizalla de rescate Hurst S 789 E3 abierta, con cuerpo plateado, motor azul y batería blanca",
     galeria: [
       { src: "/images/productos/cizalla-rescate-hurst-s-789-e3-taller.avif", alt: "Cizalla Hurst S 789 E3 sobre un banco de trabajo de acero" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/cizalla-rescate.avif", alt: "Cizalla de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/hurst-edraulic-cizalla",
     tier: "Internacional",
@@ -2448,7 +2448,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Separador de rescate Hurst SP 555 E3 con los brazos abiertos y puntas dentadas",
     galeria: [
       { src: "/images/productos/separador-rescate-hurst-sp-555-e3-taller.avif", alt: "Separador Hurst SP 555 E3 apoyado en un banco de taller" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/separador-rescate.avif", alt: "Separador de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/hurst-edraulic-separador",
     tier: "Internacional",
@@ -2476,7 +2476,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Herramienta combinada Hurst SC 358 E3 con hojas dentadas abiertas y protectores azules",
     galeria: [
       { src: "/images/productos/herramienta-combinada-hurst-sc-358-e3-taller.avif", alt: "Herramienta combinada Hurst SC 358 E3 sobre un banco de trabajo de acero" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/combinada-rescate.avif", alt: "Herramienta combinada de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/hurst-edraulic-combinada",
     tier: "Internacional",
@@ -2503,7 +2503,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Ariete de rescate Hurst R 521 E3 azul, con vástago telescópico de dos etapas",
     galeria: [
       { src: "/images/productos/ariete-rescate-hurst-r-521-e3-taller.avif", alt: "Ariete Hurst R 521 E3 apoyado en un banco de taller" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/ariete-rescate.avif", alt: "Ariete de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/hurst-edraulic-ariete",
     tier: "Internacional",
@@ -2532,7 +2532,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Cizalla de rescate Weber RSC 190 E-FORCE3 negra, con las hojas curvas abiertas",
     galeria: [
       { src: "/images/productos/cizalla-rescate-weber-rsc-190-taller.avif", alt: "Cizalla Weber RSC 190 E-FORCE3 sobre un banco de trabajo de acero" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/cizalla-rescate.avif", alt: "Cizalla de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/weber-eforce-cizalla",
     tier: "Internacional",
@@ -2560,7 +2560,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Separador de rescate Weber SP 54 AS E-FORCE3 cerrado, con puntas doradas y asa en aro",
     galeria: [
       { src: "/images/productos/separador-rescate-weber-sp-54-as-taller.avif", alt: "Separador Weber SP 54 AS E-FORCE3 sobre un banco de taller" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/separador-rescate.avif", alt: "Separador de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/weber-eforce-separador",
     tier: "Internacional",
@@ -2588,7 +2588,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Herramienta combinada Weber SPS 400 MK2 E-FORCE3 cerrada, con brazos calados",
     galeria: [
       { src: "/images/productos/herramienta-combinada-weber-sps-400-mk2-taller.avif", alt: "Herramienta combinada Weber SPS 400 MK2 E-FORCE3 sobre un banco de trabajo de acero" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/combinada-rescate.avif", alt: "Herramienta combinada de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/weber-eforce-combinada",
     tier: "Internacional",
@@ -2614,7 +2614,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Ariete telescópico Weber RZT 2-1360 E-FORCE3 con el vástago plateado extendido",
     galeria: [
       { src: "/images/productos/ariete-rescate-weber-rzt-2-1360-taller.avif", alt: "Ariete Weber RZT 2-1360 E-FORCE3 apoyado en un banco de taller" },
-      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+      { src: "/images/productos/tipos/ariete-rescate.avif", alt: "Ariete de rescate a batería", referencia: true },
     ],
     href: "/productos/herramientas-rescate/weber-eforce-ariete",
     tier: "Internacional",
@@ -3424,7 +3424,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Traje encapsulado DuPont Tychem 10000 verde limón, con visor amplio, guantes negros y calcetines integrados",
     galeria: [
       { src: "/images/productos/traje-hazmat-dupont-tychem-10000-perfil.avif", alt: "Traje DuPont Tychem 10000 de tres cuartos, con espacio trasero para el equipo de respiración" },
-      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+      { src: "/images/productos/tipos/traje-nivel-a.avif", alt: "Traje encapsulado para materiales peligrosos", referencia: true },
     ],
     href: "/productos/hazmat/dupont-tychem-10000",
     tier: 'Internacional · Industrial',
@@ -3450,7 +3450,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Overol DuPont Tychem 6000 FR gris con capucha, solapa frontal y puños elásticos",
     galeria: [
       { src: "/images/productos/traje-hazmat-dupont-tychem-6000-fr-percha.avif", alt: "Overol DuPont Tychem 6000 FR colgado en un almacén de equipo" },
-      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+      { src: "/images/productos/tipos/traje-nivel-b.avif", alt: "Traje de protección química con capucha y visor", referencia: true },
     ],
     href: "/productos/hazmat/dupont-tychem-6000f",
     tier: 'Internacional · Industrial',
@@ -3476,7 +3476,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Overol DuPont Tychem 4000 S blanco con capucha, solapa frontal y presillas para el pulgar",
     galeria: [
       { src: "/images/productos/traje-hazmat-dupont-tychem-4000-s-percha.avif", alt: "Overol DuPont Tychem 4000 S colgado en un almacén de equipo" },
-      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+      { src: "/images/productos/tipos/traje-nivel-b.avif", alt: "Traje de protección química con capucha y visor", referencia: true },
     ],
     href: "/productos/hazmat/dupont-tychem-4000s",
     tier: 'Internacional · Industrial',
@@ -3502,7 +3502,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Overol DuPont Tychem 2000 amarillo con capucha, puños elásticos y calcetines integrados",
     galeria: [
       { src: "/images/productos/traje-hazmat-dupont-tychem-2000-espalda.avif", alt: "Vista trasera del overol DuPont Tychem 2000" },
-      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+      { src: "/images/productos/tipos/traje-particulas.avif", alt: "Overol blanco de protección con capucha", referencia: true },
     ],
     href: "/productos/hazmat/dupont-tychem-2000",
     tier: 'Internacional · Industrial',
@@ -3640,7 +3640,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Detector multigás MSA ALTAIR 5X gris, con pantalla apagada y tres botones",
     galeria: [
       { src: "/images/productos/detector-multigas-msa-altair-5x-taller.avif", alt: "Detector multigás MSA ALTAIR 5X sobre un banco de trabajo de acero" },
-      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil", referencia: true },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
     ],
     href: "/productos/hazmat/msa-altair-5x",
     tier: 'Internacional',
@@ -3668,7 +3668,7 @@ export const featuredProducts: Product[] = [
     imageAlt: 'Detector multigás MSA ALTAIR 4XR gris, con tres sensores al frente y pantalla apagada',
     galeria: [
       { src: '/images/productos/detector-multigas-msa-altair-4xr-taller.avif', alt: 'Detector MSA ALTAIR 4XR sobre un banco de trabajo de acero' },
-      { src: '/images/categorias/hazmat.avif', alt: 'Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil', referencia: true },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
     ],
     href: "/productos/hazmat/msa-altair-4xr",
     suppressDefaultClaims: true,
@@ -3728,7 +3728,7 @@ export const featuredProducts: Product[] = [
     imageAlt: 'Detector multigás MSA ALTAIR io 4 negro, con tres sensores y botón de contorno rojo',
     galeria: [
       { src: '/images/productos/detector-multigas-msa-altair-io-4-taller.avif', alt: 'Detector MSA ALTAIR io 4 sobre un banco de taller' },
-      { src: '/images/categorias/hazmat.avif', alt: 'Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil', referencia: true },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
     ],
     href: '/productos/hazmat/msa-altair-io-4-detector-multigas',
     suppressDefaultClaims: true,
@@ -3765,7 +3765,7 @@ export const featuredProducts: Product[] = [
     imageAlt: 'Detector monogás MSA ALTAIR 2X gris, con sensor central de aro verde y franja amarilla',
     galeria: [
       { src: '/images/productos/detector-monogas-msa-altair-2x-taller.avif', alt: 'Detector monogás MSA ALTAIR 2X sobre un banco de trabajo de acero' },
-      { src: '/images/categorias/hazmat.avif', alt: 'Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil', referencia: true },
+      { src: "/images/productos/tipos/detector-monogas.avif", alt: "Detector portátil de un solo gas", referencia: true },
     ],
     href: '/productos/hazmat/msa-altair-2x-detector-monogas',
     suppressDefaultClaims: true,
@@ -3860,7 +3860,7 @@ export const featuredProducts: Product[] = [
     imageAlt: 'Detector de 4 gases Honeywell BW Clip4 negro, con pantalla apagada y dos sensores al frente',
     galeria: [
       { src: '/images/productos/detector-4-gases-honeywell-bw-clip4-taller.avif', alt: 'Detector Honeywell BW Clip4 sobre un banco de taller' },
-      { src: '/images/categorias/hazmat.avif', alt: 'Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil', referencia: true },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
     ],
     href: '/productos/hazmat/honeywell-bw-clip4-detector-4-gases',
     suppressDefaultClaims: true,
@@ -3888,7 +3888,7 @@ export const featuredProducts: Product[] = [
     imageAlt: 'Detector multigás Ventis Pro5 naranja, con cuatro sensores al frente y triángulo rojo',
     galeria: [
       { src: '/images/productos/detector-multigas-ventis-pro5-taller.avif', alt: 'Detector Ventis Pro5 sobre un banco de trabajo de acero' },
-      { src: '/images/categorias/hazmat.avif', alt: 'Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil', referencia: true },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
     ],
     href: '/productos/hazmat/industrial-scientific-ventis-pro5',
     suppressDefaultClaims: true,
@@ -3934,7 +3934,7 @@ export const featuredProducts: Product[] = [
     imageAlt: "Estación de calibración MSA GALAXY GX2 con cilindro de gas, módulo central y cargador para cuatro detectores",
     galeria: [
       { src: "/images/productos/estacion-calibracion-msa-galaxy-gx2-taller.avif", alt: "Estación de calibración MSA GALAXY GX2 sobre una mesa de taller" },
-      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil", referencia: true },
+      { src: "/images/productos/tipos/estacion-calibracion.avif", alt: "Estación de calibración para detectores de gas", referencia: true },
     ],
     href: "/productos/hazmat/msa-galaxy-gx2",
     tier: 'Internacional · Industrial',
@@ -4261,8 +4261,8 @@ export const featuredProducts: Product[] = [
   { slug: 'philips-heartstart-frx', title: 'Desfibrilador externo automático Philips HeartStart FRx', description: 'DEA Philips con instrucciones de voz, metrónomo de RCP, electrodos SMART Pads II, llave infantil opcional y resistencia IP55 publicada.', category: 'Desfibriladores DEA', brand: 'Philips', norm: 'IEC 60601-2-4', mpn: '861304', href: '/productos/desfibriladores/philips-heartstart-frx', specs: { norma: 'IEC 60601-2-4', energia: 'Adulto: 150 J; infantil: 50 J', bateria: 'LiMnO₂', peso: '1.5 kg', ip: 'IP55' }, features: ['SMART Pads II', 'Metrónomo de RCP', 'Llave infantil opcional'] },
   { slug: 'mindray-beneheart-c1a', title: 'Desfibrilador externo automático Mindray BeneHeart C1A', description: 'DEA Mindray en modalidad semiautomática o automática, con guía de voz, metrónomo, modo adulto/niño, energía bifásica e índice IP55.', category: 'Desfibriladores DEA', brand: 'Mindray', norm: 'IEC 60601-2-4', href: '/productos/desfibriladores/mindray-beneheart-c1a', specs: { norma: 'IEC 60601-2-4', energia: 'Adulto: 100 a 360 J; niño: 10 a 100 J', bateria: 'Li/MnO₂ de 4,200 mAh', peso: '2.0 kg', ip: 'IP55' }, features: ['Dos modalidades', 'Selector adulto/niño', 'Guía de voz'] },
   { slug: 'zoll-powerheart-g5', title: 'Desfibrilador externo automático ZOLL Powerheart G5', description: 'DEA ZOLL Powerheart G5 con configuración semiautomática o automática, retroalimentación Intellisense CPR, autopruebas y protección IP55.', category: 'Desfibriladores DEA', brand: 'ZOLL', norm: 'IEC 60601-2-4', href: '/productos/desfibriladores/zoll-powerheart-g5', specs: { norma: 'IEC 60601-2-4', energia: 'Hasta 354 J', bateria: 'Intellisense Lithium Battery', ip: 'IP55', extra: 'Registro de hasta 90 minutos de datos' }, features: ['Intellisense CPR', 'Autopruebas', 'IP55'] },
-  { slug: 'lion-battalion-tri-cert', title: 'Bota estructural Lion Battalion Tri-Certified', description: 'Bota Lion de cuero con punta de acero, soporte Lock-Fit, protección antiperforación y cumplimiento publicado para combate estructural, proximidad y salpicadura.', category: 'EPP Bombero', brand: 'Lion', norm: 'NFPA 1970', href: '/productos/epp-bombero/lion-battalion-tri-cert', specs: { norma: 'NFPA 1970 · NFPA 1992', material: 'Cuero tratado y punta de acero', configuracion: 'Soporte Lock-Fit de tobillo', extra: 'Protección Pierce-Protect' }, features: ['Punta de acero', 'Soporte Lock-Fit', 'Pierce-Protect'] },
-  { slug: 'lion-hellfire-felt', title: 'Bota estructural Lion HellFire Felt', description: 'Bota Lion de caucho aislada para combate estructural, con placa inoxidable antiperforación, puntera de acero, suela de tracción y forro de fieltro.', category: 'EPP Bombero', brand: 'Lion', norm: 'NFPA 1970', href: '/productos/epp-bombero/lion-hellfire-felt', specs: { norma: 'NFPA 1970 · NFPA 1992', material: 'Caucho resistente a flama y calor', configuracion: 'Construcción vulcanizada', extra: 'Placa inoxidable y puntera de acero' }, features: ['Construcción vulcanizada', 'Placa antiperforación', 'Vástago de escalera'] },
+  { slug: 'lion-battalion-tri-cert', image: '/images/productos/bota-bombero-lion-battalion.avif', imageAlt: 'Bota de bombero Lion Battalion de cuero negro, con asas de cinta', galeria: [{ src: '/images/productos/bota-bombero-lion-battalion-uso.avif', alt: 'Bota Lion Battalion en el piso de una estación de bomberos' }, { src: '/images/productos/tipos/bota-bombero.avif', alt: 'Botas de bombero con agujetas', referencia: true }], title: 'Bota estructural Lion Battalion Tri-Certified', description: 'Bota Lion de cuero con punta de acero, soporte Lock-Fit, protección antiperforación y cumplimiento publicado para combate estructural, proximidad y salpicadura.', category: 'EPP Bombero', brand: 'Lion', norm: 'NFPA 1970', href: '/productos/epp-bombero/lion-battalion-tri-cert', specs: { norma: 'NFPA 1970 · NFPA 1992', material: 'Cuero tratado y punta de acero', configuracion: 'Soporte Lock-Fit de tobillo', extra: 'Protección Pierce-Protect' }, features: ['Punta de acero', 'Soporte Lock-Fit', 'Pierce-Protect'] },
+  { slug: 'lion-hellfire-felt', image: '/images/productos/bota-bombero-lion-hellfire.avif', imageAlt: 'Bota de bombero Lion HellFire de caucho negro, con asas y franja reflejante', galeria: [{ src: '/images/productos/bota-bombero-lion-hellfire-uso.avif', alt: 'Bota Lion HellFire en el piso de una estación de bomberos' }, { src: '/images/productos/tipos/bota-bombero.avif', alt: 'Botas de bombero con agujetas', referencia: true }], title: 'Bota estructural Lion HellFire Felt', description: 'Bota Lion de caucho aislada para combate estructural, con placa inoxidable antiperforación, puntera de acero, suela de tracción y forro de fieltro.', category: 'EPP Bombero', brand: 'Lion', norm: 'NFPA 1970', href: '/productos/epp-bombero/lion-hellfire-felt', specs: { norma: 'NFPA 1970 · NFPA 1992', material: 'Caucho resistente a flama y calor', configuracion: 'Construcción vulcanizada', extra: 'Placa inoxidable y puntera de acero' }, features: ['Construcción vulcanizada', 'Placa antiperforación', 'Vástago de escalera'] },
   { slug: 'lion-primus-guantes', title: 'Guantes estructurales Lion Primus', description: 'Guantes estructurales Lion NFPA 1970 con diseño 3D, cuatrochettes en dedos, barrera CROSSTECH con película y protección Kovenex.', category: 'EPP Bombero', brand: 'Lion', norm: 'NFPA 1970', href: '/productos/epp-bombero/lion-primus-guantes', specs: { norma: 'NFPA 1970', material: 'CROSSTECH con película y Kovenex', configuracion: 'Diseño 3D con cuatrochettes', extra: 'Almohadilla de nudillos' }, features: ['Diseño 3D', 'Barrera CROSSTECH', 'Protección de nudillos'] },
   { slug: 'msa-globe-guard-hood', title: 'Capucha de partículas MSA Globe Guard Hood', description: 'Capucha estructural MSA NFPA 1970 con barrera de partículas DuPont Nomex Nano Flex en cabeza y cuello, paneles ergonómicos y babero amplio.', category: 'EPP Bombero', brand: 'MSA Safety', norm: 'NFPA 1970', href: '/productos/epp-bombero/msa-globe-guard-hood', specs: { norma: 'NFPA 1970 (1971)-2025', material: 'DuPont Nomex Nano Flex', configuracion: 'Paneles ergonómicos y babero ancho', extra: 'Interfaz para máscara SCBA' }, features: ['Barrera Nomex Nano Flex', 'Paneles ergonómicos', 'Babero amplio'] },
   { slug: 'council-tool-fe6-36', title: 'Hacha de entrada forzada Council Tool FE6-36', description: 'Hacha plana Council Tool de entrada forzada de 6 lb, acero alto carbono, mango de nogal de 36 pulgadas y ranura de acoplamiento Halligan.', category: 'EPP Bombero', brand: 'Council Tool', mpn: '60FMS36C', href: '/productos/epp-bombero/council-tool-fe6-36', specs: { material: 'Acero alto carbono forjado', peso: '6 lb', configuracion: 'Mango de nogal de 36 pulgadas', extra: 'Ranura para Halligan' }, features: ['Acero alto carbono', 'Mango de 36 pulgadas', 'Ranura Halligan'] },
@@ -5553,11 +5553,11 @@ const productosR11b: Product[] = [
   { slug: 'petzl-astro-bod-fast', title: 'Arnés Petzl ASTRO BOD FAST', description: 'Arnés Petzl de acceso por cuerda con punto ventral abrible y bloqueador CROLL L integrado.', category: 'Rescate Vertical', brand: 'Petzl', norm: 'EN 361 · EN 358 · EN 813 · EN 12841 tipo B', href: '/productos/rescate-vertical/petzl-astro-bod-fast', suppressDefaultClaims: true, specs: { norma: 'EN 361 · EN 358 · EN 813 · EN 12841 tipo B', material: 'Poliéster, aluminio y acero inoxidable', configuracion: 'Punto ventral abrible con CROLL L', extra: 'Arnés para acceso por cuerda' }, features: ['Punto ventral abrible', 'CROLL L integrado', 'Posicionamiento y progresión'], seleccion: ['Petzl publica ASTRO BOD FAST para acceso por cuerda, con punto ventral para equipo compatible y CROLL L para ascenso.'], idealPara: ['Acceso por cuerda', 'Progresión con CROLL L', 'Posicionamiento'], aConsiderar: ['Confirme talla y versión.', 'Revise cintas y hebillas.', 'Use sólo componentes compatibles.'], faqs: [{ q: '¿Qué bloqueador incorpora?', a: 'CROLL L.' }, { q: '¿Qué punto permite conectar descensor?', a: 'El punto ventral abrible.' }], fuentes: [{ titulo: 'Petzl — ASTRO BOD FAST', url: 'https://www.petzl.com/sfc/servlet.shepherd/version/download/0686800000EZ1OrAAL' }] },
   { slug: 'petzl-maestro-s', title: 'Descensor Petzl MAESTRO S', description: 'Descensor Petzl para rescate técnico con polea bloqueadora integrada y AUTO-LOCK.', category: 'Rescate Vertical', brand: 'Petzl', norm: 'EN 12841 tipo C · EN 341 · NFPA 2500', mpn: 'D024AB00', href: '/productos/rescate-vertical/petzl-maestro-s', suppressDefaultClaims: true, specs: { norma: 'EN 12841 tipo C · EN 341 · NFPA 2500', rango: 'Cuerda de 10.5 a 11.5 mm', peso: '1,100 g', fuerza: 'Hasta 250 kg; resistencia 36 kN', extra: 'Rendimiento 86 %' }, features: ['Polea bloqueadora', 'AUTO-LOCK', 'Descenso e izado'], seleccion: ['MAESTRO S permite descenso e izado sin transferir la carga entre dispositivos, dentro de las configuraciones publicadas por Petzl.'], idealPara: ['Descenso técnico', 'Izado con cuerda compatible', 'Rescate vertical'], aConsiderar: ['Valide diámetro y tipo de cuerda.', 'No exceda la carga publicada.', 'Inspeccione leva y empuñadura.'], faqs: [{ q: '¿Qué cuerda acepta?', a: '10.5 a 11.5 mm.' }, { q: '¿Qué carga publica Petzl?', a: 'Hasta 250 kg.' }], fuentes: [{ titulo: 'Petzl — MAESTRO S', url: 'https://www.petzl.com/ES/es/Profesional/Descensores/MAESTRO-S' }] },
   { slug: 'petzl-rescue-s', title: 'Polea Petzl RESCUE S', description: 'Polea Petzl compacta de alto rendimiento para sistemas de rescate en altura.', category: 'Rescate Vertical', brand: 'Petzl', norm: 'EN 12278 · NFPA Technical Use', mpn: 'P050AA00', href: '/productos/rescate-vertical/petzl-rescue-s', suppressDefaultClaims: true, specs: { norma: 'EN 12278 · NFPA Technical Use', rango: 'Cuerda de 6 a 11 mm', peso: '52 g', fuerza: 'Carga de trabajo 5 kN; resistencia 18 kN', extra: 'Rendimiento 91 %' }, features: ['Roldana de 25 mm', 'Rodamiento sellado', 'Placas móviles'], seleccion: ['RESCUE S usa roldana con rodamiento sellado y placas laterales móviles para instalar cuerda en sistemas compactos.'], idealPara: ['Polipastos de carga moderada', 'Rescate en altura', 'Cuerdas compatibles'], aConsiderar: ['Mantenga carga bajo 5 kN.', 'Revise desgaste de la roldana.', 'Compruebe conectores y anclaje.'], faqs: [{ q: '¿Cuál es su eficiencia?', a: '91 %.' }, { q: '¿Qué peso tiene?', a: '52 g.' }], fuentes: [{ titulo: 'Petzl — RESCUE S', url: 'https://www.petzl.com/US/en/Professional/Pulleys/RESCUE-S' }] },
-  { slug: 'cmc-mpd-13mm', title: 'CMC MPD de 13 mm', description: 'Dispositivo CMC que integra polea, control de descenso y belay para rescate con cuerda.', category: 'Rescate Vertical', brand: 'CMC', norm: 'NFPA 2500 General Use', mpn: '333000', href: '/productos/rescate-vertical/cmc-mpd-13mm', suppressDefaultClaims: true, specs: { norma: 'NFPA 2500 General Use', rango: 'Cuerda de 12.5 a 13 mm', peso: '1.2 kg', fuerza: 'Resistencia de polea 46 kN', extra: 'Carga máxima 272 kg' }, features: ['Polea con bloqueo', 'Control de descenso', 'Cambio a izado'], seleccion: ['MPD 333000 pasa de descenso a izado sin cambiar herrajes y CMC lo publica para cuerda de 12.5 a 13 mm.'], idealPara: ['Rescate con cuerda de 13 mm', 'Línea principal y belay', 'Espacio confinado'], aConsiderar: ['Diferencie la versión 11 mm.', 'Siga el manual de aparejo.', 'Revise leva y liberador.'], faqs: [{ q: '¿Qué funciones integra?', a: 'Polea, descenso y belay.' }, { q: '¿Cuál es la carga máxima?', a: '272 kg.' }], fuentes: [{ titulo: 'CMC — MPD', url: 'https://www.cmcpro.com/equipment/mpd/' }] },
+  { slug: 'cmc-mpd-13mm', image: '/images/productos/descensor-rescate-cmc-mpd.avif', imageAlt: 'Dispositivo CMC MPD rojo para rescate con cuerda, con perilla y palanca naranja', galeria: [{ src: '/images/productos/descensor-rescate-cmc-mpd-uso.avif', alt: 'Dispositivo CMC MPD sobre una mesa metálica' }, { src: '/images/productos/tipos/descensor.avif', alt: 'Descensor de rescate con cuerda y mosquetón', referencia: true }], title: 'CMC MPD de 13 mm', description: 'Dispositivo CMC que integra polea, control de descenso y belay para rescate con cuerda.', category: 'Rescate Vertical', brand: 'CMC', norm: 'NFPA 2500 General Use', mpn: '333000', href: '/productos/rescate-vertical/cmc-mpd-13mm', suppressDefaultClaims: true, specs: { norma: 'NFPA 2500 General Use', rango: 'Cuerda de 12.5 a 13 mm', peso: '1.2 kg', fuerza: 'Resistencia de polea 46 kN', extra: 'Carga máxima 272 kg' }, features: ['Polea con bloqueo', 'Control de descenso', 'Cambio a izado'], seleccion: ['MPD 333000 pasa de descenso a izado sin cambiar herrajes y CMC lo publica para cuerda de 12.5 a 13 mm.'], idealPara: ['Rescate con cuerda de 13 mm', 'Línea principal y belay', 'Espacio confinado'], aConsiderar: ['Diferencie la versión 11 mm.', 'Siga el manual de aparejo.', 'Revise leva y liberador.'], faqs: [{ q: '¿Qué funciones integra?', a: 'Polea, descenso y belay.' }, { q: '¿Cuál es la carga máxima?', a: '272 kg.' }], fuentes: [{ titulo: 'CMC — MPD', url: 'https://www.cmcpro.com/equipment/mpd/' }] },
   { slug: 'cmc-titanium-split-apart-litter', title: 'Camilla CMC Titanium Split-Apart', description: 'Camilla canastilla CMC de titanio desmontable con puntos de anclaje StratLoad.', category: 'Rescate Vertical', brand: 'CMC', norm: 'UL Classified to NFPA Standards — Litter', mpn: '726117', href: '/productos/rescate-vertical/cmc-titanium-split-apart-litter', suppressDefaultClaims: true, specs: { norma: 'UL Classified to NFPA Standards — Litter', material: 'Titanio y red Durathene', peso: '7.5 kg', dimensiones: '212 × 60 × 19 cm', fuerza: 'Límite de carga 11 kN' }, features: ['Camilla desmontable', 'Puntos StratLoad', 'Cuatro correas'], seleccion: ['Titanium Split-Apart se arma en dos secciones y CMC publica límite de carga de 11 kN con puntos StratLoad.'], idealPara: ['Transporte de paciente', 'Camilla desmontable', 'Bridle compatible'], aConsiderar: ['Revise cierre de secciones.', 'Inspeccione rieles y red.', 'Valide empaque del paciente.'], faqs: [{ q: '¿De qué material está hecha?', a: 'Titanio.' }, { q: '¿Qué límite publica?', a: '11 kN.' }], fuentes: [{ titulo: 'CMC — Titanium Split-Apart Rescue Litter', url: 'https://www.cmcpro.com/equipment/titanium-split-apart-rescue-litter/' }] },
   { slug: 'ferno-model-71', title: 'Camilla canastilla Ferno Model 71', description: 'Camilla canastilla Ferno con carcasa de polietileno de alta densidad y bastidor de aluminio.', category: 'Rescate Vertical', brand: 'Ferno', mpn: '0107972', href: '/productos/rescate-vertical/ferno-model-71', suppressDefaultClaims: true, specs: { material: 'Carcasa HDPE y bastidor de aluminio', peso: '23 lb', capacidad: 'Límite de carga 600 lb', dimensiones: '86 × 24 × 8 pulgadas', extra: 'Cuatro restricciones de paciente' }, features: ['Asas moldeadas', 'Colchón reemplazable', 'Collar de flotación opcional'], seleccion: ['Model 71 brinda protección corporal durante transporte sobre terreno irregular con estructura HDPE y aluminio.'], idealPara: ['Traslado en terreno irregular', 'Rescate con canastilla', 'Bridle Ferno compatible'], aConsiderar: ['Confirme accesorios incluidos.', 'Inspeccione bastidor y restricciones.', 'Use líneas de guía al elevar.'], faqs: [{ q: '¿Cuál es su límite de carga?', a: '600 lb.' }, { q: '¿Qué estructura utiliza?', a: 'HDPE y aluminio.' }], fuentes: [{ titulo: 'Ferno — Model 71 Basket Stretcher', url: 'https://www.ferno.com/us/product/model-71-basket-stretcher?hl=en-us' }] },
   { slug: 'council-tool-mcleod-mt48', title: 'McLeod Council Tool MT48 FSS', description: 'Herramienta McLeod Council Tool de 48 pulgadas con cabeza de acero para rastrillar y excavar.', category: 'Equipo Forestal', brand: 'Council Tool', mpn: 'MT48 FSS', href: '/productos/equipo-forestal/council-tool-mcleod-mt48', suppressDefaultClaims: true, specs: { material: 'Acero alto carbono y mango de fresno', dimensiones: 'Mango de 48 pulgadas', peso: '5 lb', configuracion: 'Rastrillo y azadón', extra: 'USDA Forest Service 5100-353D' }, features: ['Cabeza tratada térmicamente', 'Mango de fresno', 'Construcción de línea'], seleccion: ['MT48 FSS combina rastrillo y azadón para retirar combustible superficial y trabajar suelo en líneas de control.'], idealPara: ['Limpieza de combustible', 'Líneas de control', 'Trabajo de suelo'], aConsiderar: ['Revise unión y filo.', 'Use EPP apropiado.', 'Retire piezas flojas o agrietadas.'], faqs: [{ q: '¿Qué dos funciones combina?', a: 'Rastrillo y azadón.' }, { q: '¿Qué peso publica?', a: '5 lb.' }], fuentes: [{ titulo: 'Council Tool — McLeod MT48 FSS', url: 'https://counciltool.com/shop/firefighting/wildland-firefighting/mcleod-tool-48-wooden-handle/' }] },
-  { slug: 'council-tool-pulaski-38pe136-nfes', title: 'Pulaski Council Tool 38PE136 NFES', description: 'Hacha Pulaski Council Tool de 3.75 lb con hoja de hacha y azadón para trabajo forestal.', category: 'Equipo Forestal', brand: 'Council Tool', mpn: '38PE136 NFES', href: '/productos/equipo-forestal/council-tool-pulaski-38pe136-nfes', suppressDefaultClaims: true, specs: { material: 'Acero 1080 forjado y mango de nogal', peso: '3.75 lb de cabeza', dimensiones: 'Mango de 36 pulgadas', configuracion: 'Hoja de hacha y azadón', extra: 'USFS 5100-355E' }, features: ['Filo afilado a mano', 'Hoja de azadón', 'Mango de nogal'], seleccion: ['Pulaski 38PE136 NFES sirve para corte, excavación y desbroce; Council Tool publica acero 1080 y conformidad USFS 5100-355E.'], idealPara: ['Corte de vegetación', 'Excavación manual', 'Línea forestal'], aConsiderar: ['Mantenga distancia entre operadores.', 'Compruebe la cabeza.', 'Proteja el filo durante traslado.'], faqs: [{ q: '¿Qué acero utiliza?', a: 'Acero 1080 forjado.' }, { q: '¿Cuál es la longitud?', a: '36 pulgadas.' }], fuentes: [{ titulo: 'Council Tool — Pulaski 38PE136 NFES', url: 'https://counciltool.com/shop/firefighting/fire-axes-firefighting/pulaski-axes-fire-axes-firefighting/3-75-pulaski-axe-fss-version/' }] },
+  { slug: 'council-tool-pulaski-38pe136-nfes', image: '/images/productos/pulaski-council-tool-38pe136.avif', imageAlt: 'Pulaski Council Tool 38PE136 con hoja de hacha, azadón y mango de madera', galeria: [{ src: '/images/productos/pulaski-council-tool-38pe136-uso.avif', alt: 'Pulaski Council Tool 38PE136 sobre suelo de bosque' }, { src: '/images/productos/tipos/pulaski.avif', alt: 'Hacha Pulaski para trabajo forestal', referencia: true }], title: 'Pulaski Council Tool 38PE136 NFES', description: 'Hacha Pulaski Council Tool de 3.75 lb con hoja de hacha y azadón para trabajo forestal.', category: 'Equipo Forestal', brand: 'Council Tool', mpn: '38PE136 NFES', href: '/productos/equipo-forestal/council-tool-pulaski-38pe136-nfes', suppressDefaultClaims: true, specs: { material: 'Acero 1080 forjado y mango de nogal', peso: '3.75 lb de cabeza', dimensiones: 'Mango de 36 pulgadas', configuracion: 'Hoja de hacha y azadón', extra: 'USFS 5100-355E' }, features: ['Filo afilado a mano', 'Hoja de azadón', 'Mango de nogal'], seleccion: ['Pulaski 38PE136 NFES sirve para corte, excavación y desbroce; Council Tool publica acero 1080 y conformidad USFS 5100-355E.'], idealPara: ['Corte de vegetación', 'Excavación manual', 'Línea forestal'], aConsiderar: ['Mantenga distancia entre operadores.', 'Compruebe la cabeza.', 'Proteja el filo durante traslado.'], faqs: [{ q: '¿Qué acero utiliza?', a: 'Acero 1080 forjado.' }, { q: '¿Cuál es la longitud?', a: '36 pulgadas.' }], fuentes: [{ titulo: 'Council Tool — Pulaski 38PE136 NFES', url: 'https://counciltool.com/shop/firefighting/fire-axes-firefighting/pulaski-axes-fire-axes-firefighting/3-75-pulaski-axe-fss-version/' }] },
   { slug: 'council-tool-fire-rake-lw12-60', title: 'Rastrillo forestal Council Tool LW12-60', description: 'Rastrillo forestal Council Tool con cuatro dientes de acero y mango de 60 pulgadas.', category: 'Equipo Forestal', brand: 'Council Tool', mpn: 'LW12-60', href: '/productos/equipo-forestal/council-tool-fire-rake-lw12-60', suppressDefaultClaims: true, specs: { material: 'Dientes de acero y mango de fresno', dimensiones: 'Mango de 60 pulgadas', configuracion: 'Cuatro dientes triangulares', extra: 'USDA Forest Service 5100-284C' }, features: ['Dientes endurecidos', 'Mango desmontable', 'Rastrillado y corte'], seleccion: ['LW12-60 usa cuatro dientes triangulares para rastrillar, cortar y mover sotobosque durante construcción de líneas de fuego.'], idealPara: ['Movimiento de sotobosque', 'Rastrillado de línea', 'Herramienta desmontable'], aConsiderar: ['Inspeccione dientes y remaches.', 'Asegure el mango.', 'Evite roca oculta.'], faqs: [{ q: '¿Cuántos dientes tiene?', a: 'Cuatro.' }, { q: '¿Cuál es su especificación USDA?', a: '5100-284C.' }], fuentes: [{ titulo: 'Council Tool — Fire Rake LW12-60', url: 'https://counciltool.com/shop/firefighting/wildland-firefighting/fire-rake-60-wooden-handle/' }] },
   { slug: 'council-tool-fire-swatter-fs15', title: 'Batefuegos Council Tool FS15', description: 'Batefuegos Council Tool con mango de 60 pulgadas y pala de caucho para sofocar fuego superficial.', category: 'Equipo Forestal', brand: 'Council Tool', mpn: 'FS15 FSS', href: '/productos/equipo-forestal/council-tool-fire-swatter-fs15', suppressDefaultClaims: true, specs: { material: 'Caucho masticado y estructura de acero', dimensiones: 'Mango de 60 pulgadas; pala 12 × 15 pulgadas', configuracion: 'Pala con férula', extra: 'Mango de fresno' }, features: ['Fire flap', 'Pala de caucho', 'Remate superficial'], seleccion: ['FS15 es un batefuegos manual para sofocar llama superficial con pala de caucho masticado y mango de 60 pulgadas.'], idealPara: ['Brasas superficiales', 'Remate posterior', 'Quema controlada autorizada'], aConsiderar: ['No ataque propagación fuera de control.', 'Revise pala y férula.', 'No golpee objetos rígidos.'], faqs: [{ q: '¿Qué material tiene la pala?', a: 'Caucho masticado.' }, { q: '¿Qué largo tiene el mango?', a: '60 pulgadas.' }], fuentes: [{ titulo: 'Council Tool — Fire Swatter FS15', url: 'https://counciltool.com/shop/firefighting/wildland-firefighting/fire-swatter-60-wooden-handle/' }] },
   { slug: 'truper-mcleod-mac-17891', title: 'McLeod Truper MAC de 48 pulgadas', description: 'Rastrillo McLeod Truper con cabeza de acero, azadón de filo templado y mango de madera.', category: 'Equipo Forestal', brand: 'Truper', mpn: '17891', href: '/productos/equipo-forestal/truper-mcleod-mac-17891', suppressDefaultClaims: true, specs: { material: 'Cabeza de acero y mango de madera', dimensiones: 'Mango de 48 pulgadas; 120 cm', configuracion: 'Azadón y rastrillo', extra: 'Azadón 22 cm; rastrillo 25 cm' }, features: ['Filo templado', 'Herramienta dos en uno', 'Líneas corta fuego'], seleccion: ['Truper destina el MAC 17891 a limpieza de grandes áreas y líneas corta fuego mediante azadón y rastrillo integrados.'], idealPara: ['Limpieza amplia', 'Líneas corta fuego', 'Remoción de ramaje'], aConsiderar: ['Use la clave 17891.', 'Revise mango y filo.', 'Proteja el filo en transporte.'], faqs: [{ q: '¿Cuál es el código?', a: '17891.' }, { q: '¿Qué longitud publica?', a: '48 pulgadas o 120 cm.' }], fuentes: [{ titulo: 'Truper — McLeod MAC 17891', url: 'https://www.truper.com/ficha_tecnica/Rastrillo-McLeod-con-mango-de-madera-de-48-Truper.html?code=17891' }] },
@@ -5835,10 +5835,29 @@ for (const producto of featuredProducts) {
    Sustituye la imagen genérica de categoría o compartida; una fotografía propia y
    única del modelo se conserva. La plantilla la rotula como referencia del tipo. */
 {
+  /* Fotografías generales que compartían varias fichas: no son del modelo aunque ya
+     sólo las use una. */
+  const imagenesGenerales = new Set<string>([
+    '/images/productos/bombero-ajustando-goggles-premium.avif',
+    '/images/productos/bombero-casco-visor-equipo-completo.avif',
+    '/images/productos/casco-bombero-foto-profesional.avif',
+    '/images/productos/casco-bombero-mexico-certificado.avif',
+    '/images/productos/casco-bombero-visor-facial-nfpa-1970.avif',
+    '/images/productos/casco-commercial-nfpa.avif',
+    '/images/productos/casco-mexico-escena-incendio.avif',
+    '/images/productos/casco-msa-studio-lateral.avif',
+    '/images/productos/traje-bombero-completo-equipo.avif',
+    '/images/productos/traje-bombero-en-servicio.avif',
+    '/images/productos/traje-bombero-franjas-reflectivas-nfpa.avif',
+    '/images/productos/traje-bombero-preparacion.avif',
+    '/images/productos/traje-bombero-reflectivo-3m.avif',
+    '/images/productos/traje-globe-gx7-estructural-1.avif',
+    '/images/productos/traje-jacket-detalle-nfpa.avif',
+  ]);
   const usos = new Map<string, number>();
   for (const p of featuredProducts) if (p.image) usos.set(p.image, (usos.get(p.image) ?? 0) + 1);
   for (const p of featuredProducts) {
-    const propia = p.image && !p.image.startsWith('/images/categorias/') && (usos.get(p.image) ?? 0) === 1;
+    const propia = p.image && !p.image.startsWith('/images/categorias/') && !imagenesGenerales.has(p.image) && (usos.get(p.image) ?? 0) === 1;
     if (propia) continue;
     const tipo = imagenTipo(p.category, p.title);
     if (tipo) p.image = tipo;
