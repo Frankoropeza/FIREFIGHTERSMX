@@ -1147,12 +1147,17 @@ export const featuredProducts: Product[] = [
   /* ── Cámaras Térmicas — Bullard (4 modelos) ───────────────────────────────── */
   {
     slug: "camara-bullard-txs",
+    image: "/images/productos/camara-termica-bullard-txs.avif",
+    imageAlt: "Cámara térmica para bomberos Bullard TXS vista de lado, cuerpo ámbar con protección negra",
+    galeria: [
+      { src: "/images/productos/camara-termica-bullard-txs-taller.avif", alt: "Cámara térmica Bullard TXS vista por la pantalla sobre una mesa metálica" },
+      { src: "/images/productos/tipos/camara-termica.avif", alt: "Cámara térmica de mano para bomberos", referencia: true },
+    ],
     title: "Cámara Térmica Bullard TXS",
     description: "Cámara térmica Bullard para búsqueda y rescate, con sensor de 320×240 px.",
     category: "Cámaras Térmicas",
     brand: "Bullard",
     badge: "Búsqueda y Rescate",
-    image: "/images/categorias/camaras-termicas.avif",
     href: "/productos/camaras-termicas/bullard-txs-tic",
     tier: "Internacional",
     highlight: true,
@@ -1171,12 +1176,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "camara-bullard-qxt-pro",
+    image: "/images/productos/camara-termica-bullard-qxt-pro.avif",
+    imageAlt: "Cámara térmica para bomberos Bullard QXT Pro, cuerpo amarillo con extremos negros y lente al frente",
+    galeria: [
+      { src: "/images/productos/camara-termica-bullard-qxt-pro-taller.avif", alt: "Cámara térmica Bullard QXT Pro sobre una mesa metálica en una estación de bomberos" },
+      { src: "/images/productos/tipos/camara-termica.avif", alt: "Cámara térmica de mano para bomberos", referencia: true },
+    ],
     title: "Cámara Térmica Bullard QXT Pro",
     description: "Cámara térmica Bullard QXT Pro para búsqueda y rescate.",
     category: "Cámaras Térmicas",
     brand: "Bullard",
     badge: "Personal · Compacta",
-    image: "/images/categorias/camaras-termicas.avif",
     href: "/productos/camaras-termicas/bullard-qxt-pro",
     tier: "Internacional",
     specs: {
@@ -1192,13 +1202,18 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "camara-bullard-nxt-pro",
+    image: "/images/productos/camara-termica-bullard-nxt-pro.avif",
+    imageAlt: "Cámara térmica para bomberos Bullard NXT Pro, cuerpo rojo con extremos negros y lente al frente",
+    galeria: [
+      { src: "/images/productos/camara-termica-bullard-nxt-pro-taller.avif", alt: "Cámara térmica Bullard NXT Pro sobre una mesa metálica en una estación de bomberos" },
+      { src: "/images/productos/tipos/camara-termica.avif", alt: "Cámara térmica de mano para bomberos", referencia: true },
+    ],
     title: "Cámara Térmica Bullard NXT Pro",
     description: "Cámara térmica Bullard NXT Pro para búsqueda y rescate.",
     category: "Cámaras Térmicas",
     brand: "Bullard",
     norm: "NFPA 1930",
     badge: "Grabación · Mando",
-    image: "/images/categorias/camaras-termicas.avif",
     href: "/productos/camaras-termicas/bullard-nxt-pro",
     tier: "Internacional",
     specs: {
@@ -1214,12 +1229,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "camara-bullard-dxt",
+    image: "/images/productos/camara-termica-bullard-dxt.avif",
+    imageAlt: "Cámara térmica para bomberos Bullard DXT, cuerpo azul con extremos negros y lente al frente",
+    galeria: [
+      { src: "/images/productos/camara-termica-bullard-dxt-taller.avif", alt: "Cámara térmica Bullard DXT sobre una mesa metálica en una estación de bomberos" },
+      { src: "/images/productos/tipos/camara-termica-inspeccion.avif", alt: "Cámara térmica de mano para inspección industrial", referencia: true },
+    ],
     title: "Cámara Térmica Bullard DXT",
     description: "Cámara térmica Bullard DXT para búsqueda y rescate.",
     category: "Cámaras Térmicas",
     brand: "Bullard",
     badge: "Búsqueda y Rescate",
-    image: "/images/categorias/camaras-termicas.avif",
     href: "/productos/camaras-termicas/bullard-dxt",
     tier: "Internacional",
     specs: {
@@ -3732,12 +3752,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: 'drager-x-am-2800-detector-multigas',
+    image: "/images/productos/detector-multigas-drager-x-am-2800.avif",
+    imageAlt: "Detector multigás Dräger X-am 2800 de frente, con pantalla y botones azul y verde",
+    galeria: [
+      { src: "/images/productos/detector-multigas-drager-x-am-2800-taller.avif", alt: "Detector multigás Dräger X-am 2800 sobre una mesa metálica" },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
+    ],
     title: 'Detector multigás Dräger X-am 2800',
     description: 'Detector multigás Dräger X-am 2800 para uno a cuatro gases: combustibles, O₂, CO y H₂S, con opción de NO₂ o SO₂. IP68 y 220 a 250 g.',
     category: 'Equipos HAZMAT',
     brand: 'Dräger',
     norm: 'IP68 · ATEX',
-    image: '/images/categorias/hazmat.avif',
     href: '/productos/hazmat/drager-x-am-2800-detector-multigas',
     suppressDefaultClaims: true,
     detailIntro: ['El X-am 2800 mide de uno a cuatro gases a la vez y avisa con luz, sonido y vibración. Es un equipo personal para trabajos donde los riesgos conocidos son gases combustibles, falta de oxígeno, monóxido de carbono y ácido sulfhídrico.', 'La configuración y los puntos de alarma se definen antes de comprar. Indícanos los gases del sitio, el número de usuarios y si necesitas estación de prueba.'],
@@ -3829,12 +3854,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: 'drager-pac-6500-detector-monogas',
+    image: "/images/productos/detector-monogas-drager-pac-6500.avif",
+    imageAlt: "Detector monogás Dräger Pac 6500 de frente, compacto y con asa metálica",
+    galeria: [
+      { src: "/images/productos/detector-monogas-drager-pac-6500-taller.avif", alt: "Detector monogás Dräger Pac 6500 sobre una mesa metálica" },
+      { src: "/images/productos/tipos/detector-monogas.avif", alt: "Detector portátil de un solo gas", referencia: true },
+    ],
     title: 'Detector monogás Dräger Pac 6500',
     description: 'Detector monogás para CO, H₂S, SO₂ u O₂.',
     category: 'Equipos HAZMAT',
     brand: 'Dräger',
     norm: 'IP68 · ATEX',
-    image: '/images/categorias/hazmat.avif',
     href: '/productos/hazmat/drager-pac-6500-detector-monogas',
     suppressDefaultClaims: true,
     detailIntro: ['Detector monogás para CO, H₂S, SO₂ u O₂.'],
@@ -3852,12 +3882,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: 'drager-x-am-5600-detector-multigas',
+    image: "/images/productos/detector-multigas-drager-x-am-5600.avif",
+    imageAlt: "Detector multigás Dräger X-am 5600 de frente, con rejilla gris de sensores",
+    galeria: [
+      { src: "/images/productos/detector-multigas-drager-x-am-5600-taller.avif", alt: "Detector multigás Dräger X-am 5600 sobre una mesa metálica" },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
+    ],
     title: 'Detector multigás Dräger X-am 5600',
     description: 'Detector multigás con 4 puertos de sensor para medir de 1 a 6 gases con sensores infrarrojos y electroquímicos.',
     category: 'Equipos HAZMAT',
     brand: 'Dräger',
     norm: 'IP67 · ATEX',
-    image: '/images/categorias/hazmat.avif',
     href: '/productos/hazmat/drager-x-am-5600-detector-multigas',
     suppressDefaultClaims: true,
     detailIntro: ['Detector multigás con 4 puertos de sensor para medir de 1 a 6 gases con sensores infrarrojos y electroquímicos.'],
@@ -3874,12 +3909,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: 'drager-x-am-5800-detector-multigas',
+    image: "/images/productos/detector-multigas-drager-x-am-5800.avif",
+    imageAlt: "Detector multigás Dräger X-am 5800 de frente, con pantalla y botones azul y verde",
+    galeria: [
+      { src: "/images/productos/detector-multigas-drager-x-am-5800-taller.avif", alt: "Detector multigás Dräger X-am 5800 sobre una mesa metálica" },
+      { src: "/images/productos/tipos/detector-multigas.avif", alt: "Detector multigas portátil con manguera de muestreo", referencia: true },
+    ],
     title: 'Detector multigás Dräger X-am 5800',
     description: 'Detector multigás con 4 puertos para medir de 1 a 6 gases, incluidos inflamables y COV por PID.',
     category: 'Equipos HAZMAT',
     brand: 'Dräger',
     norm: 'IP68 · ATEX',
-    image: '/images/categorias/hazmat.avif',
     href: '/productos/hazmat/drager-x-am-5800-detector-multigas',
     suppressDefaultClaims: true,
     detailIntro: ['Detector multigás con 4 puertos para medir de 1 a 6 gases, incluidos inflamables y COV por PID.'],
@@ -4312,7 +4352,7 @@ export const featuredProducts: Product[] = [
   { slug: 'msa-globe-guard-hood', title: 'Capucha de partículas MSA Globe Guard Hood', description: 'Capucha estructural MSA NFPA 1970 con barrera de partículas DuPont Nomex Nano Flex en cabeza y cuello, paneles ergonómicos y babero amplio.', category: 'EPP Bombero', brand: 'MSA Safety', norm: 'NFPA 1970', href: '/productos/epp-bombero/msa-globe-guard-hood', specs: { norma: 'NFPA 1970 (1971)-2025', material: 'DuPont Nomex Nano Flex', configuracion: 'Paneles ergonómicos y babero ancho', extra: 'Interfaz para máscara SCBA' }, features: ['Barrera Nomex Nano Flex', 'Paneles ergonómicos', 'Babero amplio'] },
   { slug: 'council-tool-fe6-36', title: 'Hacha de entrada forzada Council Tool FE6-36', description: 'Hacha plana Council Tool de entrada forzada de 6 lb, acero alto carbono, mango de nogal de 36 pulgadas y ranura de acoplamiento Halligan.', category: 'EPP Bombero', brand: 'Council Tool', mpn: '60FMS36C', href: '/productos/epp-bombero/council-tool-fe6-36', specs: { material: 'Acero alto carbono forjado', peso: '6 lb', configuracion: 'Mango de nogal de 36 pulgadas', extra: 'Ranura para Halligan' }, features: ['Acero alto carbono', 'Mango de 36 pulgadas', 'Ranura Halligan'] },
   { slug: 'council-tool-hal1p30', title: 'Barra Halligan Council Tool HAL1P30', description: 'Barra Council Tool estilo Halligan de 30 pulgadas, publicada por el fabricante dentro de su catálogo de herramientas manuales para entrada forzada.', category: 'EPP Bombero', brand: 'Council Tool', mpn: 'HAL1P30', href: '/productos/epp-bombero/council-tool-hal1p30', specs: { material: 'Acero para herramienta', configuracion: 'Barra estilo Halligan', dimensiones: '30 pulgadas de longitud total', extra: 'Entrada forzada manual' }, features: ['30 pulgadas', 'Diseño Halligan', 'Herramienta manual'] },
-  { slug: 'drager-hps-7000', title: 'Casco Dräger HPS 7000', description: 'Casco integral modular Dräger para bomberos y rescate, tipo B3b, con ajuste por rueda, arnés de cuatro puntos y aprobación EN 443:2008.', category: 'Cascos NFPA', brand: 'Dräger', norm: 'EN 443:2008', href: '/productos/cascos-nfpa/drager-hps-7000', specs: { norma: 'EN 443:2008 · EN 16471 · EN 16473', material: 'Composite PA-GF con refuerzo de aramida', suspension: 'Arnés de cuatro puntos y rueda exterior', peso: '3.09 lb', protector: 'Protector facial de PC; ocular opcional' }, features: ['Casco integral B3b', 'Ajuste por rueda', 'EN 443:2008'] },
+  { slug: 'drager-hps-7000', image: "/images/productos/casco-bombero-drager-hps-7000.avif", imageAlt: "Casco de bombero Dräger HPS 7000 color marfil con visor transparente", galeria: [{ src: "/images/productos/casco-bombero-drager-hps-7000-taller.avif", alt: "Casco Dräger HPS 7000 sobre una mesa metálica en una estación de bomberos" }, { src: "/images/productos/tipos/casco-europeo.avif", alt: "Casco integral de bombero con visor", referencia: true }], title: 'Casco Dräger HPS 7000', description: 'Casco integral modular Dräger para bomberos y rescate, tipo B3b, con ajuste por rueda, arnés de cuatro puntos y aprobación EN 443:2008.', category: 'Cascos NFPA', brand: 'Dräger', norm: 'EN 443:2008', href: '/productos/cascos-nfpa/drager-hps-7000', specs: { norma: 'EN 443:2008 · EN 16471 · EN 16473', material: 'Composite PA-GF con refuerzo de aramida', suspension: 'Arnés de cuatro puntos y rueda exterior', peso: '3.09 lb', protector: 'Protector facial de PC; ocular opcional' }, features: ['Casco integral B3b', 'Ajuste por rueda', 'EN 443:2008'] },
 ];
 
 const fichaGlobe = 'https://assetlibrary.msasafety.com/m/6a83374b150742c2/original/1601-011-MC-Globe-Material-Selection-Guide-pdf.pdf';
