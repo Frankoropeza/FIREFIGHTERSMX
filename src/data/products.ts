@@ -1016,7 +1016,12 @@ export const featuredProducts: Product[] = [
     category: "Cámaras Térmicas",
     brand: "FLIR",
     badge: "Búsqueda y rescate",
-    image: "/images/categorias/camaras-termicas.avif",
+    image: "/images/productos/camara-termica-flir-k75.avif",
+    imageAlt: "Cámara térmica FLIR K75 para bomberos, con pantalla, tres botones y mango",
+    galeria: [
+      { src: "/images/productos/camara-termica-flir-k75-taller.avif", alt: "Lente y gatillo de la cámara térmica FLIR K75 sobre una mesa de trabajo" },
+      { src: "/images/categorias/camaras-termicas.avif", alt: "Cámara térmica con imagen de calor en pantalla y bombero al fondo", referencia: true },
+    ],
     href: "/productos/camaras-termicas/flir-k75",
     tier: "Internacional",
     specs: {
@@ -1039,7 +1044,12 @@ export const featuredProducts: Product[] = [
     brand: "FLIR",
     norm: "NFPA 1930",
     badge: "Grabación · Streaming",
-    image: "/images/categorias/camaras-termicas.avif",
+    image: "/images/productos/camara-termica-flir-k85-n.avif",
+    imageAlt: "Cámara térmica FLIR K85-N para bomberos, con pantalla, tres botones y base de mango ancha",
+    galeria: [
+      { src: "/images/productos/camara-termica-flir-k85-n-taller.avif", alt: "Lente y gatillo de la cámara térmica FLIR K85-N sobre una mesa de trabajo" },
+      { src: "/images/categorias/camaras-termicas.avif", alt: "Cámara térmica con imagen de calor en pantalla y bombero al fondo", referencia: true },
+    ],
     href: "/productos/camaras-termicas/flir-k85-n",
     tier: "Internacional",
     specs: {
@@ -1063,7 +1073,12 @@ export const featuredProducts: Product[] = [
     brand: "FLIR",
     norm: "Industrial · no NFPA",
     badge: "Industrial · Inspección",
-    image: "/images/categorias/camaras-termicas.avif",
+    image: "/images/productos/camara-termica-flir-t560.avif",
+    imageAlt: "Cámara térmica FLIR T560 de inspección, con pantalla, lente giratorio y correa de mano",
+    galeria: [
+      { src: "/images/productos/camara-termica-flir-t560-taller.avif", alt: "Lente de la cámara térmica FLIR T560 sobre una mesa de trabajo" },
+      { src: "/images/categorias/camaras-termicas.avif", alt: "Cámara térmica con imagen de calor en pantalla y bombero al fondo", referencia: true },
+    ],
     href: "/productos/camaras-termicas/flir-t560-inspeccion",
     tier: "Internacional",
     specs: {
