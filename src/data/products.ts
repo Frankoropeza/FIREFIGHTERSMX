@@ -1773,7 +1773,12 @@ export const featuredProducts: Product[] = [
     badge: "Estructural europeo",
     tier: "Internacional",
     highlight: true,
-    image: "/images/productos/casco-msa-studio-lateral.avif",
+    image: "/images/productos/casco-bombero-msa-gallet-f1-xf.avif",
+    imageAlt: "Casco de bombero MSA Gallet F1 XF amarillo limón, con pantalla facial transparente y frente negro",
+    galeria: [
+      { src: "/images/productos/casco-bombero-msa-gallet-f1-xf-taller.avif", alt: "Casco MSA Gallet F1 XF sobre un banco de trabajo de acero" },
+      { src: "/images/productos/casco-msa-studio-lateral.avif", alt: "Casco de bombero negro con careta oscura, sobre fondo oscuro", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/msa-gallet-f1xf",
     specs: {
       norma: "EN 443:2008",
@@ -1797,7 +1802,12 @@ export const featuredProducts: Product[] = [
     norm: "EN 16471:2014",
     badge: "Rescate y forestal",
     tier: "Internacional",
-    image: "/images/productos/casco-bombero-visor-facial-nfpa-1970.avif",
+    image: "/images/productos/casco-rescate-msa-gallet-f2xr.avif",
+    imageAlt: "Casco de rescate MSA Gallet F2XR rojo, con lámpara frontal, visor corto y reflejantes",
+    galeria: [
+      { src: "/images/productos/casco-rescate-msa-gallet-f2xr-taller.avif", alt: "Casco de rescate MSA Gallet F2XR sobre un banco de taller" },
+      { src: "/images/productos/casco-bombero-visor-facial-nfpa-1970.avif", alt: "Bombero con casco rojo, visor ámbar y lámpara lateral", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/msa-gallet-f2xr",
     specs: {
       norma: "EN 16471:2014",
@@ -1926,7 +1936,12 @@ export const featuredProducts: Product[] = [
     norm: "EN 16471 y EN 16473",
     badge: "Rescate y forestal",
     tier: "Internacional",
-    image: "/images/productos/bombero-ajustando-goggles-premium.avif",
+    image: "/images/productos/casco-rescate-msa-gallet-f2-x-trem.avif",
+    imageAlt: "Casco MSA Gallet F2 X-TREM amarillo, con goggles, lámpara lateral y franja reflejante",
+    galeria: [
+      { src: "/images/productos/casco-rescate-msa-gallet-f2-x-trem-taller.avif", alt: "Casco MSA Gallet F2 X-TREM con goggles sobre un banco de trabajo" },
+      { src: "/images/productos/casco-bombero-visor-facial-nfpa-1970.avif", alt: "Bombero con casco rojo, visor ámbar y lámpara lateral", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/msa-gallet-f2-xtrem",
     specs: {
       norma: "EN 16471 y EN 16473",
@@ -1949,7 +1964,12 @@ export const featuredProducts: Product[] = [
     badge: "Estructural y rescate",
     tier: "Internacional",
     highlight: true,
-    image: "/images/productos/casco-bombero-mexico-certificado.avif",
+    image: "/images/productos/casco-bombero-cairns-xf1.avif",
+    imageAlt: "Casco de bombero Cairns XF1 rojo tipo jet, con visor ocular, pantalla facial levantada y micrófono",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-xf1-taller.avif", alt: "Casco Cairns XF1 sobre un banco de trabajo de acero" },
+      { src: "/images/productos/casco-bombero-mexico-certificado.avif", alt: "Bombero de frente con casco rojo, careta y lámpara lateral", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-xf1",
     specs: {
       norma: "NFPA 1971 (2018)",
@@ -3559,7 +3579,12 @@ export const featuredProducts: Product[] = [
     description: 'Monitor portátil de 5 gases MSA Altair 5X con bomba de aspiración interna: O₂, LEL (explosividad), CO, H₂S y tóxico configurable (SO₂, NO₂, HCN, PH₃ o Cl₂). El instrumento de referencia para reconocimiento de escena HAZMAT. Certificado ATEX / Clase I Div 1.',
     category: 'Equipos HAZMAT',
     brand: 'MSA Safety',
-    image: '/images/categorias/hazmat.avif',
+    image: "/images/productos/detector-multigas-msa-altair-5x.avif",
+    imageAlt: "Detector multigás MSA ALTAIR 5X gris, con pantalla apagada y tres botones",
+    galeria: [
+      { src: "/images/productos/detector-multigas-msa-altair-5x-taller.avif", alt: "Detector multigás MSA ALTAIR 5X sobre un banco de trabajo de acero" },
+      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil", referencia: true },
+    ],
     href: "/productos/hazmat/msa-altair-5x",
     tier: 'Internacional',
     highlight: true,
@@ -3848,7 +3873,12 @@ export const featuredProducts: Product[] = [
     description: 'Estación de calibración y prueba de choque automática MSA GALAXY GX2 para equipos Altair. Verifica sensores, registra resultados y alerta cuando un instrumento falla — sin intervención manual. Garantiza la trazabilidad de calibración que exigen las normas de seguridad industrial.',
     category: 'Equipos HAZMAT',
     brand: 'MSA Safety',
-    image: '/images/categorias/hazmat.avif',
+    image: "/images/productos/estacion-calibracion-msa-galaxy-gx2.avif",
+    imageAlt: "Estación de calibración MSA GALAXY GX2 con cilindro de gas, módulo central y cargador para cuatro detectores",
+    galeria: [
+      { src: "/images/productos/estacion-calibracion-msa-galaxy-gx2-taller.avif", alt: "Estación de calibración MSA GALAXY GX2 sobre una mesa de taller" },
+      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado amarillo para materiales peligrosos junto a un medidor portátil", referencia: true },
+    ],
     href: "/productos/hazmat/msa-galaxy-gx2",
     tier: 'Internacional · Industrial',
     specs: {
