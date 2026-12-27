@@ -181,7 +181,7 @@ La modularidad debe demostrarse mediante la documentación del fabricante. Para 
 
 ### Otras marcas: documentación antes que comparación comercial
 
-Al comparar una marca no incluida en las fuentes verificadas, evita atribuirle certificaciones, masa, materiales, origen operativo o desempeño. Solicita su ficha técnica, certificado del modelo exacto, manual, refacciones y condiciones de garantía.
+Al comparar una marca que no aparece en esta guía, evita atribuirle certificaciones, masa, materiales, origen operativo o desempeño. Solicita su ficha técnica, certificado del modelo exacto, manual, refacciones y condiciones de garantía.
 
 La oferta debe identificar el modelo, la talla, el visor, el sistema de retención, los accesorios y el laboratorio certificador. Una tabla de catálogo no sustituye esos documentos.
 

@@ -61,9 +61,9 @@ Las cifras siguientes no se suman entre sí: corresponden a cilindros MSA G1 con
 | Cilindro MSA G1 Eclipse, 30 min | 10.1 lb / 4.6 kg | Cilindro ensamblado, 4,500 psig |
 | Cilindro MSA G1 Eclipse, 45 min | 13.9 lb / 6.3 kg | Cilindro ensamblado, 4,500 psig |
 | Cilindro MSA G1, 60 min | El fabricante no publica peso en la ficha revisada | La gama sí incluye 60 min |
-| Casco | El fabricante no la publica en las fuentes revisadas | No sumar una estimación |
-| Botas | El fabricante no la publica en las fuentes revisadas | Registrar modelo y talla |
-| Chaquetón y pantalonera | El fabricante no la publica en las fuentes revisadas | Pedir ficha del composite ofertado |
+| Casco | Pídela por modelo y talla | No sumar una estimación |
+| Botas | Pídela por modelo y talla | Registrar modelo y talla |
+| Chaquetón y pantalonera | Pídela por modelo y talla | Pedir ficha del composite ofertado |
 
 No llenes las últimas tres filas con un promedio de internet. Puedes pesar el artículo recibido y anotarlo como medición local, pero no convertirlo en una especificación del fabricante. Esta diferencia protege la comparación: una medición de tu estación y una ficha comercial responden a preguntas distintas.
 

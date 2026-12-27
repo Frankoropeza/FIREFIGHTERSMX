@@ -14,7 +14,7 @@ image:
 
 Los detectores de gas permiten medir condiciones atmosféricas antes y durante una operación. La configuración debe corresponder a los gases que pueden estar presentes y al procedimiento de trabajo de la brigada.
 
-En México no existe una NOM específica de detección de gases para bomberos. La NOM-027-STPS-2008 regula trabajos de soldadura y corte; su numeral 10.5 pide medir oxígeno y atmósferas explosivas con equipos de lectura directa en espacios confinados durante esos trabajos. La NOM-010-STPS-2014 trata agentes químicos contaminantes del ambiente laboral.
+En México no existe una NOM específica de detección de gases para bomberos. Para espacios confinados, la NOM-033-STPS-2015 pide medir la atmósfera antes de entrar con equipo de lectura directa, con alarma e intrínsecamente seguro, calibrarlo según el fabricante y [probarlo antes de usarlo](/blog/prueba-funcional-calibracion-detector-de-gas/). La NOM-027-STPS-2008 regula trabajos de soldadura y corte; su numeral 10.5 pide medir oxígeno y atmósferas explosivas con equipos de lectura directa en espacios confinados durante esos trabajos. La NOM-010-STPS-2014 trata agentes químicos contaminantes del ambiente laboral.
 
 ---
 
@@ -30,7 +30,7 @@ El CO forma parte de las configuraciones de equipos como MSA ALTAIR 4XR, Industr
 
 ### Oxígeno (O₂): medición en espacios de trabajo
 
-La medición de O₂ forma parte de la evaluación de atmósferas en los trabajos regulados por la NOM-027-STPS-2008. El instrumento debe usarse conforme a su manual y al procedimiento aplicable.
+La medición de O₂ forma parte de la evaluación de atmósferas en espacios confinados: la NOM-033-STPS-2015 considera respirable el aire con 19.5 a 23.5 % de oxígeno. También se pide en los trabajos de soldadura y corte de la NOM-027-STPS-2008. El instrumento debe usarse conforme a su manual y al procedimiento aplicable.
 
 ### LEL (Límite Inferior de Explosividad): lectura de gases combustibles
 

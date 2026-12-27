@@ -79,6 +79,14 @@ const articulosMap: Record<string, {title: string; href: string}[]> = {
     { title: 'Collar de garantía en extintores: qué revisar', href: '/blog/collar-garantia-extintores-nom-154' },
     { title: 'SCBA: cuándo hacer la prueba hidrostática de cilindros', href: '/blog/prueba-hidrostatica-cilindros-scba-nfpa' },
   ],
+  'mantenimiento-sistemas-contra-incendio': [
+    { title: 'Mantenimiento de rociadores: calendario NFPA 25', href: '/blog/mantenimiento-rociadores-contra-incendio-nfpa-25' },
+    { title: 'Bomba contra incendio: eléctrica, diésel y jockey', href: '/blog/bomba-contra-incendio-electrica-diesel-jockey' },
+  ],
+  'lavado-inspeccion-trajes-bombero': [
+    { title: 'Inspección, cuidado y vida útil del traje', href: '/blog/inspeccion-cuidado-vida-util-traje-bombero' },
+    { title: 'Capas y materiales de un traje de bombero', href: '/blog/anatomia-traje-bombero-capas-materiales' },
+  ],
   'recarga-de-extintores': [
     { title: 'Cómo elegir un servicio de recarga de extintores', href: '/blog/elegir-servicio-de-recarga-de-extintores' },
     { title: 'Collar de garantía en extintores: qué revisar', href: '/blog/collar-garantia-extintores-nom-154' },
@@ -113,6 +121,14 @@ const servicioMap: Record<string, {title: string; href: string; norm: string}[]>
     { title: 'Brigadas Empresariales', href: '/servicios/brigadas-empresariales', norm: 'NOM-002 · DC-3' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
+  'mantenimiento-sistemas-contra-incendio': [
+    { title: 'Instalación de Sistemas CI', href: '/servicios/instalacion-sistemas-ci', norm: 'NFPA 13 · 72 · 2001' },
+    { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
+  ],
+  'lavado-inspeccion-trajes-bombero': [
+    { title: 'Mantenimiento de SCBA', href: '/servicios/mantenimiento-scba', norm: 'NFPA 1850 · DOT' },
+    { title: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
+  ],
   'recarga-de-extintores': [
     { title: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
@@ -122,12 +138,15 @@ const servicioMap: Record<string, {title: string; href: string; norm: string}[]>
     { title: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
   ],
   'mantenimiento': [
+    { title: 'Mantenimiento de Sistemas Contra Incendio', href: '/servicios/mantenimiento-sistemas-contra-incendio', norm: 'NFPA 25 · NFPA 72' },
+    { title: 'Lavado e Inspección de Trajes', href: '/servicios/lavado-inspeccion-trajes-bombero', norm: 'NFPA 1850' },
     { title: 'Recarga de Extintores', href: '/servicios/recarga-de-extintores', norm: 'NOM-154-SCFI-2005' },
     { title: 'Mantenimiento de SCBA', href: '/servicios/mantenimiento-scba', norm: 'NFPA 1850 · DOT' },
     { title: 'Instalación de Sistemas CI', href: '/servicios/instalacion-sistemas-ci', norm: 'NFPA 13 · 72 · 2001' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
   'instalacion-sistemas-ci': [
+    { title: 'Mantenimiento de Sistemas Contra Incendio', href: '/servicios/mantenimiento-sistemas-contra-incendio', norm: 'NFPA 25 · NFPA 72' },
     { title: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
@@ -153,6 +172,14 @@ const productosMap: Record<string, {label: string; href: string; marcas: string}
     { label: 'Equipos SCBA', href: '/productos/equipos-scba', marcas: 'MSA G1 · Dräger · 3M Scott' },
     { label: 'Trajes Bombero', href: '/productos/trajes-bombero', marcas: 'Globe · Lion · Honeywell · Fire-Dex' },
     { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
+  ],
+  'mantenimiento-sistemas-contra-incendio': [
+    { label: 'Sistemas CI', href: '/productos/sistemas-ci', marcas: 'Tyco Viking · Notifier · Kidde Fenwal' },
+    { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
+  ],
+  'lavado-inspeccion-trajes-bombero': [
+    { label: 'Trajes Bombero', href: '/productos/trajes-bombero', marcas: 'Globe · Lion · Honeywell · Fire-Dex' },
+    { label: 'EPP para bombero', href: '/productos/epp-bombero', marcas: 'Botas · Guantes · Capuchas' },
   ],
   'recarga-de-extintores': [
     { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
@@ -192,6 +219,8 @@ const productosRel = productosMap[s.slug] ?? [];
 const seoTitles: Record<string, string> = {
   'capacitacion': 'Capacitación contra incendios con constancia DC-3 STPS',
   'mantenimiento': 'Mantenimiento de equipo contra incendio, SCBA y EPP',
+  'mantenimiento-sistemas-contra-incendio': 'Mantenimiento de sistemas contra incendio NFPA 25',
+  'lavado-inspeccion-trajes-bombero': 'Lavado e inspección de trajes de bombero NFPA 1850',
   'recarga-de-extintores': 'Recarga de extintores y prueba hidrostática NOM-154',
   'mantenimiento-scba': 'Mantenimiento de SCBA: prueba de flujo y cilindros',
   'instalacion-sistemas-ci': 'Instalación de sistemas contra incendio NFPA',

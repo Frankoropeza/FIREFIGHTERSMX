@@ -44,7 +44,7 @@ Esa diferencia modifica la evaluación. Una solución integrada puede reducir el
 
 ## Bullard: resolución, autonomía y certificado por modelo
 
-La [Bullard TXS](/productos/camaras-termicas/bullard-txs/) declara 320×240 píxeles a 30 Hz, peso de 0.73 kg con batería, hasta seis horas de autonomía y resistencia a picos de 260 °C. No se publica una certificación NFPA verificada para este modelo en las fuentes revisadas; por tanto, debe pedirse evidencia específica si ese criterio forma parte del pliego.
+La [Bullard TXS](/productos/camaras-termicas/bullard-txs/) declara 320×240 píxeles a 30 Hz, peso de 0.73 kg con batería, hasta seis horas de autonomía y resistencia a picos de 260 °C. Esta guía no confirma una certificación NFPA para este modelo; pide la evidencia si ese criterio forma parte del pliego.
 
 La [Bullard QXT Pro](/productos/camaras-termicas/bullard-qxt-pro/) declara 640×480 píxeles a 60 Hz, pantalla de 3.5 pulgadas, campo visual de 40×50° y hasta 6.5 horas de batería. La [Bullard NXT Pro](/productos/camaras-termicas/bullard-nxt-pro/) declara 640×480 píxeles a 60 Hz, pantalla de 3.5 pulgadas, hasta 6.5 horas y certificación NFPA 1930 (2025). Para quien privilegia continuidad de operación, la [Bullard DXT](/productos/camaras-termicas/bullard-dxt/) declara 320×240 píxeles a 60 Hz, pantalla de 3.5 pulgadas, hasta 8.5 horas y realce X‑Factor 2.0.
 

@@ -32,6 +32,8 @@ Contacto: https://firefighters.mx/contacto/
 - Servicios (capacitación, mantenimiento, instalación, auditoría NOM-002, licitaciones): https://firefighters.mx/servicios/
 - Recarga de extintores (NOM-154-SCFI-2005): https://firefighters.mx/servicios/recarga-de-extintores/
 - Mantenimiento de SCBA (prueba de flujo y cilindros): https://firefighters.mx/servicios/mantenimiento-scba/
+- Mantenimiento de sistemas contra incendio (rociadores, bombas, alarma): https://firefighters.mx/servicios/mantenimiento-sistemas-contra-incendio/
+- Lavado e inspección de trajes de bombero (NFPA 1850): https://firefighters.mx/servicios/lavado-inspeccion-trajes-bombero/
 - Industrias que equipa: https://firefighters.mx/industrias/
 - Licitaciones y compras públicas: https://firefighters.mx/licitaciones/
 - Cobertura y envíos: https://firefighters.mx/distribuidores/

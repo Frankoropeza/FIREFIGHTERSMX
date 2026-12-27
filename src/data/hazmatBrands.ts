@@ -242,7 +242,7 @@ const msaDeteccion: EquipmentBrand = {
   slug: 'msa-deteccion',
   brand: 'MSA Safety',
   brandLabel: 'MSA Safety',
-  productSlugs: ['msa-altair-4xr', 'msa-altair-2x-detector-monogas', 'msa-altair-5x', 'msa-altair-io-360', 'msa-galaxy-gx2'],
+  productSlugs: ['msa-altair-4xr', 'msa-altair-io-4-detector-multigas', 'msa-altair-2x-detector-monogas', 'msa-altair-5x', 'msa-altair-io-360', 'msa-galaxy-gx2'],
   crossDesc: 'Detección de gas HAZMAT · ALTAIR 4XR y 2X',
   eyebrow: 'MSA Safety · Altair · Detección Multi-Gas HAZMAT · Distribuidor Autorizado MX',
   heroTitleTop: 'Monitores MSA Altair',
@@ -477,6 +477,8 @@ const detectoresDeGas: EquipmentBrand = {
   brandLabel: 'Detectores de gas',
   productSlugs: [
     'msa-altair-4xr',
+    'msa-altair-io-4-detector-multigas',
+    'drager-x-am-2800-detector-multigas',
     'msa-altair-2x-detector-monogas',
     'drager-pac-6500-detector-monogas',
     'drager-x-am-5600-detector-multigas',

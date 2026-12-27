@@ -82,7 +82,7 @@ La categoría definitiva debe tomarse del peso máximo de despegue que declara e
 
 ## Qué se verificó y qué debe confirmarse con la AFAC
 
-Esta es una de las zonas donde conviene confirmar directamente con la autoridad. Las fuentes consultadas no precisan qué condiciones aplican a un operador de Estado para vuelo nocturno o más allá de la línea de vista, que son operaciones de interés evidente en emergencias.
+Esta es una de las zonas donde conviene confirmar directamente con la autoridad. Esta guía no confirma qué condiciones aplican a un operador de Estado para vuelo nocturno o más allá de la línea de vista, que son operaciones de interés evidente en emergencias.
 
 | Tema | Estado | Qué hacer |
 |---|---|---|
@@ -93,7 +93,7 @@ Esta es una de las zonas donde conviene confirmar directamente con la autoridad.
 | Autorización del piloto por categoría | No verificado | Consultar el texto de la NOM y a la AFAC |
 | Límites numéricos de altura, distancia y cercanía a aeródromos | No verificado en fuente oficial | Consultar el texto vigente de la NOM |
 | Condiciones de vuelo nocturno y más allá de la línea de vista para operadores de Estado | No verificado | Consultar a la AFAC antes de planear la operación |
-| Cambios a la norma posteriores a 2019 | No verificado; las fuentes consultadas no registran cambios, pero no se consultó el Diario Oficial directamente | Revisar el Diario Oficial y los portales de la SCT y la AFAC |
+| Cambios a la norma posteriores a 2019 | Sin confirmar en esta guía | Revisar el Diario Oficial y los portales de la SCT y la AFAC |
 
 Varias guías de terceros publican umbrales de peso, altura y distancia que no coinciden entre sí, por lo que no deben tomarse como referencia: la corporación debe consultar el texto vigente de la NOM en los portales de la SCT y de la AFAC.
 
@@ -179,7 +179,7 @@ Es la norma de la NFPA para sistemas de aeronaves pequeñas no tripuladas usadas
 
 ### ¿Un dron de bomberos puede volar de noche o fuera de la línea de vista?
 
-La NOM-107 exige, según Baker McKenzie, que los RPAS operen dentro de la línea de vista, y prevé vuelos nocturnos o más allá de ella solo con autorización de la AFAC para uso privado no comercial y comercial. Las fuentes consultadas no precisan el caso de un operador de Estado, por lo que debe consultarse directamente a la AFAC.
+La NOM-107 exige, según Baker McKenzie, que los RPAS operen dentro de la línea de vista, y prevé vuelos nocturnos o más allá de ella solo con autorización de la AFAC para uso privado no comercial y comercial. Esta guía no confirma el caso de un operador de Estado; consúltalo directamente a la AFAC.
 
 ### ¿Existe un certificado NFPA 2400 para un dron?
 

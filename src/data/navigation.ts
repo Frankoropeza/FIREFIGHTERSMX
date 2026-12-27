@@ -170,6 +170,8 @@ export const navigation: { main: NavItem[] } = { main: [
       { label: "Mantenimiento y Recarga",    href: "/servicios/mantenimiento",          description: "NFPA 1850, extintores" },
       { label: "Recarga de Extintores",      href: "/servicios/recarga-de-extintores",  description: "NOM-154, prueba hidrostática" },
       { label: "Mantenimiento de SCBA",      href: "/servicios/mantenimiento-scba",     description: "Prueba de flujo y cilindros" },
+      { label: "Mantenimiento de Sistemas",  href: "/servicios/mantenimiento-sistemas-contra-incendio", description: "Rociadores, bombas y alarma" },
+      { label: "Lavado de Trajes",           href: "/servicios/lavado-inspeccion-trajes-bombero", description: "Lavado e inspección NFPA 1850" },
       { label: "Instalación Sistemas CI",    href: "/servicios/instalacion-sistemas-ci",description: "Diseño e instalación" },
       { label: "Auditoría NOM-002",          href: "/servicios/auditoria-seguridad",    description: "Diagnóstico y cumplimiento" },
       { label: "Brigadas Empresariales",     href: "/servicios/brigadas-empresariales", description: "Formación y equipamiento" },

@@ -82,7 +82,7 @@ Una propuesta técnica debe poder responder estas preguntas por escrito:
 - ¿Qué espacios, niveles y usos quedan dentro del alcance del sistema y cuáles se trataron de otra forma?
 - ¿Cuál es la fuente de agua y cómo se verificó contra la demanda del sistema?
 - ¿Qué rociadores, válvulas, tubería y equipos aparecen en planos y son compatibles con el cálculo?
-- ¿Qué pruebas de aceptación y registros de mantenimiento se entregarán?
+- ¿Qué pruebas de aceptación y registros de [mantenimiento de rociadores](/blog/mantenimiento-rociadores-contra-incendio-nfpa-25/) se entregarán?
 - ¿Qué cambios de uso, distribución o almacenamiento requieren consultar de nuevo al diseñador?
 
 Si una cotización responde sólo con el tipo de rociador o el precio por metro cuadrado, todavía no es una especificación suficiente. Debe existir una conexión trazable entre el uso del inmueble, el criterio de diseño y los equipos que se instalarán. Un especialista puede desarrollar ese alcance; el [directorio de empresas de sistemas contra incendio](/empresas/sistemas-ci/) reúne opciones por giro y ubicación.
