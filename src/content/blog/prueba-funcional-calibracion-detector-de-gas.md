@@ -80,6 +80,8 @@ Hazlo en un lugar ventilado. El gas de prueba contiene CO, H₂S u otros gases t
 
 Con dos o tres detectores, un cilindro, un regulador y un adaptador pueden ser suficientes. Con una flota, una estación como la [MSA GALAXY GX2](/productos/hazmat/msa-galaxy-gx2/) prueba, calibra y guarda el registro de cada equipo compatible. La decisión depende del número de equipos y de cuánto tiempo pierde el personal al inicio del turno.
 
+Si prefieres no hacerlo tú, el servicio de [calibración de detectores de gas](/servicios/calibracion-detectores-de-gas/) entrega el registro por número de serie.
+
 Verifica la compatibilidad antes de comprar: cada estación trabaja con ciertos modelos de su propia marca.
 
 Si estás definiendo la compra, compara el [Dräger X-am 2800](/productos/hazmat/drager-x-am-2800-detector-multigas/), el [MSA ALTAIR io 4](/productos/hazmat/msa-altair-io-4-detector-multigas/) y el resto de los [detectores de gas](/productos/hazmat/detectores-de-gas/), e incluye en el presupuesto el gas de prueba y los sensores de repuesto. La [guía de detectores para bomberos](/blog/detectores-gas-bomberos-msa-industrial-scientific-draeger/) explica qué gases conviene medir.

@@ -165,6 +165,14 @@ const metaPorCategoria: Record<string, Record<string, Partial<SpecMeta>>> = {
     fuerza:   { label: 'Carga y resistencia', explica: 'Carga de trabajo y resistencia de rotura publicadas por el fabricante; definen el margen de seguridad del sistema de rescate.' },
     rango:    { label: 'Cuerda compatible', explica: 'Diámetros de cuerda con los que el fabricante certifica el dispositivo.' },
   },
+  'Mangueras y Boquillas': {
+    norma:       { label: 'Norma o listado', explica: 'Norma o listado que publica el fabricante para el modelo.' },
+    material:    { label: 'Material', explica: 'Material principal según el fabricante.' },
+    peso:        { label: 'Peso', explica: 'Peso publicado por el fabricante.' },
+    dimensiones: { label: 'Medidas', explica: 'Diámetro y largo publicados por el fabricante.' },
+    configuracion: { label: 'Configuración', explica: 'Diámetro, rosca y conexiones.' },
+    extra:       { label: 'Detalle', explica: 'Característica adicional publicada por el fabricante.' },
+  },
   'Equipo Forestal': {
     material:  { label: 'Material', explica: 'Materiales de la cabeza y del mango según el fabricante.' },
     peso:      { label: 'Peso', explica: 'Peso publicado por el fabricante; en jornadas de línea de control influye directamente en la fatiga.' },
@@ -392,6 +400,7 @@ const nombreCategoria: Record<string, string> = {
   'Trajes Bombero': 'traje de bombero', 'Cascos NFPA': 'casco de bombero', 'Equipos SCBA': 'equipo de respiración autónoma',
   'Herramientas Rescate': 'herramienta de rescate', 'Drones Emergencia': 'dron de emergencia', 'Cámaras Térmicas': 'cámara térmica',
   'Extintores': 'extintor', 'Sistemas CI': 'sistema contra incendio', 'Equipos HAZMAT': 'equipo HAZMAT',
+  'Mangueras y Boquillas': 'equipo de manguera contra incendio',
 };
 const galleryImages: GalleryImg[] = [
   ...(imagenPrincipal
@@ -464,6 +473,11 @@ const catArticulos: Record<string, SbArt[]> = {
     { label: 'NOM-154 y el collar de garantía', desc: 'Qué certifica y cómo verificarlo en recepción', href: '/blog/collar-garantia-extintores-nom-154' },
     { label: 'Mantenimiento y recarga', desc: 'Periodicidad, costos y documentación requerida', href: '/blog/categoria/mantenimiento-y-recarga' },
   ],
+  'Mangueras y Boquillas': [
+    { label: 'Prueba anual de mangueras', desc: 'Presión, tiempo y registro, paso a paso', href: '/blog/prueba-anual-mangueras-contra-incendio' },
+    { label: 'Tipos de boquillas contra incendio', desc: 'Chorro, niebla, caudal fijo y ajustable', href: '/blog/tipos-de-boquillas-contra-incendio' },
+    { label: 'Roscas NST, NPSH, NPT y Storz', desc: 'Cómo identificarlas antes de comprar', href: '/blog/roscas-mangueras-contra-incendio-nst-npsh-storz' },
+  ],
   'Sistemas CI': [
     { label: 'NFPA 13 vs 13R vs 13D', desc: 'Cuál aplica a tu proyecto y por qué', href: '/blog/nfpa-13-vs-13r-vs-13d-rociadores' },
     { label: 'FM-200 vs Novec 1230', desc: 'Comparativa técnica y ambiental de agentes limpios', href: '/blog/fm200-vs-novec-1230-agente-limpio' },
@@ -480,6 +494,10 @@ const sidebarArticulos: SbArt[] = catArticulos[product.category] ?? [
 /* ── Sidebar: Completa tu equipo (cross-categoría) ─────────────────────── */
 type CatLink = { label: string; href: string; brands: string };
 const equipoMap: Record<string, CatLink[]> = {
+  'Mangueras y Boquillas': [
+    { label: 'Hidrantes contra incendio', href: '/productos/sistemas-ci/hidrantes-contra-incendio', brands: 'Válvulas · tomas siamesas · red' },
+    { label: 'Bombas contra incendio', href: '/productos/sistemas-ci/bombas-contra-incendio', brands: 'Grundfos · Armstrong · Aurora' },
+  ],
   'Trajes Bombero': [
     { label: 'Cascos NFPA',       href: '/productos/cascos-nfpa',       brands: 'MSA Gallet · Bullard · Cairns' },
     { label: 'Equipos SCBA',      href: '/productos/equipos-scba',      brands: 'MSA G1 · Dräger · 3M Scott' },
@@ -519,6 +537,10 @@ const catEquipo: CatLink[] = equipoMap[product.category] ?? [];
 
 /* ── Sidebar: servicios para este equipo ───────────────────────────────── */
 const serviciosMap: Record<string, {label: string; href: string; norm: string}[]> = {
+  'Mangueras y Boquillas': [
+    { label: 'Ingeniería Contra Incendio', href: '/servicios/ingenieria-contra-incendio', norm: 'NFPA 13 · 14 · 20 · 72' },
+    { label: 'Mantenimiento de Sistemas', href: '/servicios/mantenimiento-sistemas-contra-incendio', norm: 'NFPA 25 · NFPA 72' },
+  ],
   'Trajes Bombero': [
     { label: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
     { label: 'Lavado e Inspección de Trajes', href: '/servicios/lavado-inspeccion-trajes-bombero', norm: 'NFPA 1850' },
@@ -548,6 +570,7 @@ const serviciosMap: Record<string, {label: string; href: string; norm: string}[]
     { label: 'Mantenimiento de Sistemas', href: '/servicios/mantenimiento-sistemas-contra-incendio', norm: 'NFPA 25 · NFPA 72' },
   ],
   'Equipos HAZMAT': [
+    { label: 'Calibración de Detectores de Gas', href: '/servicios/calibracion-detectores-de-gas', norm: 'NOM-033-STPS-2015' },
     { label: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
     { label: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],

@@ -1,4 +1,5 @@
 import { imagenTipo } from './imagenes-tipo';
+import { productosMangueras } from './productos-mangueras';
 export interface Product {
   slug: string;
   title: string;
@@ -5378,6 +5379,7 @@ const productosR11b: Product[] = [
 ];
 
 featuredProducts.push(...productosR11b);
+featuredProducts.push(...productosMangueras);
 
 const enriquecimientoR11bRescate: Record<string, Partial<Product>> = {
   'petzl-astro-bod-fast': { seleccion: ['ASTRO BOD FAST es el arnés de Petzl para operaciones de acceso por cuerda donde el operador necesita progresar con el bloqueador CROLL L integrado y conectar equipo compatible en el punto ventral abrible. Frente a una camilla, una polea o un descensor de esta misma categoría, es el componente que permanece puesto en el rescatista y organiza la sujeción, el posicionamiento y el ascenso; no reemplaza la selección del sistema de descenso ni del anclaje. Sus certificaciones publicadas cubren detención de caídas, posicionamiento, asiento y el uso del CROLL L como dispositivo tipo B.', 'Al cotizarlo, pida la talla y versión exactas, y confirme que los conectores, el descensor y los elementos conectados al punto ventral sean compatibles con la configuración planeada. La compra debe incluir la revisión de ajuste con el usuario, porque una talla correcta y el cierre de las hebillas forman parte del uso previsto. Antes de cada asignación inspeccione cintas, costuras, puntos de conexión, CROLL L y hebillas FAST; retire el arnés de servicio para evaluación si observa daño, contaminación o funcionamiento irregular. El manual de Petzl y el programa de inspección del equipo deben definir limpieza, registro y criterio de retiro.'], idealPara: ['Es adecuado para un técnico que realizará acceso por cuerda con ascenso mediante CROLL L.', 'Puede integrarse en una maniobra que requiera posicionamiento y un punto ventral abrible.', 'Sirve cuando el equipo de rescate necesita separar arnés, descensor y sistema de izado.'], aConsiderar: ['Si la maniobra requiere detención de caídas, confirme que la conexión usada corresponda al punto autorizado.', 'Antes de pedirlo, compruebe talla, versión y compatibilidad de cada componente conectado al punto ventral.', 'No asigne un arnés con cintas cortadas, costuras dañadas o hebillas que no cierren correctamente.'], faqs: [{ q: '¿Qué bloqueador incorpora este arnés?', a: 'Petzl publica un CROLL L integrado para la progresión por cuerda.' }, { q: '¿Qué permite el punto ventral?', a: 'Permite conectar equipo compatible en una configuración de acceso por cuerda.' }, { q: '¿Sustituye a un descensor?', a: 'No. El descensor se selecciona y configura como componente independiente del sistema.' }] },

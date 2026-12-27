@@ -24,6 +24,7 @@ const REGLAS: Record<string, Regla[]> = {
   'Desfibriladores DEA': [[/./, 'dea']],
   'EPP Bombero': [[/bota/i, 'bota-bombero'], [/guante/i, 'guantes-bombero'], [/capucha|hood/i, 'capucha-bombero'], [/hacha/i, 'hacha-bombero'], [/halligan/i, 'halligan']],
   'Rescate Vertical': [[/arn[ée]s/i, 'arnes-rescate'], [/descensor|mpd/i, 'descensor'], [/polea/i, 'polea-rescate'], [/split/i, 'camilla-split'], [/camilla/i, 'camilla-canastilla']],
+  'Mangueras y Boquillas': [[/manguera/i, 'manguera-contra-incendio'], [/boquilla/i, 'boquilla-contra-incendio'], [/bifurcaci|v[áa]lvula|adaptador/i, 'conexion-contra-incendio']],
   'Equipo Forestal': [[/mcleod/i, 'mcleod'], [/pulaski/i, 'pulaski'], [/rastrillo/i, 'rastrillo-forestal'], [/batefuegos/i, 'batefuegos'], [/mochila/i, 'bomba-mochila']],
 };
 

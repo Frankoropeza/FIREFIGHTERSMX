@@ -95,6 +95,14 @@ const articulosMap: Record<string, {title: string; href: string}[]> = {
     { title: 'Prueba de flujo de SCBA: qué revisa y cada cuánto', href: '/blog/prueba-de-flujo-scba-anual' },
     { title: 'SCBA: cuándo hacer la prueba hidrostática de cilindros', href: '/blog/prueba-hidrostatica-cilindros-scba-nfpa' },
   ],
+  'ingenieria-contra-incendio': [
+    { title: 'Qué incluye un proyecto de ingeniería contra incendio', href: '/blog/que-incluye-proyecto-ingenieria-contra-incendio' },
+    { title: 'Memoria de cálculo hidráulico: qué debe documentar', href: '/blog/memoria-calculo-hidraulico-rociadores-nfpa-13' },
+  ],
+  'calibracion-detectores-de-gas': [
+    { title: 'Prueba funcional y calibración: diferencias', href: '/blog/prueba-funcional-calibracion-detector-de-gas' },
+    { title: 'Detectores de gas para bomberos: comparativa', href: '/blog/detectores-gas-bomberos-msa-industrial-scientific-draeger' },
+  ],
   'instalacion-sistemas-ci': [
     { title: 'Bomba contra incendio: eléctrica, diésel y jockey', href: '/blog/bomba-contra-incendio-electrica-diesel-jockey' },
     { title: 'Memoria de cálculo hidráulico: qué debe incluir para tu DRO', href: '/blog/memoria-calculo-hidraulico-rociadores-nfpa-13' },
@@ -145,7 +153,17 @@ const servicioMap: Record<string, {title: string; href: string; norm: string}[]>
     { title: 'Instalación de Sistemas CI', href: '/servicios/instalacion-sistemas-ci', norm: 'NFPA 13 · 72 · 2001' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
+  'ingenieria-contra-incendio': [
+    { title: 'Instalación de Sistemas CI', href: '/servicios/instalacion-sistemas-ci', norm: 'NFPA 13 · 72 · 2001' },
+    { title: 'Mantenimiento de Sistemas Contra Incendio', href: '/servicios/mantenimiento-sistemas-contra-incendio', norm: 'NFPA 25 · NFPA 72' },
+    { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
+  ],
+  'calibracion-detectores-de-gas': [
+    { title: 'Mantenimiento de SCBA', href: '/servicios/mantenimiento-scba', norm: 'NFPA 1850 · DOT' },
+    { title: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
+  ],
   'instalacion-sistemas-ci': [
+    { title: 'Ingeniería Contra Incendio', href: '/servicios/ingenieria-contra-incendio', norm: 'NFPA 13 · 14 · 20 · 72' },
     { title: 'Mantenimiento de Sistemas Contra Incendio', href: '/servicios/mantenimiento-sistemas-contra-incendio', norm: 'NFPA 25 · NFPA 72' },
     { title: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
@@ -194,6 +212,14 @@ const productosMap: Record<string, {label: string; href: string; marcas: string}
     { label: 'Equipos SCBA', href: '/productos/equipos-scba', marcas: 'MSA G1 · Dräger · 3M Scott' },
     { label: 'Herramientas Rescate', href: '/productos/herramientas-rescate', marcas: 'Holmatro · Hurst · Weber Rescue' },
   ],
+  'ingenieria-contra-incendio': [
+    { label: 'Sistemas CI', href: '/productos/sistemas-ci', marcas: 'Tyco Viking · Notifier · Kidde Fenwal' },
+    { label: 'Mangueras y boquillas', href: '/productos/mangueras-boquillas-conexiones', marcas: 'Akron · Dixon' },
+  ],
+  'calibracion-detectores-de-gas': [
+    { label: 'Detectores de gas', href: '/productos/hazmat/detectores-de-gas', marcas: 'MSA · Dräger' },
+    { label: 'Equipos SCBA', href: '/productos/equipos-scba', marcas: 'MSA G1 · Dräger · 3M Scott' },
+  ],
   'instalacion-sistemas-ci': [
     { label: 'Sistemas CI', href: '/productos/sistemas-ci', marcas: 'Tyco Viking · Notifier · Kidde Fenwal' },
     { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
@@ -223,6 +249,8 @@ const seoTitles: Record<string, string> = {
   'lavado-inspeccion-trajes-bombero': 'Lavado e inspección de trajes de bombero NFPA 1850',
   'recarga-de-extintores': 'Recarga de extintores y prueba hidrostática NOM-154',
   'mantenimiento-scba': 'Mantenimiento de SCBA: prueba de flujo y cilindros',
+  'ingenieria-contra-incendio': 'Ingeniería contra incendio: proyecto, cálculo y planos',
+  'calibracion-detectores-de-gas': 'Calibración de detectores de gas con gas patrón',
   'instalacion-sistemas-ci': 'Instalación de sistemas contra incendio NFPA',
   'auditoria-seguridad': 'Auditoría NOM-002-STPS de seguridad contra incendio',
   'brigadas-empresariales': 'Brigadas contra incendio empresariales NOM-002',

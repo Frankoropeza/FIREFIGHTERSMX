@@ -759,6 +759,91 @@ export const categories: Category[] = [
     ],
   },
   {
+    slug: 'mangueras-boquillas-conexiones',
+    label: 'Mangueras, boquillas y conexiones',
+    norm: 'NFPA 1960 · NFPA 1930',
+    description: 'Mangueras contra incendio, boquillas, válvulas, siamesas y adaptadores Akron y Dixon. Compara diámetro, rosca, caudal y presión, y cotiza.',
+    shortDesc: 'Mangueras de 1½ y 2½ pulgadas, boquillas, válvulas, siamesas y adaptadores.',
+    accent: '#175CD3',
+    icon: '',
+    intro: [
+      'Una línea contra incendio funciona como conjunto: la salida, la manguera y la boquilla deben compartir diámetro, rosca y caudal. Aquí encuentras las tres partes, con las medidas que publica cada fabricante, y los adaptadores para unir equipo que no coincide.',
+      'Si vas a reponer una pieza, dinos el diámetro, la rosca y el largo. Si empiezas desde cero, envíanos el plano o una foto de la salida y te proponemos el conjunto completo.',
+    ],
+    items: [
+      { name: 'Mangueras', detail: 'De 1½ y 2½ pulgadas, con cubierta sencilla, doble o de nitrilo.' },
+      { name: 'Boquillas y chiflones', detail: 'De caudal fijo o ajustable, niebla y chorro sólido.' },
+      { name: 'Válvulas y bifurcaciones', detail: 'Para dividir una línea o agregar un cierre al hidrante.' },
+      { name: 'Siamesas y adaptadores', detail: 'Tomas para bomberos, conexión Storz y cambios de rosca.' },
+    ],
+    productCategory: 'Mangueras y Boquillas',
+    guia: [
+      {
+        titulo: 'Cómo elegir una manguera contra incendio',
+        parrafos: [
+          'Empieza por el diámetro. La de 1½ pulgadas la maneja una o dos personas y es la más común en estaciones de manguera y líneas de ataque. La de 2½ lleva más agua, pero pesa más y necesita más gente; se usa desde un hidrante o para abastecer dos líneas menores.',
+          'Después elige la cubierta. La sencilla de poliéster es ligera y compacta, adecuada para una manguera que se usa pocas veces al año. La doble resiste mejor el roce y el entrenamiento frecuente. La de nitrilo se limpia con facilidad y conviene donde hay lodo o grasa.',
+          'Por último revisa el largo. El tramo de 100 pies (30 m) es habitual, aunque dos de 50 pies permiten cambiar sólo la mitad dañada. Mide el recorrido real, con muros y puertas, no la distancia en línea recta.',
+        ],
+      },
+      {
+        titulo: 'Qué boquilla corresponde a cada línea',
+        parrafos: [
+          'Una boquilla de caudal fijo entrega siempre los mismos galones por minuto a su presión nominal. Es la más sencilla de operar y de calcular. Una de caudal ajustable permite escoger, por ejemplo, entre 30 y 200 gpm, y conviene cuando la misma línea atiende riesgos distintos y el personal entrena seguido.',
+          'El chiflón de chorro sólido busca alcance y penetración. La niebla cubre más superficie, enfría y protege al operador. En estaciones de manguera de edificios es común una boquilla de latón que gira entre cierre, chorro y niebla.',
+          'La boquilla no crea agua. Si la red no sostiene el caudal y la presión nominales, el chorro se acorta. Mide la presión con el agua corriendo, en la salida más alejada.',
+        ],
+      },
+      {
+        titulo: 'NST, NPSH, NPT y Storz: la rosca decide la compra',
+        parrafos: [
+          'Dos conexiones de 1½ pulgadas pueden no acoplar. NST, también llamada NH, es la rosca de manguera contra incendio más usada en equipo estadounidense. NPSH es una rosca recta que aparece en estaciones de manguera y uso industrial. NPT es cónica y se usa en tubería fija. Storz no tiene rosca: une dos mitades iguales con un giro.',
+          'Busca la marca grabada en el cople. Si no aparece, envíanos una foto de frente y otra de perfil con cinta métrica. Forzar dos roscas distintas daña el cople y puede soltarse al recibir presión.',
+        ],
+      },
+      {
+        titulo: 'Compatibilidad del conjunto, en cinco datos',
+        parrafos: ['Con estos datos la cotización sale a la primera y se evitan devoluciones:'],
+        lista: [
+          'Diámetro y rosca de la salida: hidrante, válvula o estación de manguera.',
+          'Largo que necesita el recorrido más lejano.',
+          'Presión disponible con el agua corriendo y presión máxima de la red.',
+          'Caudal de diseño de cada línea, si tienes la memoria de cálculo.',
+          'Listado que pide tu aseguradora o las bases de compra, como UL o FM.',
+        ],
+      },
+      {
+        titulo: 'Revisión y prueba de las mangueras',
+        parrafos: [
+          'NFPA 1930 reúne hoy los criterios de cuidado que antes estaban en NFPA 1962. La manguera se prueba con agua a presión por lo menos una vez al año; la nueva, al cumplir un año de fabricada o antes de su primer uso, lo que ocurra después. La presión de esa prueba es la marcada en la propia manguera.',
+          'Después de cada uso se lava, se seca y se guarda sin dobleces permanentes. Retira de servicio un tramo con cubierta rota, cople flojo, abolladuras o fuga, y márcalo para que nadie lo vuelva a colocar.',
+        ],
+      },
+      {
+        titulo: 'Normas que conviene pedir por escrito',
+        parrafos: [
+          'La edición 2024 de NFPA 1960 reúne los requisitos de manguera, conexiones y boquillas que antes tenían documento propio, entre ellos NFPA 1961, 1963 y 1964. Muchas fichas vigentes aún citan los números anteriores; no es un error, pero conviene que la cotización indique la edición.',
+          'Un listado UL o una aprobación FM se refiere a un modelo y a un diámetro concretos. Pide el documento del número de parte que vas a recibir. En cada ficha señalamos cuándo el fabricante lo publica y cuándo no.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: '¿Qué diámetro de manguera contra incendio necesito?', a: 'El que indique el proyecto de tu red. En general, 1½ pulgadas para una línea que manejan una o dos personas y 2½ para hidrantes o para abastecer dos líneas.' },
+      { q: '¿Cuántos metros mide un tramo?', a: 'El más común es de 100 pies, unos 30 metros. También hay tramos de 25, 50 y 75 pies según el modelo.' },
+      { q: '¿Una rosca NST acopla con una NPSH?', a: 'No. Aunque sean del mismo diámetro, necesitas un adaptador.' },
+      { q: '¿Cada cuánto se prueba una manguera contra incendio?', a: 'Por lo menos una vez al año, a la presión marcada en la manguera, y después de una reparación o un daño.' },
+      { q: '¿Las mangueras tienen fecha de caducidad?', a: 'NFPA no fija una vida útil única para mangueras posteriores a julio de 1987. Se retiran cuando fallan la inspección o la prueba, o cuando el fabricante lo indica.' },
+      { q: '¿Venden la boquilla y la manguera por separado?', a: 'Sí. Indica diámetro, rosca y cantidad, y confirmamos que acoplen antes de cotizar.' },
+    ],
+    fuentes: [
+      { titulo: 'NFPA 1960, edición 2024', url: 'https://docinfofiles.nfpa.org/files/AboutTheCodes/1960/Errata_1960_24_1.pdf' },
+      { titulo: 'NFPA 1930 — criterios de prueba de mangueras', url: 'https://docinfofiles.nfpa.org/files/AboutTheCodes/1930/1930_CustF2024_FHS_AAA_FRStatements.pdf' },
+      { titulo: 'VFIS — prueba de servicio de mangueras', url: 'https://education.vfis.com/Portals/0/Documents/fire-and-ems-operations/VFIS-Fire-Hose-Testing.pdf' },
+      { titulo: 'Akron Brass — boquillas y válvulas', url: 'https://www.akronbrass.com/' },
+      { titulo: 'Dixon México — equipo contra incendio', url: 'https://mexico.dixonvalve.com/' },
+    ],
+  },
+  {
     slug: 'equipo-forestal',
     label: 'Equipo para incendio forestal',
     norm: 'NFPA 1950 para EPP · herramientas por fabricante',

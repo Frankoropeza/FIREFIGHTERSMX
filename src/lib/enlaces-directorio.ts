@@ -30,6 +30,7 @@ const GIROS_POR_CATEGORIA: Record<string, GiroKey> = {
   'herramientas-rescate': 'venta-equipo',
   hazmat: 'venta-equipo',
   'rescate-vertical': 'venta-equipo',
+  'mangueras-boquillas-conexiones': 'equipos-contra-incendio',
   'equipo-forestal': 'venta-equipo',
   desfibriladores: 'venta-equipo',
   'drones-emergencia': 'venta-equipo',
@@ -60,6 +61,7 @@ export const BLOG_POR_CATEGORIA: Record<string, string[]> = {
   'herramientas-rescate': ['Herramientas Rescate'],
   extintores: ['Extintores', 'Mantenimiento y Recarga'],
   'sistemas-ci': ['Sistemas CI', 'Instalación de Sistemas CI'],
+  'mangueras-boquillas-conexiones': ['Mangueras y Boquillas'],
   'detectores-de-humo': ['Sistemas CI', 'Instalación de Sistemas CI'],
   'senalizacion-emergencia': ['Normatividad', 'Auditoría NOM-002'],
 };
