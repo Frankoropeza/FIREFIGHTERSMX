@@ -1869,7 +1869,12 @@ export const featuredProducts: Product[] = [
     badge: "Tradicional · Cuero",
     tier: "Internacional",
     highlight: true,
-    image: "/images/productos/casco-bombero-visor-integrado.avif",
+    image: "/images/productos/casco-bombero-cairns-n6a-houston.avif",
+    imageAlt: "Casco de cuero Cairns N6A Houston negro, con careta levantada y cubrenuca amarillo",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-n6a-houston-taller.avif", alt: "Casco Cairns N6A Houston sobre un banco de taller" },
+      { src: "/images/productos/casco-bombero-visor-integrado.avif", alt: "Bombero con casco rojo y negro, visor corto y lámpara lateral", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-n6a-houston",
     specs: {
       norma: "NFPA 1971 (2018)",
@@ -1892,7 +1897,12 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971 (2018)",
     badge: "Tradicional · Fibra de vidrio",
     tier: "Internacional",
-    image: "/images/productos/casco-mexico-escena-incendio.avif",
+    image: "/images/productos/casco-bombero-cairns-1836.avif",
+    imageAlt: "Casco de bombero Cairns 1836 negro, con escudo frontal de cuero, águila dorada y cubrenuca",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-1836-taller.avif", alt: "Casco Cairns 1836 sobre un banco de trabajo de acero" },
+      { src: "/images/productos/casco-mexico-escena-incendio.avif", alt: "Bombero de frente con casco negro, careta transparente y lámpara lateral", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-1836",
     specs: {
       norma: "NFPA 1971 (2018)",
@@ -2131,7 +2141,12 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971",
     badge: "Tradicional · Perfil bajo",
     tier: "Internacional",
-    image: "/images/productos/casco-bombero-foto-profesional.avif",
+    image: "/images/productos/casco-bombero-cairns-880.avif",
+    imageAlt: "Casco de bombero Cairns 880 negro, con escudo blanco, protección ocular Bourke y cubrenuca amarillo",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-880-taller.avif", alt: "Casco Cairns 880 sobre un banco de trabajo de acero" },
+      { src: "/images/productos/casco-bombero-foto-profesional.avif", alt: "Bombero de perfil con casco tradicional y careta transparente", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-880",
     specs: {
       norma: "NFPA 1971",
@@ -2157,7 +2172,12 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971 e IRAM",
     badge: "Estructural moderno",
     tier: "Internacional",
-    image: "/images/productos/casco-commercial-nfpa.avif",
+    image: "/images/productos/casco-bombero-cairns-invader-664.avif",
+    imageAlt: "Casco de bombero Cairns Invader 664 rojo, con escudo frontal y franjas reflejantes amarillas",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-invader-664-taller.avif", alt: "Casco Cairns Invader 664 sobre un banco de taller" },
+      { src: "/images/productos/casco-commercial-nfpa.avif", alt: "Bombero con casco negro, careta levantada y micrófono de diadema", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-invader-664",
     specs: {
       norma: "NFPA 1971 e IRAM",
@@ -2185,7 +2205,12 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971",
     badge: "Estructural",
     tier: "Internacional",
-    image: "/images/productos/casco-msa-studio-lateral.avif",
+    image: "/images/productos/casco-bombero-cairns-360s.avif",
+    imageAlt: "Casco de bombero Cairns 360S negro, con careta transparente levantada y reflejantes",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-360s-taller.avif", alt: "Casco Cairns 360S sobre un banco de trabajo de acero" },
+      { src: "/images/productos/casco-msa-studio-lateral.avif", alt: "Casco de bombero negro con careta oscura, sobre fondo oscuro", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-360s",
     specs: {
       norma: "NFPA 1971",
@@ -2213,7 +2238,12 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971",
     badge: "Estructural y proximidad",
     tier: "Internacional",
-    image: "/images/productos/casco-bombero-mexico-certificado.avif",
+    image: "/images/productos/casco-bombero-cairns-660c-metro.avif",
+    imageAlt: "Casco de bombero Cairns 660C Metro amarillo de perfil, con careta transparente y cubrenuca naranja",
+    galeria: [
+      { src: "/images/productos/casco-bombero-cairns-660c-metro-taller.avif", alt: "Casco Cairns 660C Metro sobre un banco de taller" },
+      { src: "/images/productos/casco-bombero-mexico-certificado.avif", alt: "Bombero de frente con casco rojo, careta y lámpara lateral", referencia: true },
+    ],
     href: "/productos/cascos-nfpa/cairns-660c",
     specs: {
       norma: "NFPA 1971",
