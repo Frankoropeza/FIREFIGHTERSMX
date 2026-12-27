@@ -2329,7 +2329,12 @@ export const featuredProducts: Product[] = [
     brand: "Hurst",
     norm: "NFPA A8/B9/C8/D9/E9/F5",
     badge: "Jaws of Life®",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/cizalla-rescate-hurst-s-789-e3.avif",
+    imageAlt: "Cizalla de rescate Hurst S 789 E3 abierta, con cuerpo plateado, motor azul y batería blanca",
+    galeria: [
+      { src: "/images/productos/cizalla-rescate-hurst-s-789-e3-taller.avif", alt: "Cizalla Hurst S 789 E3 sobre un banco de trabajo de acero" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/hurst-edraulic-cizalla",
     tier: "Internacional",
     highlight: true,
@@ -2352,7 +2357,12 @@ export const featuredProducts: Product[] = [
     description: "Separador Jaws of Life® de la línea eDRAULIC E3 Connect a batería.",
     category: "Herramientas Rescate",
     brand: "Hurst",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/separador-rescate-hurst-sp-555-e3.avif",
+    imageAlt: "Separador de rescate Hurst SP 555 E3 con los brazos abiertos y puntas dentadas",
+    galeria: [
+      { src: "/images/productos/separador-rescate-hurst-sp-555-e3-taller.avif", alt: "Separador Hurst SP 555 E3 apoyado en un banco de taller" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/hurst-edraulic-separador",
     tier: "Internacional",
     specs: {
@@ -2375,7 +2385,12 @@ export const featuredProducts: Product[] = [
     brand: "Hurst",
     norm: "NFPA A7/B8/C7/D8/E7/F4",
     badge: "Versátil · 2 en 1",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/herramienta-combinada-hurst-sc-358-e3.avif",
+    imageAlt: "Herramienta combinada Hurst SC 358 E3 con hojas dentadas abiertas y protectores azules",
+    galeria: [
+      { src: "/images/productos/herramienta-combinada-hurst-sc-358-e3-taller.avif", alt: "Herramienta combinada Hurst SC 358 E3 sobre un banco de trabajo de acero" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/hurst-edraulic-combinada",
     tier: "Internacional",
     specs: {
@@ -2397,7 +2412,12 @@ export const featuredProducts: Product[] = [
     description: "Ariete Jaws of Life® de la línea eDRAULIC E3 Connect a batería.",
     category: "Herramientas Rescate",
     brand: "Hurst",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/ariete-rescate-hurst-r-521-e3.avif",
+    imageAlt: "Ariete de rescate Hurst R 521 E3 azul, con vástago telescópico de dos etapas",
+    galeria: [
+      { src: "/images/productos/ariete-rescate-hurst-r-521-e3-taller.avif", alt: "Ariete Hurst R 521 E3 apoyado en un banco de taller" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/hurst-edraulic-ariete",
     tier: "Internacional",
     specs: {
@@ -2421,7 +2441,12 @@ export const featuredProducts: Product[] = [
     brand: "Weber Rescue",
     norm: "EN 13204:2025 · F-CU2-187K",
     badge: "Ingeniería alemana",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/cizalla-rescate-weber-rsc-190.avif",
+    imageAlt: "Cizalla de rescate Weber RSC 190 E-FORCE3 negra, con las hojas curvas abiertas",
+    galeria: [
+      { src: "/images/productos/cizalla-rescate-weber-rsc-190-taller.avif", alt: "Cizalla Weber RSC 190 E-FORCE3 sobre un banco de trabajo de acero" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/weber-eforce-cizalla",
     tier: "Internacional",
     highlight: true,
@@ -2444,7 +2469,12 @@ export const featuredProducts: Product[] = [
     description: "Separador Weber Rescue de la generación E-FORCE3.",
     category: "Herramientas Rescate",
     brand: "Weber Rescue",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/separador-rescate-weber-sp-54-as.avif",
+    imageAlt: "Separador de rescate Weber SP 54 AS E-FORCE3 cerrado, con puntas doradas y asa en aro",
+    galeria: [
+      { src: "/images/productos/separador-rescate-weber-sp-54-as-taller.avif", alt: "Separador Weber SP 54 AS E-FORCE3 sobre un banco de taller" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/weber-eforce-separador",
     tier: "Internacional",
     specs: {
@@ -2467,7 +2497,12 @@ export const featuredProducts: Product[] = [
     category: "Herramientas Rescate",
     brand: "Weber Rescue",
     badge: "Versátil · 2 en 1",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/herramienta-combinada-weber-sps-400-mk2.avif",
+    imageAlt: "Herramienta combinada Weber SPS 400 MK2 E-FORCE3 cerrada, con brazos calados",
+    galeria: [
+      { src: "/images/productos/herramienta-combinada-weber-sps-400-mk2-taller.avif", alt: "Herramienta combinada Weber SPS 400 MK2 E-FORCE3 sobre un banco de trabajo de acero" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/weber-eforce-combinada",
     tier: "Internacional",
     specs: {
@@ -2488,7 +2523,12 @@ export const featuredProducts: Product[] = [
     description: "Ariete Weber Rescue de la generación E-FORCE3.",
     category: "Herramientas Rescate",
     brand: "Weber Rescue",
-    image: "/images/categorias/herramientas-rescate.avif",
+    image: "/images/productos/ariete-rescate-weber-rzt-2-1360.avif",
+    imageAlt: "Ariete telescópico Weber RZT 2-1360 E-FORCE3 con el vástago plateado extendido",
+    galeria: [
+      { src: "/images/productos/ariete-rescate-weber-rzt-2-1360-taller.avif", alt: "Ariete Weber RZT 2-1360 E-FORCE3 apoyado en un banco de taller" },
+      { src: "/images/categorias/herramientas-rescate.avif", alt: "Separador, cizalla y ariete de rescate sobre una lona roja, frente a un auto chocado", referencia: true },
+    ],
     href: "/productos/herramientas-rescate/weber-eforce-ariete",
     tier: "Internacional",
     specs: {
