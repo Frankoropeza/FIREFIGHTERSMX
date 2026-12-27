@@ -31,9 +31,9 @@ export const productosMangueras: Product[] = [
       { src: '/images/productos/manguera-contra-incendio-dixon-a515-taller.avif', alt: 'Manguera Dixon A515 de cubierta sencilla enrollada sobre piso de concreto' },
       { src: '/images/productos/tipos/manguera-contra-incendio.avif', alt: 'Mangueras contra incendio rojas enrolladas, con cople de latón', referencia: true },
     ],
-    intro: 'La A515100RBF es una manguera plana de cubierta sencilla: tejido de poliéster blanco por fuera y forro de poliuretano por dentro. Mide 100 pies (30 m) y llega con coples de latón de 1½ pulgadas en rosca NST, lista para conectar.',
-    specs: { dimensiones: '1½ in × 100 ft (38 mm × 30 m)', material: 'Poliéster con forro de poliuretano', presion: 'Trabajo 225 psi · prueba de servicio 250 psi · prueba 500 psi', configuracion: 'Coples de latón NST (NH)', peso: '19.45 lb (8.8 kg)' },
-    features: ['Cubierta sencilla de poliéster', 'Forro de poliuretano', 'Coples de latón con orejas'],
+    intro: 'La A515100RBF es una manguera plana de cubierta sencilla: tejido de poliéster blanco por fuera y forro de hule EPDM por dentro. Mide 100 pies (30 m) y llega con coples de latón de 1½ pulgadas en rosca NST, lista para conectar.',
+    specs: { dimensiones: '1½ in × 100 ft (38 mm × 30 m)', material: 'Poliéster con forro de hule EPDM', presion: 'Trabajo 225 psi · prueba de servicio 250 psi · prueba 500 psi', configuracion: 'Coples de latón NST (NH)', peso: '19.45 lb (8.8 kg)' },
+    features: ['Cubierta sencilla de poliéster', 'Forro de hule EPDM', 'Coples de latón con orejas'],
     seleccion: [
       'La cubierta sencilla pesa poco y ocupa menos espacio al doblarse o enrollarse. Funciona bien donde la manguera pasa la mayor parte del tiempo guardada y se usa en una emergencia o en una práctica. Para arrastre frecuente sobre pavimento conviene comparar con una manguera de doble cubierta o con cubierta de nitrilo.',
       'Las tres presiones publicadas no son intercambiables. La de trabajo es el límite de uso normal; la prueba de servicio es la que se aplica en la revisión anual; la de prueba la realiza el fabricante. Dixon ofrece manguera listada por UL sobre pedido, así que el listado debe pedirse por escrito si tu proyecto lo exige.',
@@ -45,7 +45,7 @@ export const productosMangueras: Product[] = [
       { q: '¿Incluye los coples?', a: 'Sí. Se suministra con coples de latón de 1½ pulgadas en rosca NST (NH).' },
       { q: '¿Tiene listado UL?', a: 'Dixon ofrece manguera listada por UL sobre pedido. Debe solicitarse desde la cotización.' },
     ],
-    fuentes: dixon('manguera de poliéster de cubierta sencilla A515100RBF', 'es/productos/manguera-de-poliester-de-cubierta-sencilla-500/a515100rbf'),
+    fuentes: dixon('manguera de poliéster de cubierta sencilla A515100RBF', 'es/productos/manguera-de-poliester-de-cubierta-sencilla-500/a515100rbf').concat({ titulo: 'Dixon — catálogo Dixon Fire 2025, página 4', url: 'https://dixonvalve.com/sites/default/files/documents/dixon-fire-2025-cxs-full.pdf' }),
   }),
   ficha({
     slug: 'manguera-dixon-doble-cubierta-800',
