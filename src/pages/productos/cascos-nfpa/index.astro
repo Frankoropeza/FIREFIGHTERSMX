@@ -4,6 +4,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import RelatedLinks from '@components/common/RelatedLinks.astro';
 import ProductCard from '@components/products/ProductCard.astro';
+import DocumentosEntrega from '@components/products/DocumentosEntrega.astro';
 import { categories } from '@data/categories';
 import { featuredProducts } from '@data/products';
 import { SITE, whatsappUrl, CANAL_CONTACTO } from '@config/site';
@@ -69,8 +70,8 @@ const razones = [
   { t: 'Tres marcas líderes mundiales',
     d: 'MSA Gallet (fibra de vidrio europeo), Bullard (composite americano) y Cairns (cuero/composite icónico) — las tres referencias internacionales de cascos estructurales NFPA, disponibles con un solo distribuidor en México.',
   },
-  { t: 'Certificación verificable por número de serie',
-    d: 'Cada casco incluye etiqueta de trazabilidad con número de serie, lote de fabricación y laboratorio acreditado. Documentación lista para auditorías NFPA 1850, licitaciones públicas y procesos de acreditación institucional.',
+  { t: 'Trazabilidad por número de serie',
+    d: 'Cada casco lleva etiqueta con número de serie y lote. Si está certificado, también identifica al organismo que lo certificó. Documentación lista para auditorías NFPA 1850, licitaciones públicas y procesos de acreditación institucional.',
   },
   { t: 'Configuración completa para tu operación',
     d: 'Asesoramos la configuración exacta: visor o goggles, lámpara integrada, soporte para cámara térmica, módulo de comunicación y barboquejo. Todo original de fábrica para conservar la certificación vigente.',
@@ -116,7 +117,7 @@ const faqs = [
   },
   {
     q: '¿Entregan ficha técnica y certificado para licitación pública?',
-    a: 'Sí. Cada casco incluye el certificado de conformidad del fabricante, la ficha técnica con número de modelo y lote, y el reporte del laboratorio acreditado. Para concursos públicos (CompraNet, IMSS, Pemex, gobiernos estatales) generamos el manifiesto de cumplimiento de norma por partida, con identificación del estándar exacto (NFPA 1970-2018 o NFPA 1977-2021).',
+    a: 'Sí. Entregamos la ficha técnica con número de modelo y lote, y el certificado que corresponda al modelo. Dinos qué documento pide tu convocatoria y lo confirmamos antes de cotizar. Para concursos públicos (CompraNet, IMSS, Pemex, gobiernos estatales) generamos el manifiesto de cumplimiento de norma por partida, con identificación del estándar exacto (NFPA 1970 para uso estructural o NFPA 1950 para uso forestal).',
   },
 ];
 
@@ -680,6 +681,8 @@ const otrasCategorias = categories.filter((c) => c.slug !== 'cascos-nfpa').slice
   </section>
 
   {/* ══ CTA BAND ════════════════════════════════════════════════════════ */}
+  <DocumentosEntrega />
+
   <section style="background:var(--c-accent);padding-block:4rem" aria-label="Cotizar cascos para bomberos">
     <div class="container-site">
       <div class="flex flex-col lg:flex-row items-center justify-between gap-8">

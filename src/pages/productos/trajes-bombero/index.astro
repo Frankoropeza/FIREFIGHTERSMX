@@ -4,6 +4,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import RelatedLinks from '@components/common/RelatedLinks.astro';
 import ProductCard from '@components/products/ProductCard.astro';
+import DocumentosEntrega from '@components/products/DocumentosEntrega.astro';
 import { trajesBombero, categories } from '@data/categories';
 import { featuredProducts } from '@data/products';
 import { SITE, whatsappUrl, CANAL_CONTACTO } from '@config/site';
@@ -185,8 +186,8 @@ const razones = [
   { t: 'Cinco marcas, internacional y nacional',
     d: 'Globe Manufacturing (MSA Safety), Lion Apparel, Honeywell Morning Pride y Fire-Dex, más Sköld Safety, fabricante mexicano con oficina en Monterrey. Distribuidor autorizado con un solo expediente para todo el EPP.',
   },
-  { t: 'Certificación verificable por número de serie',
-    d: 'Cada traje incluye etiqueta de trazabilidad con número de serie, lote y laboratorio acreditado. Documentación lista para auditorías NFPA 1850, licitaciones públicas y procesos de acreditación institucional.',
+  { t: 'Trazabilidad por número de serie',
+    d: 'Cada traje lleva etiqueta con número de serie y lote. Si está certificado, también identifica al organismo que lo certificó. Documentación lista para auditorías NFPA 1850, licitaciones públicas y procesos de acreditación institucional.',
   },
   { t: 'Tallas S–4XL con asesoría de ajuste',
     d: 'Stock permanente en CDMX con entrega en 24–48 h. Para pedidos por volumen ofrecemos configuraciones a medida y asesoría de tallaje. El traje mal ajustado es tan peligroso como el traje sin certificar.',
@@ -792,13 +793,15 @@ const razones = [
   </section>
 
   <!-- CTA Band -->
+  <DocumentosEntrega />
+
   <section style="background:var(--c-accent);padding-block:4rem" aria-label="Cotizar trajes para bomberos">
     <div class="container-site">
       <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
         <div>
           <p class="text-xs font-display font-bold uppercase tracking-[0.2em] mb-3" style="color:rgba(255,255,255,0.65)">Globe · Lion · Honeywell · Fire-Dex · Sköld · Stock CDMX</p>
           <h2 class="font-display font-bold" style="color:#FFFFFF;font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.05">
-            Certificado NFPA 1970.<br/>Entrega en 48 h.
+            Tu traje, con su norma.<br/>Entrega en 48 h.
           </h2>
         </div>
         <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 w-full sm:w-auto min-w-0">

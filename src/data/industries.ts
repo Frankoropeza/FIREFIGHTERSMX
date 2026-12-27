@@ -56,7 +56,7 @@ export const industries: Industry[] = [
       title: 'Equipa a tu cuerpo de bomberos',
       highlight: 'con respaldo de fábrica',
       paragraphs: [
-        'Un cuerpo de bomberos no compra equipo: invierte presupuesto público en la seguridad de su gente. Por eso cada partida que entregamos lleva certificado de laboratorio acreditado, número de serie verificable y carta de fabricante — la documentación que el órgano fiscalizador y el ayuntamiento pueden auditar.',
+        'Un cuerpo de bomberos no compra equipo: invierte presupuesto público en la seguridad de su gente. Por eso cada partida que entregamos lleva número de serie verificable, ficha técnica y el certificado que corresponde al modelo — la documentación que el órgano fiscalizador y el ayuntamiento pueden auditar.',
         'Armamos programas de equipamiento por etapas: primero EPP estructural completo, después aire autónomo y herramientas de rescate, con capacitación NFPA 1001 incluida para que la inversión se traduzca en capacidad operativa real.',
       ],
       subsections: [

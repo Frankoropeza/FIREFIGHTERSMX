@@ -47,7 +47,7 @@ export const trajesBombero: Category = {
   norm: 'NFPA 1970 · 1950',
   description: 'Trajes estructurales, de proximidad y forestales certificados NFPA 1970 y 1950 en México: Globe, Lion, Morning Pride, Fire-Dex y Sköld, con entrega en 32 estados.',
   intro: [
-    'Trajes de combate estructural de 3 capas, trajes aluminizados de proximidad para ARFF y trajes forestales ligeros — todos certificados por laboratorio acreditado bajo NFPA 1970 o NFPA 1950, con número de serie verificable con fábrica.',
+    'Trajes de combate estructural de 3 capas, trajes aluminizados de proximidad para ARFF y trajes forestales ligeros. Cada ficha indica la norma del modelo y si tiene certificación de un organismo externo o equivalencia declarada por el fabricante.',
     'Distribuimos Globe (MSA), Lion, Morning Pride, Fire-Dex y la mexicana Sköld, con stock permanente en CDMX. Cada conjunto incluye ficha técnica para licitación, asesoría de tallaje y acceso al programa de inspección y mantenimiento NFPA 1850.',
   ],
   items: [
@@ -61,7 +61,7 @@ export const trajesBombero: Category = {
     title: 'Trajes para Bomberos certificados',
     highlight: 'NFPA 1970 y NFPA 1950',
     paragraphs: [
-      'El traje estructural es la última barrera entre el bombero y el fuego. Distribuimos conjuntos completos —chaquetón y pantalón— certificados por laboratorio acreditado bajo NFPA 1970 (la norma que desde 2024 absorbió a la NFPA 1971), con número de serie verificable con fábrica y ficha técnica lista para licitación o auditoría STPS.',
+      'El traje estructural es la última barrera entre el bombero y el fuego. Distribuimos conjuntos completos —chaquetón y pantalón— para combate estructural, donde la norma vigente es la NFPA 1970 (que desde 2024 absorbió a la NFPA 1971), con número de serie verificable con fábrica y ficha técnica lista para licitación o auditoría STPS.',
       'Manejamos Globe, Lion, Morning Pride, Fire-Dex y Sköld, con stock permanente de las configuraciones más demandadas y entrega en 24–48 horas en CDMX. Cada compra incluye asesoría de tallaje y el programa de inspección y mantenimiento conforme a NFPA 1850.',
     ],
     subsections: [
@@ -410,7 +410,7 @@ export const categories: Category[] = [
     norm: 'NFPA 1970 · 1950',
     description: 'Cascos para bomberos certificados NFPA 1970 y 1950 en México: MSA Gallet, Bullard y Cairns. Estructurales, forestales y de rescate. Cotización en 24 h.',
     intro: [
-      'El casco es la primera línea de protección craneal en combate estructural. Todos los modelos que distribuimos están certificados bajo NFPA 1970 (estructural) o NFPA 1950 (forestal) por laboratorios acreditados, con número de serie verificable con fábrica.',
+      'El casco es la primera línea de protección craneal en combate estructural. La norma vigente es la NFPA 1970 para uso estructural y la NFPA 1950 para uso forestal. Cada ficha indica la norma del modelo; el certificado se confirma con el número de parte.',
       'Manejamos configuraciones con protector facial integrado, goggles, lámparas y soportes para cámara térmica. Stock permanente de los modelos más demandados con entrega en 24–48 h en CDMX.',
     ],
     items: [
@@ -424,7 +424,7 @@ export const categories: Category[] = [
       title: 'Cascos para Bomberos certificados',
       highlight: 'NFPA 1970 y NFPA 1950',
       paragraphs: [
-        'El casco protege contra impacto, penetración, calor radiante y descarga eléctrica — y la NFPA 1970 exige que cada componente lo demuestre en laboratorio acreditado. Distribuimos MSA Gallet, Bullard y Cairns con certificado de conformidad, número de serie verificable y ficha técnica lista para licitación.',
+        'El casco protege contra impacto, penetración, calor radiante y descarga eléctrica — y la NFPA 1970 exige que cada componente lo demuestre en laboratorio acreditado. Distribuimos MSA Gallet, Bullard y Cairns con número de serie verificable, ficha técnica y el certificado que corresponda al modelo.',
         'Te asesoramos en la configuración correcta según tu operación: protector facial o goggles, lámpara integrada, soporte para cámara térmica y protección nucal. Stock permanente de los modelos más demandados con entrega en 24–48 horas en CDMX.',
       ],
       subsections: [
