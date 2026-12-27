@@ -748,7 +748,7 @@ const seoDesc = metaCerrada(product.description, [
                       alt={img.alt}
                       width="1200" height="750"
                       loading={i === 0 ? 'eager' : 'lazy'}
-                      fetchpriority={i === 0 ? 'high' : 'auto'}
+                      fetchpriority={i === 0 ? 'high' : undefined}
                       decoding="async"
                       class="w-full block"
                       style={`aspect-ratio:${i === 0 ? '16/10' : '4/3'};object-fit:cover;object-position:center`}
