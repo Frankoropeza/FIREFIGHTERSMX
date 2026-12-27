@@ -2022,6 +2022,12 @@ export const featuredProducts: Product[] = [
   /* ── Bullard adicionales ──────────────────────────────────────────────────── */
   {
     slug: "casco-bullard-usrx",
+    image: "/images/productos/casco-rescate-bullard-usrx.avif",
+    imageAlt: "Casco de rescate Bullard USRX azul, con goggles y cubrenuca",
+    galeria: [
+      { src: "/images/productos/casco-rescate-bullard-usrx-taller.avif", alt: "Casco Bullard USRX azul con goggles sobre una mesa metálica" },
+      { src: "/images/productos/casco-puesto-equipado.avif", alt: "Bombero con casco y equipo de protección", referencia: true },
+    ],
     title: "Casco Bullard USRX",
     description: "Casco estructural moderno Bullard con carcasa termoplástica y certificación NFPA 1971.",
     category: "Cascos NFPA",
@@ -2029,7 +2035,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971",
     badge: "Estructural moderno",
     tier: "Internacional",
-    image: "/images/productos/casco-puesto-equipado.avif",
     href: "/productos/cascos-nfpa/bullard-usrx",
     specs: {
       norma: "NFPA 1971",
@@ -2050,6 +2055,12 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "casco-bullard-wildfire",
+    image: "/images/productos/casco-forestal-bullard-fh911c.avif",
+    imageAlt: "Casco forestal Bullard Wildfire FH911C rojo, con barboquejo y franjas reflejantes",
+    galeria: [
+      { src: "/images/productos/casco-forestal-bullard-fh911c-taller.avif", alt: "Casco forestal Bullard FH911C rojo sobre una mesa metálica" },
+      { src: "/images/productos/tipos/casco-forestal-rescate.avif", alt: "Casco ventilado para rescate y trabajo forestal", referencia: true },
+    ],
     title: "Casco Bullard Wildfire FH911C",
     description: "Casco forestal Bullard con carcasa termoplástica de alta temperatura.",
     category: "Cascos NFPA",
@@ -2057,7 +2068,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1977 (2022) y ANSI/ISEA Z89.1-2014 (R2019)",
     badge: "Forestal",
     tier: "Internacional",
-    image: "/images/productos/casco-bombero-visor-facial-nfpa-1970.avif",
     href: "/productos/cascos-nfpa/bullard-wildfire",
     specs: {
       norma: "NFPA 1977 (2022) y ANSI/ISEA Z89.1-2014 (R2019)",
@@ -2078,6 +2088,12 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "casco-bullard-fx",
+    image: "/images/productos/casco-bombero-bullard-fx.avif",
+    imageAlt: "Casco de bombero Bullard FX rojo, con visor, cubrenuca y franjas reflejantes",
+    galeria: [
+      { src: "/images/productos/casco-bombero-bullard-fx-taller.avif", alt: "Casco Bullard FX rojo sobre una mesa metálica" },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
+    ],
     title: "Casco Bullard FX Series",
     description: "Casco estructural moderno Bullard con shell exterior de fibra de vidrio.",
     category: "Cascos NFPA",
@@ -2085,7 +2101,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1970 (2025)",
     badge: "Estructural moderno",
     tier: "Internacional",
-    image: "/images/productos/casco-commercial-nfpa.avif",
     href: "/productos/cascos-nfpa/bullard-fx",
     specs: {
       norma: "NFPA 1970 (2025)",
@@ -2106,6 +2121,12 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "casco-bullard-px",
+    image: "/images/productos/casco-bombero-bullard-px.avif",
+    imageAlt: "Casco de bombero Bullard PX amarillo, con visor, cubrenuca y franjas reflejantes",
+    galeria: [
+      { src: "/images/productos/casco-bombero-bullard-px-taller.avif", alt: "Casco Bullard PX amarillo sobre una mesa metálica" },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
+    ],
     title: "Casco Bullard PX Series",
     description: "Casco estructural moderno Bullard fabricado en termoplástico de alta temperatura.",
     category: "Cascos NFPA",
@@ -2113,7 +2134,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1970 (2025)",
     badge: "Estructural moderno",
     tier: "Internacional",
-    image: "/images/productos/casco-msa-studio-lateral.avif",
     href: "/productos/cascos-nfpa/bullard-px",
     specs: {
       norma: "NFPA 1970 (2025)",
@@ -2134,6 +2154,12 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "casco-bullard-lt",
+    image: "/images/productos/casco-bombero-bullard-lt.avif",
+    imageAlt: "Casco de bombero Bullard LT negro, con visor, cubrenuca y franjas reflejantes",
+    galeria: [
+      { src: "/images/productos/casco-bombero-bullard-lt-taller.avif", alt: "Casco Bullard LT negro sobre una mesa metálica" },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
+    ],
     title: "Casco Bullard LT Series",
     description: "Casco Bullard fabricado en termoplástico y certificado NFPA 1970 (2025).",
     category: "Cascos NFPA",
@@ -2141,7 +2167,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1970 (2025)",
     badge: "Termoplástico",
     tier: "Internacional",
-    image: "/images/productos/casco-bombero-foto-profesional.avif",
     href: "/productos/cascos-nfpa/bullard-lt",
     specs: {
       norma: "NFPA 1970 (2025)",
@@ -2322,12 +2347,17 @@ export const featuredProducts: Product[] = [
   /* ── Herramientas de Rescate — Holmatro (4 herramientas) ─────────────────── */
   {
     slug: "holmatro-pentheon-cizalla",
+    image: "/images/productos/cizalla-rescate-holmatro-pcu50.avif",
+    imageAlt: "Cizalla de rescate Holmatro Pentheon PCU50 a batería, con cuchillas curvas y anillo naranja",
+    galeria: [
+      { src: "/images/productos/cizalla-rescate-holmatro-pcu50-taller.avif", alt: "Cizalla Holmatro Pentheon PCU50 sobre una mesa de taller" },
+      { src: "/images/productos/tipos/cizalla-rescate.avif", alt: "Cizalla de rescate a batería", referencia: true },
+    ],
     title: "Cizalla Holmatro Pentheon PCU50",
     description: "Cizalla de excarcelación a batería de la línea Holmatro Pentheon.",
     category: "Herramientas Rescate",
     brand: "Holmatro",
     badge: "Búsqueda y rescate",
-    image: "/images/categorias/herramientas-rescate.avif",
     href: "/productos/herramientas-rescate/holmatro-pentheon-cizalla",
     tier: "Internacional",
     highlight: true,
@@ -2345,11 +2375,16 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "holmatro-pentheon-separador",
+    image: "/images/productos/separador-rescate-holmatro-psp50.avif",
+    imageAlt: "Separador de rescate Holmatro Pentheon PSP50 a batería, con brazos plateados y puntas dentadas",
+    galeria: [
+      { src: "/images/productos/separador-rescate-holmatro-psp50-taller.avif", alt: "Separador Holmatro Pentheon PSP50 sobre una mesa de taller" },
+      { src: "/images/productos/tipos/separador-rescate.avif", alt: "Separador de rescate a batería", referencia: true },
+    ],
     title: "Separador Holmatro Pentheon PSP50",
     description: "Separador hidráulico a batería de la línea Holmatro Pentheon para apertura y empuje.",
     category: "Herramientas Rescate",
     brand: "Holmatro",
-    image: "/images/categorias/herramientas-rescate.avif",
     href: "/productos/herramientas-rescate/holmatro-pentheon-separador",
     tier: "Internacional",
     specs: {
@@ -2367,12 +2402,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "holmatro-pentheon-combinada",
+    image: "/images/productos/combinada-rescate-holmatro-pct50.avif",
+    imageAlt: "Herramienta combinada de rescate Holmatro Pentheon PCT50 a batería",
+    galeria: [
+      { src: "/images/productos/combinada-rescate-holmatro-pct50-taller.avif", alt: "Herramienta combinada Holmatro Pentheon PCT50 sobre una mesa de taller" },
+      { src: "/images/productos/tipos/combinada-rescate.avif", alt: "Herramienta combinada de rescate a batería", referencia: true },
+    ],
     title: "Herramienta Combinada Holmatro Pentheon PCT50",
     description: "Herramienta combinada a batería de la línea Holmatro Pentheon.",
     category: "Herramientas Rescate",
     brand: "Holmatro",
     badge: "Versátil · 2 en 1",
-    image: "/images/categorias/herramientas-rescate.avif",
     href: "/productos/herramientas-rescate/holmatro-pentheon-combinada",
     tier: "Internacional",
     specs: {
@@ -2388,11 +2428,16 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "holmatro-pentheon-ariete",
+    image: "/images/productos/ariete-rescate-holmatro-pra50.avif",
+    imageAlt: "Ariete de rescate Holmatro Pentheon PRA50 a batería, con cilindro naranja",
+    galeria: [
+      { src: "/images/productos/ariete-rescate-holmatro-pra50-taller.avif", alt: "Ariete Holmatro Pentheon PRA50 acostado sobre una mesa de taller" },
+      { src: "/images/productos/tipos/ariete-rescate.avif", alt: "Ariete de rescate a batería", referencia: true },
+    ],
     title: "Ariete Holmatro Pentheon PRA50",
     description: "Ariete a batería de la línea Holmatro Pentheon para empuje y creación de espacio.",
     category: "Herramientas Rescate",
     brand: "Holmatro",
-    image: "/images/categorias/herramientas-rescate.avif",
     href: "/productos/herramientas-rescate/holmatro-pentheon-ariete",
     tier: "Internacional",
     specs: {
