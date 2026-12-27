@@ -15,8 +15,12 @@ export interface Product {
   mpn?: string;
   badge?: string;
   image?: string;
-  /** Fotografías adicionales DEL MISMO MODELO (nunca de otros modelos). */
-  galeria?: string[];
+  /** Texto alternativo de `image`: lo que se ve. Si falta, se usa el título. */
+  imageAlt?: string;
+  /** Imágenes adicionales de la ficha. Las del modelo llevan su descripción en `alt`;
+   *  la genérica del tipo de equipo se marca con `referencia` y no entra en el
+   *  sitemap de imágenes ni en los datos estructurados. */
+  galeria?: { src: string; alt: string; referencia?: boolean }[];
   href: string;
   /** Tier de mercado, e.g. "Internacional" */
   tier?: string;

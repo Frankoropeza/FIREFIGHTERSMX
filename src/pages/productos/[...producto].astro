@@ -1,5 +1,5 @@
 ---
-import { imgAttrs, SIZES } from '@lib/img';
+import { imgAttrs, medidas, SIZES } from '@lib/img';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import { featuredProducts, fabricanteDe, type Product } from '@data/products';
@@ -389,7 +389,7 @@ const muestraAplicaciones = !product.suppressDefaultClaims || Boolean(product.se
    categoría o la comparte con otras fichas, se rotula como imagen de
    referencia y su alt no la presenta como foto del modelo. Nunca se muestran
    fotos de otros modelos en la galería (auditoría del catálogo 2026-09-28). */
-type GalleryImg = { src: string; alt: string };
+type GalleryImg = { src: string; alt: string; referencia?: boolean };
 const catSlug = categoryPath.split('/')[2] ?? '';
 const imagenCategoria = [`/images/categorias/${catSlug}.avif`, `/images/catalogo/${catSlug}.avif`]
   .find((src) => existsSync(join(process.cwd(), 'public', src)));
@@ -404,10 +404,14 @@ const nombreCategoria: Record<string, string> = {
 };
 const galleryImages: GalleryImg[] = [
   ...(imagenPrincipal
-    ? [{ src: imagenPrincipal, alt: imagenEsReferencia ? (nombreCategoria[product.category] ?? product.category) : product.title }]
+    ? [{ src: imagenPrincipal, alt: imagenEsReferencia ? (nombreCategoria[product.category] ?? product.category) : (product.imageAlt ?? product.title), referencia: imagenEsReferencia }]
     : []),
-  ...(product.galeria ?? []).map((src, i) => ({ src, alt: `${product.title} — vista ${i + 2}` })),
+  ...(product.galeria ?? []),
 ];
+/* Sólo las imágenes del modelo van a datos estructurados y al sitemap de imágenes. */
+const imagenesDelModelo = galleryImages.filter((img) => !img.referencia);
+/* Las miniaturas llenan la fila: 2 columnas con dos, 3 con tres o más. */
+const columnasGaleria = galleryImages.length === 3 ? 'grid-cols-2' : 'grid-cols-3';
 
 /* ── Sidebar: productos de la misma marca ──────────────────────────────── */
 const sidebarBrandProds = featuredProducts
@@ -590,6 +594,11 @@ const productSchema = {
   inLanguage: 'es-MX',
   isPartOf: { '@id': `${SITE.url}/#website` },
   ...(product.image && !imagenEsReferencia ? { primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE.url}${product.image}` } } : {}),
+  ...(imagenesDelModelo.length > 1 ? {
+    image: imagenesDelModelo.map((img) => ({
+      '@type': 'ImageObject', contentUrl: `${SITE.url}${img.src}`, url: `${SITE.url}${img.src}`, caption: img.alt, ...medidas(img.src),
+    })),
+  } : {}),
   publisher: { '@id': `${SITE.url}/#business` },
 };
 
@@ -763,7 +772,7 @@ const seoDesc = metaCerrada(product.description, [
           {/* Imagen del modelo (y galería sólo si hay más fotos del MISMO modelo) */}
           {galleryImages.length > 0 && (
             <figure class="m-0">
-              <div class={galleryImages.length > 1 ? 'grid grid-cols-3 gap-1.5' : ''} aria-label={`Imágenes de ${product.title}`}>
+              <div class={galleryImages.length > 1 ? `grid ${columnasGaleria} gap-1.5` : ''} aria-label={`Imágenes de ${product.title}`}>
                 {galleryImages.map((img, i) => (
                   <div class="overflow-hidden relative"
                        style={`background:var(--c-bg-alt);border:1px solid var(--c-line);${galleryImages.length > 1 && i === 0 ? 'grid-column:1 / -1;' : ''}`}>
@@ -771,12 +780,13 @@ const seoDesc = metaCerrada(product.description, [
                       src={img.src}
                       {...imgAttrs(img.src, i === 0 ? SIZES.hero : SIZES.gal)}
                       alt={img.alt}
-                      width="1200" height="750"
+                      {...medidas(img.src)}
+                      data-img-pagina={img.referencia ? undefined : ''}
                       loading={i === 0 ? 'eager' : 'lazy'}
                       fetchpriority={i === 0 ? 'high' : undefined}
                       decoding="async"
                       class="w-full block"
-                      style={`aspect-ratio:${i === 0 ? '16/10' : '4/3'};object-fit:cover;object-position:center`}
+                      style="aspect-ratio:16/10;object-fit:cover;object-position:center"
                     />
                     {i === 0 && product.badge && (
                       <div class="absolute top-2 left-2 pointer-events-none">

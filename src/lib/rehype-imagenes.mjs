@@ -54,6 +54,7 @@ export default function rehypeImagenes() {
           p.sizes = SIZES;
         }
       }
+      p.dataImgPagina = '';
       p.loading ??= 'lazy';
       p.decoding ??= 'async';
     });

@@ -12,24 +12,25 @@ import { join } from 'node:path';
 
 const PUBLIC = join(process.cwd(), 'public');
 const VARIANTES = [480, 768] as const;
-const anchoCache = new Map<string, number>();
+const dimCache = new Map<string, { w: number; h: number }>();
 const setCache = new Map<string, string | undefined>();
 
-/** Ancho real del AVIF leyendo el box `ispe` de la cabecera (sin decodificar). */
-function anchoAvif(ruta: string): number {
-  const hit = anchoCache.get(ruta);
+/** Medidas reales del AVIF leyendo el box `ispe` de la cabecera (sin decodificar). */
+function medidasAvif(ruta: string): { w: number; h: number } {
+  const hit = dimCache.get(ruta);
   if (hit !== undefined) return hit;
-  let w = 0;
+  let w = 0, h = 0;
   try {
     const fd = openSync(ruta, 'r');
     const buf = Buffer.alloc(4096);
     const n = readSync(fd, buf, 0, buf.length, 0);
     closeSync(fd);
     const i = buf.subarray(0, n).indexOf('ispe');
-    if (i > 0) w = buf.readUInt32BE(i + 8);
+    if (i > 0) { w = buf.readUInt32BE(i + 8); h = buf.readUInt32BE(i + 12); }
   } catch {}
-  anchoCache.set(ruta, w);
-  return w;
+  const d = { w, h };
+  dimCache.set(ruta, d);
+  return d;
 }
 
 const esAvifLocal = (src?: string): src is string =>
@@ -39,7 +40,7 @@ const esAvifLocal = (src?: string): src is string =>
 export function srcset(src?: string): string | undefined {
   if (!esAvifLocal(src)) return undefined;
   if (setCache.has(src)) return setCache.get(src);
-  const original = anchoAvif(join(PUBLIC, src));
+  const original = medidasAvif(join(PUBLIC, src)).w;
   const base = src.slice(0, -'.avif'.length);
   const partes: string[] = [];
   for (const w of VARIANTES) {
@@ -54,6 +55,13 @@ export function srcset(src?: string): string | undefined {
 export function imgAttrs(src: string | undefined, sizes: string): { srcset?: string; sizes?: string } {
   const s = srcset(src);
   return s ? { srcset: s, sizes } : {};
+}
+
+/** `width` y `height` reales de una imagen AVIF local; las de respaldo si no se pueden leer. */
+export function medidas(src: string, respaldo = { width: 1200, height: 750 }): { width: number; height: number } {
+  if (!esAvifLocal(src)) return respaldo;
+  const { w, h } = medidasAvif(join(PUBLIC, src));
+  return w && h ? { width: w, height: h } : respaldo;
 }
 
 /** Valores de `sizes` según el ancho real que ocupa la imagen en cada layout. */

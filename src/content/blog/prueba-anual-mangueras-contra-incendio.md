@@ -42,6 +42,8 @@ Si la leyenda ya no se lee, la guía de VFIS cita como mínimos 300 psi para man
 
 Debe hacerla personal capacitado, con casco y zona acordonada. Usa una bomba o una máquina para probar mangueras; no la red del edificio sin control de presión.
 
+![Manguera contra incendio tendida en línea recta en un patio, con conos a los lados](/images/blog/prueba-manguera-contra-incendio-tendida.avif)
+
 1. **Inspecciona en seco.** Busca cortes, quemaduras, moho, coples golpeados y empaques secos.
 2. **Tiende la línea recta,** sin dobleces. No pases de 300 pies por línea.
 3. **Marca cada cople** con un lápiz o plumón justo donde termina la manguera. La marca muestra si el cople se desliza.
@@ -51,6 +53,8 @@ Debe hacerla personal capacitado, con casco y zona acordonada. Usa una bomba o u
 7. **Sostén la presión** al menos un minuto por cada 100 pies.
 8. **Revisa a distancia.** Camina a 15 pies (4.5 m) del costado de la línea. Nunca te pares sobre ella ni frente a la boquilla.
 9. **Baja la presión, drena y vuelve a ver las marcas** de los coples.
+
+![Línea de plumón sobre la manguera, justo donde termina el cople de latón](/images/blog/marca-cople-prueba-manguera-contra-incendio.avif)
 
 ## Cuándo se retira una manguera
 

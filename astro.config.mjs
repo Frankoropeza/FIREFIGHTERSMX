@@ -82,6 +82,19 @@ const esNoindex = (url) => {
   return /<meta name="robots" content="noindex/.test(readFileSync(f, 'utf8'));
 };
 
+// Sitemap de imágenes: sólo las que la plantilla marca como propias de la página
+// (galería del modelo y cuerpo del artículo), no las de tarjetas ni las genéricas.
+const imagenesDePagina = (url) => {
+  const { pathname, origin } = new URL(url);
+  if (!/^\/(productos|blog)\//.test(pathname)) return [];
+  const f = join(DIST, decodeURIComponent(pathname), 'index.html');
+  if (!existsSync(f)) return [];
+  const srcs = [...readFileSync(f, 'utf8').matchAll(/<img\b[^>]*\bdata-img-pagina\b[^>]*>/g)]
+    .map(([img]) => img.match(/\ssrc="([^"]+)"/)?.[1])
+    .filter(Boolean);
+  return [...new Set(srcs)].map((src) => ({ url: new URL(src, origin).href }));
+};
+
 // Enlaces internos con barra final. Producción sirve /pagina/ y redirige 308
 // /pagina → /pagina/; Ahrefs (2026-09-16) contó 2,482 páginas enlazando a un
 // redirect y 1,153 URLs 3XX, casi todas por `href="/ruta"` sin barra en menús,
@@ -171,6 +184,8 @@ export default defineConfig({
         } else {
           delete item.lastmod;
         }
+        const img = imagenesDePagina(item.url);
+        if (img.length) item.img = img;
         return item;
       },
     }),

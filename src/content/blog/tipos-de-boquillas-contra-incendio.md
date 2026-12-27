@@ -38,6 +38,10 @@ La decisión final depende del agua disponible. Una boquilla de 200 galones por 
 
 Datos tomados de las páginas de cada fabricante el 27 de diciembre de 2026.
 
+![Boquilla de caudal fijo Akron Assault 4863, con banda amarilla y empuñadura de pistola](/images/productos/boquilla-akron-assault-4863.avif)
+
+![Boquilla de caudal ajustable Akron ProVenger 1616, negra y naranja, sobre un banco de taller](/images/productos/boquilla-akron-provenger-1616-taller.avif)
+
 ## Chorro directo o niebla
 
 El **chorro directo** llega más lejos y moja un punto. Sirve para alcanzar la base del fuego desde una posición segura o para remojar material apilado.
@@ -45,6 +49,8 @@ El **chorro directo** llega más lejos y moja un punto. Sirve para alcanzar la b
 La **niebla** reparte el agua en gotas, absorbe calor rápido y crea una barrera entre el operador y la radiación. Pierde alcance y el viento la desvía. En un cuarto cerrado genera vapor, de modo que su uso requiere entrenamiento.
 
 El chorro directo de una boquilla de niebla no es idéntico al de un chiflón liso: el primero sale hueco y el segundo es una columna compacta.
+
+![Chiflón de chorro sólido Akron 2393 con tres puntas apiladas](/images/productos/chiflon-chorro-solido-akron-2393-taller.avif)
 
 ## Cinco preguntas antes de comprar
 

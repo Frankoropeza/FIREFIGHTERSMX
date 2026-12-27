@@ -45,6 +45,8 @@ Que dos piezas giren una o dos vueltas no significa que acoplen. Con presión pu
 4. **Observa la forma.** Si el macho se hace más delgado hacia la punta, es cónico: probablemente NPT.
 5. **Prueba con una pieza conocida,** a mano y sin forzar. Debe entrar completa y suave.
 
+![Calibrador midiendo el diámetro exterior de la rosca macho de un cople de latón](/images/blog/medir-rosca-manguera-contra-incendio.avif)
+
 El diámetro nominal no es la medida de la rosca. Un cople «de 1½» mide por fuera más de 1½ pulgadas, porque el nombre se refiere al paso de la manguera.
 
 ## Qué enviar para pedir un adaptador
@@ -55,6 +57,8 @@ El diámetro nominal no es la medida de la rosca. Un cople «de 1½» mide por f
 - Presión de la red y si el adaptador quedará fijo.
 
 Con eso se elige entre un [adaptador para hidrante](/productos/mangueras-boquillas-conexiones/adaptador-dixon-hidrante-ha/), que maneja seis tipos de rosca, y una conexión Storz.
+
+![Válvula para hidrante con la rosca «2.50 NH» marcada en el cople giratorio](/images/productos/valvula-hidrante-akron-1828.avif)
 
 ## Mejor una sola rosca en toda la planta
 
