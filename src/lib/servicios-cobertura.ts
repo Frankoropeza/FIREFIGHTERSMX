@@ -4,6 +4,8 @@ export const servicios = [
   { name: 'Instalación de sistemas fijos', description: 'Proyecto de protección conforme al estudio de riesgo del inmueble.', href: '/servicios/instalacion-sistemas-ci/' },
   { name: 'Capacitación de brigadas', description: 'Cursos y simulacros según las actividades del personal.', href: '/servicios/capacitacion/' },
   { name: 'Mantenimiento y recarga', description: 'Servicio para sistemas instalados y extintores.', href: '/servicios/mantenimiento/' },
+  { name: 'Recarga de extintores', description: 'Mantenimiento, recarga y prueba hidrostática según la NOM-154-SCFI-2005.', href: '/servicios/recarga-de-extintores/' },
+  { name: 'Mantenimiento de SCBA', description: 'Prueba de flujo, reguladores y cilindros de equipos de respiración autónoma.', href: '/servicios/mantenimiento-scba/' },
 ];
 
 export function servicioSchema(url: string, titulo: string, estado?: string) {

@@ -168,6 +168,8 @@ export const navigation: { main: NavItem[] } = { main: [
     children: [
       { label: "Capacitación Certificada",   href: "/servicios/capacitacion",           description: "NFPA, NOM-002, brigadas" },
       { label: "Mantenimiento y Recarga",    href: "/servicios/mantenimiento",          description: "NFPA 1850, extintores" },
+      { label: "Recarga de Extintores",      href: "/servicios/recarga-de-extintores",  description: "NOM-154, prueba hidrostática" },
+      { label: "Mantenimiento de SCBA",      href: "/servicios/mantenimiento-scba",     description: "Prueba de flujo y cilindros" },
       { label: "Instalación Sistemas CI",    href: "/servicios/instalacion-sistemas-ci",description: "Diseño e instalación" },
       { label: "Auditoría NOM-002",          href: "/servicios/auditoria-seguridad",    description: "Diagnóstico y cumplimiento" },
       { label: "Brigadas Empresariales",     href: "/servicios/brigadas-empresariales", description: "Formación y equipamiento" },

@@ -203,6 +203,8 @@ const specRows: SpecRow[] = product.specs
         alto:    metaDe(k).alto,
       }))
   : [];
+/** La columna «Referencia» sólo se dibuja si alguna fila trae explicación. */
+const hayReferencias = specRows.some((s) => s.explica);
 
 /* ── Hero right col — dos párrafos SEO/marketing ────────────────────── */
 /* Norma certificable: existe, no es «—» y no es una equivalencia declarada ni un equipo industrial */
@@ -527,7 +529,7 @@ const serviciosMap: Record<string, {label: string; href: string; norm: string}[]
   ],
   'Equipos SCBA': [
     { label: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
-    { label: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
+    { label: 'Mantenimiento de SCBA', href: '/servicios/mantenimiento-scba', norm: 'NFPA 1850 · DOT' },
   ],
   'Cámaras Térmicas': [
     { label: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
@@ -538,7 +540,7 @@ const serviciosMap: Record<string, {label: string; href: string; norm: string}[]
     { label: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
   ],
   'Extintores': [
-    { label: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
+    { label: 'Recarga de Extintores', href: '/servicios/recarga-de-extintores', norm: 'NOM-154-SCFI-2005' },
     { label: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
   'Sistemas CI': [
@@ -804,12 +806,12 @@ const seoDesc = metaCerrada(product.description, [
                   <span class="text-2xs font-display font-bold uppercase tracking-widest" style="color:var(--forge-300)">Especificaciones técnicas</span>
                 </div>
                 <div style="overflow-x:auto">
-                  <table style="width:100%;border-collapse:collapse;min-width:400px">
+                  <table style={`width:100%;border-collapse:collapse;min-width:${hayReferencias ? '400px' : '0'}`}>
                     <thead>
                       <tr style="background:var(--c-bg-alt);border-bottom:1px solid var(--c-line-strong)">
                         <th class="text-left p-3 text-2xs font-display font-bold uppercase tracking-widest" style="color:var(--forge-300);width:30%">Parámetro</th>
-                        <th class="text-left p-3 text-2xs font-display font-bold uppercase tracking-widest" style="color:var(--c-accent);width:22%">Valor</th>
-                        <th class="text-left p-3 text-2xs font-display font-bold uppercase tracking-widest" style="color:var(--forge-300)">Referencia</th>
+                        <th class="text-left p-3 text-2xs font-display font-bold uppercase tracking-widest" style={`color:var(--c-accent);width:${hayReferencias ? '22%' : '70%'}`}>Valor</th>
+                        {hayReferencias && <th class="text-left p-3 text-2xs font-display font-bold uppercase tracking-widest" style="color:var(--forge-300)">Referencia</th>}
                       </tr>
                     </thead>
                     <tbody>
@@ -817,7 +819,7 @@ const seoDesc = metaCerrada(product.description, [
                         <tr style={`border-bottom:1px solid var(--c-line);background:${i % 2 === 0 ? 'var(--c-bg)' : 'var(--c-bg-alt)'}`}>
                           <td class="p-3 font-display font-semibold text-xs" style="color:var(--c-text)">{s.label}</td>
                           <td class="p-3 font-display font-bold text-xs" style="color:var(--c-accent)">{s.val}</td>
-                          <td class="p-3 text-xs leading-relaxed" style="color:var(--c-muted)">{s.explica}</td>
+                          {hayReferencias && <td class="p-3 text-xs leading-relaxed" style="color:var(--c-muted)">{s.explica}</td>}
                         </tr>
                       ))}
                     </tbody>

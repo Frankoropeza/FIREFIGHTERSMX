@@ -19,6 +19,10 @@ interface Props {
 }
 
 const { service: s } = Astro.props;
+/** Título en minúsculas dentro de una frase, sin perder las siglas (SCBA, NOM-002). */
+const enFrase = (titulo: string) =>
+  titulo.split(' ').map((p) => (/^[A-ZÁÉÍÓÚÑ0-9-]{2,}$/.test(p) ? p : p.toLocaleLowerCase('es'))).join(' ');
+
 const canonicalURL = `${SITE.url}${s.href}/`;
 
 /* ─── JSON-LD: Service + BreadcrumbList + FAQPage ─────────── */
@@ -72,15 +76,24 @@ const articulosMap: Record<string, {title: string; href: string}[]> = {
     { title: 'Cómo diseñar el simulacro que sí convence a la STPS', href: '/blog/simulacro-incendio-stps-como-documentarlo' },
   ],
   'mantenimiento': [
-    { title: 'Collar de garantía en extintores: qué es y por qué lo exigen', href: '/blog/collar-garantia-extintores-nom-154' },
+    { title: 'Collar de garantía en extintores: qué revisar', href: '/blog/collar-garantia-extintores-nom-154' },
+    { title: 'SCBA: cuándo hacer la prueba hidrostática de cilindros', href: '/blog/prueba-hidrostatica-cilindros-scba-nfpa' },
+  ],
+  'recarga-de-extintores': [
+    { title: 'Cómo elegir un servicio de recarga de extintores', href: '/blog/elegir-servicio-de-recarga-de-extintores' },
+    { title: 'Collar de garantía en extintores: qué revisar', href: '/blog/collar-garantia-extintores-nom-154' },
+  ],
+  'mantenimiento-scba': [
+    { title: 'Prueba de flujo de SCBA: qué revisa y cada cuánto', href: '/blog/prueba-de-flujo-scba-anual' },
     { title: 'SCBA: cuándo hacer la prueba hidrostática de cilindros', href: '/blog/prueba-hidrostatica-cilindros-scba-nfpa' },
   ],
   'instalacion-sistemas-ci': [
+    { title: 'Bomba contra incendio: eléctrica, diésel y jockey', href: '/blog/bomba-contra-incendio-electrica-diesel-jockey' },
     { title: 'Memoria de cálculo hidráulico: qué debe incluir para tu DRO', href: '/blog/memoria-calculo-hidraulico-rociadores-nfpa-13' },
     { title: 'Detección vs alarma vs supresión: tres sistemas que se confunden', href: '/blog/deteccion-alarma-supresion-nfpa-72-2001' },
   ],
   'auditoria-seguridad': [
-    { title: 'Las 8 no-conformidades más frecuentes que encuentra la STPS', href: '/blog/no-conformidades-stps-nom-002-plantas-mexico' },
+    { title: 'No conformidades frecuentes con la NOM-002 en plantas', href: '/blog/no-conformidades-stps-nom-002-plantas-mexico' },
     { title: 'Expediente documental NOM-002: qué papeles necesitas listos', href: '/blog/expediente-documental-nom-002-stps-checklist' },
   ],
   'brigadas-empresariales': [
@@ -100,7 +113,17 @@ const servicioMap: Record<string, {title: string; href: string; norm: string}[]>
     { title: 'Brigadas Empresariales', href: '/servicios/brigadas-empresariales', norm: 'NOM-002 · DC-3' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
+  'recarga-de-extintores': [
+    { title: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
+    { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
+  ],
+  'mantenimiento-scba': [
+    { title: 'Mantenimiento y Recarga', href: '/servicios/mantenimiento', norm: 'NFPA 1850 · NOM-154' },
+    { title: 'Capacitación Certificada', href: '/servicios/capacitacion', norm: 'DC-3 STPS · NFPA 1001' },
+  ],
   'mantenimiento': [
+    { title: 'Recarga de Extintores', href: '/servicios/recarga-de-extintores', norm: 'NOM-154-SCFI-2005' },
+    { title: 'Mantenimiento de SCBA', href: '/servicios/mantenimiento-scba', norm: 'NFPA 1850 · DOT' },
     { title: 'Instalación de Sistemas CI', href: '/servicios/instalacion-sistemas-ci', norm: 'NFPA 13 · 72 · 2001' },
     { title: 'Auditoría NOM-002', href: '/servicios/auditoria-seguridad', norm: 'NOM-002-STPS-2010' },
   ],
@@ -130,6 +153,14 @@ const productosMap: Record<string, {label: string; href: string; marcas: string}
     { label: 'Equipos SCBA', href: '/productos/equipos-scba', marcas: 'MSA G1 · Dräger · 3M Scott' },
     { label: 'Trajes Bombero', href: '/productos/trajes-bombero', marcas: 'Globe · Lion · Honeywell · Fire-Dex' },
     { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
+  ],
+  'recarga-de-extintores': [
+    { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
+    { label: 'Sistemas CI', href: '/productos/sistemas-ci', marcas: 'Tyco Viking · Notifier · Kidde Fenwal' },
+  ],
+  'mantenimiento-scba': [
+    { label: 'Equipos SCBA', href: '/productos/equipos-scba', marcas: 'MSA G1 · Dräger · 3M Scott' },
+    { label: 'Cascos NFPA', href: '/productos/cascos-nfpa', marcas: 'MSA Gallet · Bullard · Cairns' },
   ],
   'mantenimiento': [
     { label: 'Extintores', href: '/productos/extintores', marcas: 'PQS ABC · CO₂ · Agente limpio · Tipo K' },
@@ -161,6 +192,8 @@ const productosRel = productosMap[s.slug] ?? [];
 const seoTitles: Record<string, string> = {
   'capacitacion': 'Capacitación contra incendios con constancia DC-3 STPS',
   'mantenimiento': 'Mantenimiento de equipo contra incendio, SCBA y EPP',
+  'recarga-de-extintores': 'Recarga de extintores y prueba hidrostática NOM-154',
+  'mantenimiento-scba': 'Mantenimiento de SCBA: prueba de flujo y cilindros',
   'instalacion-sistemas-ci': 'Instalación de sistemas contra incendio NFPA',
   'auditoria-seguridad': 'Auditoría NOM-002-STPS de seguridad contra incendio',
   'brigadas-empresariales': 'Brigadas contra incendio empresariales NOM-002',
@@ -202,7 +235,7 @@ const seoTitle = seoTitles[s.slug] ?? `${s.title} contra incendio en México`;
       </div>
       <div class="flex flex-col sm:flex-row gap-3 mt-8">
         <a
-          href={whatsappUrl(`Hola, quiero cotizar el servicio de ${s.title.toLowerCase()}.`)}
+          href={whatsappUrl(`Hola, quiero cotizar el servicio de ${enFrase(s.title)}.`)}
           target="_blank" rel="noopener"
           class="btn btn-primary"
         >
@@ -257,7 +290,7 @@ const seoTitle = seoTitles[s.slug] ?? `${s.title} contra incendio en México`;
         {s.process && (
           <section aria-labelledby={`proceso-${s.slug}`} class="max-w-prose">
             <h2 id={`proceso-${s.slug}`} class="font-display text-2xl font-bold leading-tight text-[var(--c-ink)] sm:text-3xl">
-              Cómo trabajamos en {s.title.toLowerCase()}
+              Cómo trabajamos en {enFrase(s.title)}
             </h2>
             <ol class="mt-6 list-decimal space-y-4 pl-5 text-base leading-relaxed text-[var(--c-text-2)] marker:font-display marker:font-bold marker:text-[var(--c-accent)]">
               {s.process.map((item) => (
@@ -365,7 +398,7 @@ const seoTitle = seoTitles[s.slug] ?? `${s.title} contra incendio en México`;
                 ¿Tu duda no aparece? Escríbenos por {CANAL_CONTACTO} y un especialista te responde
                 el mismo día hábil.
               </p>
-              <a href={whatsappUrl(`Hola, tengo una duda sobre ${s.title.toLowerCase()}.`)} target="_blank" rel="noopener" class="btn btn-outline btn-sm mt-6">
+              <a href={whatsappUrl(`Hola, tengo una duda sobre ${enFrase(s.title)}.`)} target="_blank" rel="noopener" class="btn btn-outline btn-sm mt-6">
                 Preguntar por {CANAL_CONTACTO}
               </a>
             </div>
@@ -482,10 +515,10 @@ const seoTitle = seoTitles[s.slug] ?? `${s.title} contra incendio en México`;
           <div class="p-5 flex flex-col gap-3">
             <p class="text-2xs font-display font-bold uppercase tracking-widest" style="color:rgba(255,255,255,0.7)">¿Necesitas cotización?</p>
             <p class="text-xs leading-relaxed" style="color:rgba(255,255,255,0.9)">Respuesta el mismo día hábil. Un especialista te atiende por {CANAL_CONTACTO}.</p>
-            <a href={whatsappUrl(`Hola, quiero cotizar el servicio de ${s.title.toLowerCase()}.`)}
+            <a href={whatsappUrl(`Hola, quiero cotizar el servicio de ${enFrase(s.title)}.`)}
                target="_blank" rel="noopener"
                class="text-xs font-display font-bold uppercase tracking-wider py-2.5 px-4 text-center"
-               style="background:var(--c-bg);color:#FFFFFF">
+               style="background:var(--c-bg);color:var(--c-accent)">
               Cotizar por {CANAL_CONTACTO}
             </a>
             <a href="/cotizacion" class="text-2xs text-center hover:opacity-80" style="color:rgba(255,255,255,0.7)">
@@ -510,7 +543,7 @@ const seoTitle = seoTitles[s.slug] ?? `${s.title} contra incendio en México`;
                style="background:var(--c-bg-alt);border:1px solid var(--c-line)">
               <span class="text-sm font-display font-bold group-hover:text-[var(--c-accent)]" style="color:var(--c-ink)">{sv.title}</span>
               <span class="text-xs leading-relaxed" style="color:var(--c-muted)">{sv.norm}</span>
-              <span class="text-2xs font-semibold mt-1" style="color:var(--c-accent)">Servicio de {sv.title.toLowerCase()} </span>
+              <span class="text-2xs font-semibold mt-1" style="color:var(--c-accent)">Servicio de {enFrase(sv.title)} </span>
             </a>
           ))}
         </div>

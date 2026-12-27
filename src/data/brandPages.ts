@@ -325,7 +325,7 @@ export const categoriaMarca: Record<string, CategoriaMeta> = {
       { label: 'Cascos NFPA', desc: 'MSA Gallet, Bullard y Cairns — integración con máscara', href: '/productos/cascos-nfpa' },
       { label: 'Trajes para Bomberos', desc: 'Globe, Lion, Honeywell, Fire-Dex y Sköld — NFPA 1970', href: '/productos/trajes-bombero' },
       { label: 'Cámaras Térmicas', desc: 'Integración en máscara y casco · NFPA 1930', href: '/productos/camaras-termicas' },
-      { label: 'Mantenimiento y servicio', desc: 'Prueba hidrostática y de flujo anual · NFPA 1850', href: '/servicios/mantenimiento' },
+      { label: 'Mantenimiento y servicio', desc: 'Prueba hidrostática y de flujo anual · NFPA 1850', href: '/servicios/mantenimiento-scba' },
       { label: 'Soporte para licitaciones', desc: 'Fichas técnicas y manifiestos por partida', href: '/licitaciones' },
     ],
   },
@@ -414,7 +414,7 @@ export const categoriaMarca: Record<string, CategoriaMeta> = {
     conjunto: [
       { label: 'Sistemas Contra Incendio', desc: 'Detección, rociadores y red hidráulica — NFPA 13/72', href: '/productos/sistemas-ci' },
       { label: 'Capacitación brigadas', desc: 'Uso correcto método PASS y plan de evacuación', href: '/servicios/capacitacion' },
-      { label: 'Mantenimiento y recarga', desc: 'Recarga certificada, prueba hidrostática y expediente PC', href: '/servicios/mantenimiento' },
+      { label: 'Recarga de extintores', desc: 'Todos los agentes, prueba hidrostática y orden de servicio', href: '/servicios/recarga-de-extintores' },
       { label: 'Equipos SCBA', desc: 'MSA G1, Dräger y 3M Scott — respuesta avanzada', href: '/productos/equipos-scba' },
       { label: 'Soporte para licitaciones', desc: 'Fichas técnicas y manifiestos por partida', href: '/licitaciones' },
     ],

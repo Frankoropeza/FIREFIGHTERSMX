@@ -114,7 +114,7 @@ export const industries: Industry[] = [
     recommendedCategories: ['extintores', 'equipos-scba', 'sistemas-ci', 'cascos-nfpa'],
     recommendedServices: ['brigadas-empresariales', 'auditoria-seguridad', 'capacitacion', 'mantenimiento'],
     faqs: [
-      { q: '¿Qué exige la NOM-002-STPS a una planta industrial?', a: 'Clasificar el riesgo de incendio (ordinario o alto), tener extintores del agente correcto a menos de 15 m de recorrido, brigada capacitada con DC-3, simulacros al menos anuales documentados y, en riesgo alto, sistemas fijos y plan de atención a emergencias.' },
+      { q: '¿Qué exige la NOM-002-STPS a una planta industrial?', a: 'Clasificar el riesgo de incendio (ordinario o alto), contar con extintores del agente correcto dentro del recorrido máximo (23 m para clases A, C y D; menos para B y K), tener un plan de atención a emergencias y hacer simulacros: al menos uno al año en riesgo ordinario y dos en riesgo alto. En riesgo alto se suman las brigadas y los sistemas fijos contra incendio.' },
       { q: '¿Cada cuánto debe capacitarse la brigada?', a: 'La constancia DC-3 no caduca legalmente, pero la NOM-002 exige programa anual de capacitación y simulacros. La práctica estándar es refresco anual y reentrenamiento inmediato cuando hay rotación en la brigada.' },
       { q: '¿Pueden atender varias plantas en distintos estados?', a: 'Sí. Operamos programas multi-sitio con calendario nacional, mismo estándar documental en cada planta y un solo contrato corporativo.' },
     ],
