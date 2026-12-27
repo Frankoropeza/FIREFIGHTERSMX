@@ -282,7 +282,12 @@ export const featuredProducts: Product[] = [
     brand: "Globe Manufacturing",
     norm: "NFPA 1971",
     badge: "Traje estructural",
-    image: "/images/productos/traje-globe-gx7-estructural-1.avif",
+    image: "/images/productos/chaqueton-bombero-globe-g-xtreme-3.avif",
+    imageAlt: "Chaquetón de bombero Globe G-XTREME 3.0 color caqui, con cintas reflejantes y puños tejidos",
+    galeria: [
+      { src: "/images/productos/chaqueton-bombero-globe-g-xtreme-3-percha.avif", alt: "Chaquetón Globe G-XTREME 3.0 colgado en un vestidor de estación" },
+      { src: "/images/productos/traje-globe-gx7-estructural-1.avif", alt: "Bombero con traje color caqui y casco rojo en la mano, frente a camiones de bomberos", referencia: true },
+    ],
     href: "/productos/trajes-bombero/globe-gxtreme-3",
     tier: "Internacional",
     highlight: true,
@@ -303,7 +308,13 @@ export const featuredProducts: Product[] = [
     brand: "Globe Manufacturing",
     norm: "NFPA 1971",
     badge: "Traje estructural",
-    image: "/images/productos/traje-bombero-franjas-reflectivas-nfpa.avif",
+    image: "/images/productos/chaqueton-bombero-globe-athletix.avif",
+    imageAlt: "Chaquetón de bombero Globe ATHLETIX negro, de corte entallado, con vivos y cintas reflejantes amarillas",
+    galeria: [
+      { src: "/images/productos/pantalon-bombero-globe-athletix.avif", alt: "Pantalón de bombero Globe ATHLETIX negro, con cinturón, bolsas laterales y rodilleras" },
+      { src: "/images/productos/chaqueton-bombero-globe-athletix-percha.avif", alt: "Chaquetón Globe ATHLETIX colgado en un vestidor de estación" },
+      { src: "/images/productos/traje-bombero-franjas-reflectivas-nfpa.avif", alt: "Detalle de una cinta reflejante cosida sobre tela oscura", referencia: true },
+    ],
     href: "/productos/trajes-bombero/globe-athletix",
     tier: "Internacional",
     specs: {
@@ -322,7 +333,13 @@ export const featuredProducts: Product[] = [
     brand: "Globe Manufacturing",
     norm: "NFPA 1970 (2025)",
     badge: "Traje estructural",
-    image: "/images/productos/traje-bombero-en-servicio.avif",
+    image: "/images/productos/chaqueton-bombero-globe-classix.avif",
+    imageAlt: "Chaquetón de bombero Globe CLASSIX negro, con espalda larga y cintas reflejantes",
+    galeria: [
+      { src: "/images/productos/pantalon-bombero-globe-classix.avif", alt: "Pantalón de bombero Globe CLASSIX café, con rodilleras negras y cintas reflejantes" },
+      { src: "/images/productos/chaqueton-bombero-globe-classix-percha.avif", alt: "Chaquetón Globe CLASSIX colgado en un vestidor de estación" },
+      { src: "/images/productos/traje-bombero-en-servicio.avif", alt: "Bombero con traje negro y equipo de respiración frente a un incendio", referencia: true },
+    ],
     href: "/productos/trajes-bombero/globe-classix",
     tier: "Internacional",
     specs: {
@@ -341,7 +358,12 @@ export const featuredProducts: Product[] = [
     brand: "Globe Manufacturing",
     norm: "NFPA 1970 (2025)",
     badge: "Traje estructural",
-    image: "/images/productos/traje-bombero-completo-equipo.avif",
+    image: "/images/productos/chaqueton-bombero-globe-g-xcel.avif",
+    imageAlt: "Chaquetón de bombero Globe G-XCEL café oscuro, con forro dorado y cintas reflejantes",
+    galeria: [
+      { src: "/images/productos/chaqueton-bombero-globe-g-xcel-percha.avif", alt: "Chaquetón Globe G-XCEL colgado en un vestidor de estación" },
+      { src: "/images/productos/traje-bombero-completo-equipo.avif", alt: "Bombero de frente con casco negro y visor levantado", referencia: true },
+    ],
     href: "/productos/trajes-bombero/globe-gxcel",
     tier: "Internacional",
     specs: {
