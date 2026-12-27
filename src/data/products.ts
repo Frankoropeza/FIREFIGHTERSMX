@@ -3405,7 +3405,12 @@ export const featuredProducts: Product[] = [
     description: 'Traje encapsulado DuPont Tychem 10000 para Nivel A. Los modelos TK612T y TK613T están certificados NFPA 1990 (1994, Clase 2).',
     category: 'Equipos HAZMAT',
     brand: 'DuPont Tychem',
-    image: '/images/categorias/hazmat.avif',
+    image: "/images/productos/traje-hazmat-dupont-tychem-10000.avif",
+    imageAlt: "Traje encapsulado DuPont Tychem 10000 verde limón, con visor amplio, guantes negros y calcetines integrados",
+    galeria: [
+      { src: "/images/productos/traje-hazmat-dupont-tychem-10000-perfil.avif", alt: "Traje DuPont Tychem 10000 de tres cuartos, con espacio trasero para el equipo de respiración" },
+      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+    ],
     href: "/productos/hazmat/dupont-tychem-10000",
     tier: 'Internacional · Industrial',
     highlight: true,
@@ -3426,7 +3431,12 @@ export const featuredProducts: Product[] = [
     description: 'Traje no encapsulado DuPont Tychem 6000 FR para Nivel B. Los modelos TP198T y TP199T cuentan con NFPA 1990 (1992) y NFPA 70E HRC 2.',
     category: 'Equipos HAZMAT',
     brand: 'DuPont Tychem',
-    image: '/images/categorias/hazmat.avif',
+    image: "/images/productos/traje-hazmat-dupont-tychem-6000-fr.avif",
+    imageAlt: "Overol DuPont Tychem 6000 FR gris con capucha, solapa frontal y puños elásticos",
+    galeria: [
+      { src: "/images/productos/traje-hazmat-dupont-tychem-6000-fr-percha.avif", alt: "Overol DuPont Tychem 6000 FR colgado en un almacén de equipo" },
+      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+    ],
     href: "/productos/hazmat/dupont-tychem-6000f",
     tier: 'Internacional · Industrial',
     specs: {
@@ -3447,7 +3457,12 @@ export const featuredProducts: Product[] = [
     description: 'Traje DuPont Tychem 4000S para salpicaduras y niveles EPA típicos B/C.',
     category: 'Equipos HAZMAT',
     brand: 'DuPont Tychem',
-    image: '/images/categorias/hazmat.avif',
+    image: "/images/productos/traje-hazmat-dupont-tychem-4000-s.avif",
+    imageAlt: "Overol DuPont Tychem 4000 S blanco con capucha, solapa frontal y presillas para el pulgar",
+    galeria: [
+      { src: "/images/productos/traje-hazmat-dupont-tychem-4000-s-percha.avif", alt: "Overol DuPont Tychem 4000 S colgado en un almacén de equipo" },
+      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+    ],
     href: "/productos/hazmat/dupont-tychem-4000s",
     tier: 'Internacional · Industrial',
     specs: {
@@ -3468,7 +3483,12 @@ export const featuredProducts: Product[] = [
     description: 'Traje DuPont Tychem 2000 para salpicadura ligera y nivel EPA típico C.',
     category: 'Equipos HAZMAT',
     brand: 'DuPont Tychem',
-    image: '/images/categorias/hazmat.avif',
+    image: "/images/productos/traje-hazmat-dupont-tychem-2000.avif",
+    imageAlt: "Overol DuPont Tychem 2000 amarillo con capucha, puños elásticos y calcetines integrados",
+    galeria: [
+      { src: "/images/productos/traje-hazmat-dupont-tychem-2000-espalda.avif", alt: "Vista trasera del overol DuPont Tychem 2000" },
+      { src: "/images/categorias/hazmat.avif", alt: "Traje encapsulado para materiales peligrosos en una planta industrial", referencia: true },
+    ],
     href: "/productos/hazmat/dupont-tychem-2000",
     tier: 'Internacional · Industrial',
     specs: {
