@@ -278,4 +278,4 @@ No. La primera acompaña al usuario; un faro de área ilumina el espacio de trab
 - [Streamlight, catálogo de productos](https://www.streamlight.com/products)
 - [Peli, iluminación profesional](https://www.peli.com/us/en/products/lighting/)
 - [Ledlenser, linternas profesionales](https://www.ledlenser.com/)
-- [NOM-025-STPS-2008](https://www.dof.gob.mx/nota_detalle.php?codigo=5076393)
+- [NOM-025-STPS-2008](https://dof.gob.mx/nota_detalle.php?codigo=5076393)

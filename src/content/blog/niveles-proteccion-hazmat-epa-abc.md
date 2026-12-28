@@ -257,6 +257,6 @@ No. TK612T/TK613T son modelos encapsulados documentados bajo NFPA 1990 (1994 Cla
 
 - [EPA, Personal Protective Equipment](https://www.epa.gov/emergency-response/personal-protective-equipment)
 - [NFPA 1990, Standard for Protective Ensembles](https://www.nfpa.org/codes-and-standards/nfpa-1990-standard-development/1990)
-- [NOM-010-STPS-2014](https://www.dof.gob.mx/nota_detalle.php?codigo=5346809)
+- [NOM-010-STPS-2014](https://dof.gob.mx/nota_detalle.php?codigo=5342372&fecha=28/04/2014)
 - [DuPont Tychem 10000 TK613T](https://www.dupont.com/content/dupont/apac/ap/en/products/personal-protection/safespec/tychem-10000-tk613t-ly.html)
 - [Kappler NFPA standards by model](https://www.kappler.com/nfpa-standards/)

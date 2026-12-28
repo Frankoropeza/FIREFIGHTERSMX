@@ -100,4 +100,4 @@ No. La referencia se verifica por modelo y capítulo aplicable. Cita el número 
 - [Lakeland, productos de protección química](https://www.lakeland.com/chemical-protective-clothing/)
 - [Kappler, normas NFPA por modelo](https://www.kappler.com/nfpa-standards/)
 - [NFPA 1990, Standard for Protective Ensembles](https://www.nfpa.org/codes-and-standards/nfpa-1990-standard-development/1990)
-- [NOM-018-STPS-2015](https://www.dof.gob.mx/nota_detalle.php?codigo=5404562)
+- [NOM-018-STPS-2015](https://dof.gob.mx/nota_detalle.php?codigo=5411121&fecha=09/10/2015)

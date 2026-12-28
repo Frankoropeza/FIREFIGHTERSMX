@@ -105,4 +105,4 @@ El marcado DOT y las condiciones asociadas. La regulación 49 CFR 180.209 contem
 - [eCFR — 49 CFR 180.209, requalificación de cilindros](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-180/subpart-C/section-180.209)
 - [eCFR — 49 CFR 180.205, prueba hidrostática](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-180/subpart-C/section-180.205)
 - [NFPA 1850 — selección, cuidado y mantenimiento](https://link.nfpa.org/all-publications/33/2007)
-- [STPS — NOM-020-STPS-2011](https://www.dof.gob.mx/normasOficiales/4461/stps/stps.htm)
+- [STPS — NOM-020-STPS-2011](https://www.stps.gob.mx/bp/secciones/dgsst/normatividad/normas/Nom-020.pdf)

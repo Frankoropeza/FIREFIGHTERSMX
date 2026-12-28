@@ -1147,7 +1147,7 @@ export const services: Service[] = [
         title: 'Equipamiento y protección personal por escenario',
         paragraphs: [
           'El equipamiento se selecciona a partir de las maniobras que la brigada está autorizada a realizar, no por una lista universal. Un casco, guantes, calzado, lámpara, chaleco de identificación, extintor o equipo de respiración tienen alcances distintos y deben ser compatibles con el riesgo, la capacitación y el procedimiento de respuesta.',
-          'La NOM-017-STPS-2008 sirve para identificar y seleccionar equipo de protección personal frente a los riesgos presentes. Cuando el escenario requiere protección estructural o respiración autónoma, se deben definir también inspección, cuidado, capacitación y límites de uso; entregar EPP sin esas condiciones no vuelve segura una maniobra.',
+          'La NOM-017-STPS-2024 sirve para identificar y seleccionar equipo de protección personal frente a los riesgos presentes. Cuando el escenario requiere protección estructural o respiración autónoma, se deben definir también inspección, cuidado, capacitación y límites de uso; entregar EPP sin esas condiciones no vuelve segura una maniobra.',
         ],
       },
       {
@@ -1174,7 +1174,7 @@ export const services: Service[] = [
     ],
     normas: [
       { code: 'NOM-002-STPS-2010', scope: 'Organización, capacitación y actuación de brigadas para prevención y protección contra incendios.', href: '/blog/nom-002-stps-guia-completa/' },
-      { code: 'NOM-017-STPS-2008', scope: 'Selección, uso y manejo de equipo de protección personal en los centros de trabajo.', href: '/productos/epp-bombero/' },
+      { code: 'NOM-017-STPS-2024', scope: 'Selección, uso y manejo de equipo de protección personal en los centros de trabajo.', href: '/productos/epp-bombero/' },
       { code: 'NOM-003-SEGOB-2011', scope: 'Señales y avisos para protección civil; útil para apoyar la identificación de rutas y recursos de emergencia.', href: '/productos/senalizacion-emergencia/' },
     ],
     related: [
@@ -1277,7 +1277,7 @@ export const services: Service[] = [
     ],
     normas: [
       { code: 'NOM-002-STPS-2010', scope: 'Referencia de prevención y protección contra incendios cuando el anexo técnico solicita medidas o equipo para centros de trabajo.', href: '/certificaciones/' },
-      { code: 'NOM-017-STPS-2008', scope: 'Referencia para selección de equipo de protección personal cuando la partida define riesgos y protección requerida.', href: '/productos/epp-bombero/' },
+      { code: 'NOM-017-STPS-2024', scope: 'Referencia para selección de equipo de protección personal cuando la partida define riesgos y protección requerida.', href: '/productos/epp-bombero/' },
       { code: 'NFPA 1970', scope: 'Referencia para conjuntos de protección de bomberos y emergencias cuando una partida exige desempeño o configuración aplicable.' },
     ],
     related: [

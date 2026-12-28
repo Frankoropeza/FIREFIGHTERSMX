@@ -178,4 +178,4 @@ No. La prueba funcional confirma la respuesta del instrumento; la calibración a
 - [Industrial Scientific Ventis MX4](https://www.indsci.com/es/detectores-de-gases/multi/ventis-mx4)
 - [Dräger X-am 5600](https://www.draeger.com/en-us_us/Products/X-am-5600)
 - [Dräger X-am 5800](https://www.draeger.com/en-us_us/Products/X-am-5800)
-- [NOM-010-STPS-2014](https://www.dof.gob.mx/nota_detalle.php?codigo=5346809)
+- [NOM-010-STPS-2014](https://dof.gob.mx/nota_detalle.php?codigo=5342372&fecha=28/04/2014)

@@ -30,7 +30,7 @@ Nada de ese texto ordena expresamente “emitir DC-3 por cada brigadista”. Lo 
 
 La DC-3 es la Constancia de Competencias o de Habilidades Laborales contemplada dentro del sistema de capacitación y adiestramiento de la Ley Federal del Trabajo. Es individual: identifica a la persona trabajadora, al centro de trabajo, el curso o acción formativa y el periodo de ejecución, entre los datos establecidos por los criterios administrativos de STPS.
 
-Puede expedirse mediante el formato DC-3, el sistema informático de la Secretaría o una constancia elaborada por la empresa que contenga la información mínima del acuerdo aplicable. Por ello, “tener DC-3” no significa que STPS impartió o certificó el curso; tampoco convierte automáticamente a quien firma la constancia en experto en incendios. Si se contrata un agente capacitador externo, es prudente verificar en el [registro de agentes capacitadores de la STPS](https://rce.stps.gob.mx/Login/Bienvenida.aspx) que el proveedor y la oferta correspondan a lo contratado.
+Puede expedirse mediante el formato DC-3, el sistema informático de la Secretaría o una constancia elaborada por la empresa que contenga la información mínima del acuerdo aplicable. Por ello, “tener DC-3” no significa que STPS impartió o certificó el curso; tampoco convierte automáticamente a quien firma la constancia en experto en incendios. Si se contrata un agente capacitador externo, es prudente verificar en el [registro de agentes capacitadores de la STPS](https://agentes.stps.gob.mx/) que el proveedor y la oferta correspondan a lo contratado.
 
 La DC-3 debe reflejar una capacitación real y ser congruente con el plan. Una constancia de un curso general no prueba que la persona haya practicado el procedimiento de la instalación, conozca sus rutas, pueda operar el modelo de extintor disponible o cubra el turno que aparece en la brigada.
 
@@ -97,4 +97,4 @@ Cuando se contrata uno, conviene consultar el registro de STPS y conservar la do
 
 - [DOF — NOM-002-STPS-2010, capítulo 11](https://dof.gob.mx/normasOficiales/4228/stps.htm)
 - [DOF — criterios y formatos de capacitación, incluido DC-3](https://dof.gob.mx/nota_detalle_popup.php?codigo=5302582)
-- [STPS — Registro de la Capacitación Empresarial](https://rce.stps.gob.mx/Login/Bienvenida.aspx)
+- [STPS — Sistema de Autorización y Registro como Agente Capacitador Externo](https://agentes.stps.gob.mx/)
