@@ -899,13 +899,18 @@ export const featuredProducts: Product[] = [
   /* ── Equipos SCBA — Dräger PSS 7000 (4 configuraciones) ───────────────────── */
   {
     slug: "scba-drager-pss7000-estructural",
+    image: "/images/productos/equipo-respiracion-drager-pss-7000.avif",
+    imageAlt: "Equipo de respiración autónoma Dräger PSS 7000 de frente, arnés y placa dorsal sin cilindro",
+    galeria: [
+      { src: "/images/productos/equipo-respiracion-drager-pss-7000-taller.avif", alt: "Dräger PSS 7000 colgado en un muro claro, sin cilindro" },
+      { src: "/images/productos/tipos/scba.avif", alt: "Equipo de respiración autónoma para bomberos", referencia: true },
+    ],
     title: "SCBA Dräger PSS 7000 Estructural",
     description: "Configuración estructural del Dräger PSS 7000, disponible en versión certificada NFPA para América y en versión europea EN 137. Placa dorsal que distribuye la carga y monitoreo Sentinel.",
     category: "Equipos SCBA",
     brand: "Dräger",
     norm: "Versión certificada NFPA",
     badge: "Placa dorsal ergonómica",
-    image: "/images/categorias/equipos-scba.avif",
     href: "/productos/equipos-scba/drager-pss7000-estructural",
     tier: "Internacional",
     highlight: true,
@@ -946,12 +951,17 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "scba-drager-pss7000-nfpa",
+    image: "/images/productos/equipo-respiracion-drager-pss-7000-nfpa.avif",
+    imageAlt: "Equipo de respiración autónoma Dräger PSS 7000 versión NFPA, arnés y placa dorsal sin cilindro",
+    galeria: [
+      { src: "/images/productos/equipo-respiracion-drager-pss-7000-nfpa-taller.avif", alt: "Dräger PSS 7000 versión NFPA de pie sobre una mesa metálica, sin cilindro" },
+      { src: "/images/productos/tipos/scba.avif", alt: "Equipo de respiración autónoma para bomberos", referencia: true },
+    ],
     title: "SCBA Dräger PSS 7000 versión NFPA",
     description: "Dräger PSS 7000 en versión certificada NFPA para América.",
     category: "Equipos SCBA",
     brand: "Dräger",
     norm: "Versión certificada NFPA",
-    image: "/images/categorias/equipos-scba.avif",
     href: "/productos/equipos-scba/drager-pss7000-nfpa",
     tier: "Internacional",
     specs: {
@@ -1905,6 +1915,12 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "casco-bullard-ust-lowrider",
+    image: "/images/productos/casco-bombero-bullard-ust-lowrider.avif",
+    imageAlt: "Casco de bombero Bullard UST LowRider rojo de perfil tradicional, con escudo de cuero y visor retráctil",
+    galeria: [
+      { src: "/images/productos/casco-bombero-bullard-ust-lowrider-taller.avif", alt: "Casco Bullard UST LowRider de frente sobre una mesa metálica" },
+      { src: "/images/productos/tipos/casco-tradicional.avif", alt: "Casco de bombero de perfil tradicional", referencia: true },
+    ],
     title: "Casco Bullard UST LowRider",
     description: "Casco tradicional Bullard con carcasa de fibra de vidrio compuesta y resina termofija retardante.",
     category: "Cascos NFPA",
@@ -1912,7 +1928,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1970 (2025)",
     badge: "Tradicional · LowRider",
     tier: "Internacional",
-    image: "/images/productos/bombero-casco-visor-equipo-completo.avif",
     href: "/productos/cascos-nfpa/bullard-ust-lowrider",
     specs: {
       norma: "NFPA 1970 (2025)",
@@ -2207,6 +2222,12 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "casco-bullard-ax",
+    image: "/images/productos/casco-bombero-bullard-ax.avif",
+    imageAlt: "Casco de bombero Bullard AX con cubierta aluminizada y visor dorado, visto de lado",
+    galeria: [
+      { src: "/images/productos/casco-bombero-bullard-ax-taller.avif", alt: "Casco Bullard AX aluminizado de frente sobre una mesa metálica" },
+      { src: "/images/productos/tipos/casco-moderno.avif", alt: "Casco de bombero de perfil moderno con goggles", referencia: true },
+    ],
     title: "Casco Bullard AX Series",
     description: "Casco Bullard con shell exterior de fibra de vidrio para operación estructural y de proximidad con accesorios aluminizados.",
     category: "Cascos NFPA",
@@ -2214,7 +2235,6 @@ export const featuredProducts: Product[] = [
     norm: "NFPA 1971",
     badge: "Estructural y proximidad",
     tier: "Internacional",
-    image: "/images/productos/casco-bombero-mexico-certificado.avif",
     href: "/productos/cascos-nfpa/bullard-ax",
     specs: {
       norma: "NFPA 1971",
@@ -3670,6 +3690,7 @@ export const featuredProducts: Product[] = [
     image: "/images/productos/traje-encapsulado-lakeland-interceptor.avif",
     imageAlt: "Traje encapsulado nivel A Lakeland Interceptor azul, con visor panorámico, guantes y botas integradas",
     galeria: [
+      { src: "/images/productos/traje-encapsulado-lakeland-interceptor-taller.avif", alt: "Traje encapsulado Lakeland Interceptor colgado en un muro claro" },
       { src: "/images/productos/tipos/traje-nivel-a.avif", alt: "Traje encapsulado para materiales peligrosos", referencia: true },
     ],
     title: "Lakeland Interceptor Plus — Traje Encapsulado Nivel A",
@@ -3693,11 +3714,16 @@ export const featuredProducts: Product[] = [
   },
   {
     slug: "lakeland-micromax-ns-nivel-d",
+    image: "/images/productos/overol-proteccion-lakeland-micromax-ns.avif",
+    imageAlt: "Overol de protección Lakeland MicroMax NS blanco con capucha y elástico en puños y tobillos",
+    galeria: [
+      { src: "/images/productos/overol-proteccion-lakeland-micromax-ns-taller.avif", alt: "Overol Lakeland MicroMax NS colgado en un muro claro" },
+      { src: "/images/productos/tipos/traje-particulas.avif", alt: "Overol blanco de protección con capucha", referencia: true },
+    ],
     title: "Lakeland MicroMax NS — Partículas y salpicadura ligera",
     description: "Lakeland MicroMax NS es un material microporoso para partículas y salpicadura ligera, con niveles EPA D/C.",
     category: "Equipos HAZMAT",
     brand: "Lakeland Industries",
-    image: "/images/categorias/hazmat.avif",
     href: "/productos/hazmat/lakeland-micromax-ns-nivel-d",
     tier: "Nivel D/C",
     specs: {
