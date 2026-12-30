@@ -1,4 +1,5 @@
 ---
+import titulos from '../../data/titulos.json';
 import { metaCerrada } from '@lib/meta-seo';
 import { acortarTitulo, TITULO_MAX } from '@lib/titulo-seo';
 import { SITE, CONTACTO_DIRECTO_ACTIVO, DOMICILIO_VERIFICADO, REDES_VERIFICADAS, TELEFONO_ACTIVO } from '@config/site';
@@ -30,7 +31,10 @@ const {
   de marca y tampoco se emiten og:site_name, author, publisher ni copyright.
   scripts/verificar-metas.mjs (postbuild) rompe el build si la marca reaparece.
 */
-const fullTitle = acortarTitulo(title, TITULO_MAX);
+// Título por página redactado con la búsqueda real que lo respalda (src/data/titulos.json).
+const rutaTitulo = decodeURI(Astro.url.pathname).normalize('NFC').replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+const tituloBuscado = (titulos as Record<string, string>)[rutaTitulo];
+const fullTitle = tituloBuscado ?? acortarTitulo(title, TITULO_MAX);
 /* Catálogo (/productos/, /marcas/): la meta se cierra en frase completa ≤155
    caracteres, sin «…» ni cortes a media palabra (auditoría del catálogo 2026-09-28).
    El resto del sitio conserva el recorte a 160 con elipsis. */
