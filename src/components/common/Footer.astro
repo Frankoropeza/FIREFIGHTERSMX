@@ -1,4 +1,5 @@
 ---
+import CreditoWeb from './CreditoWeb.astro';
 import { SITE, CONTACTO_DIRECTO_ACTIVO, DOMICILIO_VERIFICADO, REDES_VERIFICADAS, whatsappUrl, TELEFONO_ACTIVO } from '@config/site';
 import { estados } from '@data/estados';
 import BrandLockup from '@components/common/BrandLockup.astro';
@@ -313,7 +314,7 @@ const redes = [
   <!-- ══ Bottom Bar ══════════════════════════════════════════════ -->
   <div class="f-bottom border-t border-[var(--color-border)] pt-5 pb-24">
     <div class="container-site flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[var(--forge-400)]">
-      <p>© {year} {SITE.name} — {SITE.lema}. Todos los derechos reservados.</p>
+      <p>© {year} {SITE.name} — {SITE.lema}. Todos los derechos reservados. <CreditoWeb /></p>
       <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
         <a href="/aviso-privacidad" class="hover:text-[var(--forge-200)]">Aviso de privacidad</a>
         <a href="/terminos-condiciones" class="hover:text-[var(--forge-200)]">Términos y condiciones</a>
