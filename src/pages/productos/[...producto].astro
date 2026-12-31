@@ -1,4 +1,5 @@
 ---
+import BannerLateral from '../../components/BannerLateral.astro';
 import { imgAttrs, medidas, SIZES } from '@lib/img';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
@@ -1200,6 +1201,8 @@ const seoDesc = metaCerrada(product.description, [
               </a>
             </div>
           </div>
+
+          <BannerLateral />
 
           {/* Artículos relacionados */}
           <div style="background:var(--c-bg-alt);border:1px solid var(--c-line)">

@@ -5,6 +5,7 @@
 // estaciones hermanas, artículos técnicos y directorio regional.
 // Hero mejorado con stats operativos. Secciones ancladas.
 // ============================================================
+import BannerLateral from '../../../components/BannerLateral.astro';
 import BaseLayout from '@layouts/BaseLayout.astro';
 import QuickLinksBar from '@components/common/QuickLinksBar.astro';
 import { tipoConfig, confianzaConfig, capacidadLabel, TELEFONO_EMERGENCIAS } from '@data/estaciones-config';
@@ -868,6 +869,9 @@ const mapPinIcon = ``;
             </section>
           )}
 
+
+          {/* Banner al cierre del texto: la barra ya es más larga en las fichas breves. */}
+          <BannerLateral apilaHasta={9999} />
         </div>
 
         {/* ══ Sidebar (1/3) sticky ══ */}

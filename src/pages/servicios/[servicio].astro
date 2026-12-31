@@ -1,4 +1,5 @@
 ---
+import BannerLateral from '../../components/BannerLateral.astro';
 import { slugify } from '@lib/slug';
 import { imgAttrs, SIZES } from '@lib/img';
 import BaseLayout from '@layouts/BaseLayout.astro';
@@ -566,6 +567,8 @@ const seoTitle = seoTitles[s.slug] ?? `${s.title} contra incendio en México`;
             </div>
           </div>
         )}
+
+        <BannerLateral />
 
         <!-- Bloque 4: CTA cotización -->
         <div style="background:var(--c-accent)">
