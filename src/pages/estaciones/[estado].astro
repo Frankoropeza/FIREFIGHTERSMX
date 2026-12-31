@@ -664,10 +664,11 @@ const checkIcon = ``;
         window.addEventListener('load', function () {
           var el = document.getElementById('estado-map');
           if (!el || typeof L === 'undefined') return;
+          function iniciar() {
           var puntos = JSON.parse(el.dataset.puntos || '[]');
           if (!puntos.length) return;
           var map = L.map(el, { scrollWheelZoom: false });
-          L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" rel="noopener nofollow">CARTO</a>' }).addTo(map);
+          L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap</a> contributors' }).addTo(map);
           var bounds = [];
           puntos.forEach(function (p) {
             L.marker([p.lat, p.lng]).addTo(map).bindPopup('<strong>' + p.ciudad + '</strong><br>' + p.n + (p.n === 1 ? ' estación' : ' estaciones'));
@@ -675,6 +676,12 @@ const checkIcon = ``;
           });
           if (bounds.length === 1) map.setView(bounds[0], 12);
           else map.fitBounds(bounds, { padding: [40, 40], maxZoom: 12 });
+          }
+          /* Los mosaicos se piden solo cuando el mapa está por verse. */
+          if (!('IntersectionObserver' in window)) { iniciar(); return; }
+          new IntersectionObserver(function (vistas, io) {
+            if (vistas.some(function (v) { return v.isIntersecting; })) { io.disconnect(); iniciar(); }
+          }, { rootMargin: '200px 0px' }).observe(el);
         });
       </script>
     </Fragment>

@@ -1198,20 +1198,27 @@ const mapPinIcon = ``;
       window.addEventListener('load', function () {
         var el = document.getElementById('estacion-map');
         if (!el || typeof L === 'undefined') return;
+        function iniciar() {
         var lat = parseFloat(el.dataset.lat), lng = parseFloat(el.dataset.lng);
         if (isNaN(lat) || isNaN(lng)) return;
         var map = L.map(el, { scrollWheelZoom: false, attributionControl: true }).setView([lat, lng], 14);
-        /* Carto en vez de tile.openstreetmap.org: la política de uso de OSM
-           pide no servir sus teselas desde sitios con tráfico sistemático,
-           y el basemap oscuro además va con el diseño. */
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-          maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" rel="noopener nofollow">CARTO</a>'
+        /* Carto empezó a pedir clave y sus mosaicos salen con «API KEY REQUIRED».
+           OpenStreetMap no la pide: su política (operations.osmfoundation.org/policies/tiles)
+           exige atribución visible, enviar Referer y no descargar en masa. */
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap</a> contributors'
         }).addTo(map);
         var icon = L.divIcon({
           html: '<div style="width:12px;height:12px;background:var(--c-accent);border-radius:50%;border:2px solid var(--c-line);box-shadow:0 0 0 3px rgba(200,16,46,0.3)"></div>',
           iconSize: [12, 12], iconAnchor: [6, 6], className: ''
         });
         L.marker([lat, lng], { icon: icon }).addTo(map).bindPopup(el.dataset.nombre);
+        }
+        /* Los mosaicos se piden solo cuando el mapa está por verse. */
+        if (!('IntersectionObserver' in window)) { iniciar(); return; }
+        new IntersectionObserver(function (vistas, io) {
+          if (vistas.some(function (v) { return v.isIntersecting; })) { io.disconnect(); iniciar(); }
+        }, { rootMargin: '200px 0px' }).observe(el);
       });
     </script>
   )}

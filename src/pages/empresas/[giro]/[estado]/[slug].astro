@@ -412,10 +412,17 @@ const iconPin = `<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circ
       <script is:inline>
         window.addEventListener('load', function () {
           var el = document.getElementById('ficha-map'); if (!el || typeof L === 'undefined') return;
+          function iniciar() {
           var lat = +el.dataset.lat, lng = +el.dataset.lng;
           var map = L.map(el, { scrollWheelZoom: false, zoomControl: false }).setView([lat, lng], 15);
-          L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" rel="noopener nofollow">CARTO</a>' }).addTo(map);
+          L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener nofollow">OpenStreetMap</a> contributors' }).addTo(map);
           L.circleMarker([lat, lng], { radius: 9, color: '#FFFFFF', weight: 2, fillColor: el.dataset.color || '#C8102E', fillOpacity: 1 }).addTo(map);
+          }
+          /* Los mosaicos se piden solo cuando el mapa está por verse. */
+          if (!('IntersectionObserver' in window)) { iniciar(); return; }
+          new IntersectionObserver(function (vistas, io) {
+            if (vistas.some(function (v) { return v.isIntersecting; })) { io.disconnect(); iniciar(); }
+          }, { rootMargin: '200px 0px' }).observe(el);
         });
       </script>
     </Fragment>
